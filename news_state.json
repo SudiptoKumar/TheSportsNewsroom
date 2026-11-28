@@ -2,14 +2,14 @@
  "ai": {
   "last_error": "",
   "last_ok": "2026-11-28T10:20:00.436843+00:00",
-  "last_request_id": "a618a3352d8025db-CMH",
-  "last_status": 200,
+  "last_request_id": "",
+  "last_status": 0,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-11-28T10:20:00.437523+00:00",
+ "last_run_at": "2026-11-28T21:51:59.679434+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9368,22 +9368,28 @@
      "2026-11-28-AM",
      "2026-11-28-PM"
     ]
+   },
+   "2026-11-29": {
+    "published_sectors": [],
+    "run_ids": [
+     "2026-11-29-AM"
+    ]
    }
   },
-  "last_run_at": "2026-11-28T10:20:00.437500+00:00",
+  "last_run_at": "2026-11-28T21:51:59.679416+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-11-28T10:20:00.437482+00:00"
+    "updated_at": "2026-11-28T21:51:59.679397+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-11-28T10:20:00.437475+00:00"
+    "updated_at": "2026-11-28T21:51:59.679391+00:00"
    }
   },
   "publication": {
@@ -11170,6 +11176,13 @@
      "First / Last / Only",
      "Sports & Games People"
     ]
+   },
+   {
+    "at": "2026-11-28T21:51:59.679421+00:00",
+    "evergreen": 0,
+    "exit": 0,
+    "run_id": "2026-11-29-AM",
+    "used_sectors": []
    }
   ],
   "schema": 1

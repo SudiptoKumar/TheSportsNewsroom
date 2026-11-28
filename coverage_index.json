@@ -19262,8 +19262,56 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 663
+  },
+  {
+   "central_claim": "9 Black Athletes Who Integrated Professional Sports History.com",
+   "central_knowledge_unit": "9 black athletes who integrated professional sports history com",
+   "content_id": "b01628a00f9d1898",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "d5f2b60d1aafc85e",
+    "2e4476e30b828828"
+   ],
+   "legacy": true,
+   "normalized_subject": "9 black athletes who integrated professional sports",
+   "people": [],
+   "published_at": "2026-11-28T10:19:25.456506+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    "history.com/articles/black-athletes-who-integrated-their-sports"
+   ],
+   "sport_or_game": "9 Black Athletes Who Integrated Professional Sports",
+   "telegram_message_id": 662
+  },
+  {
+   "central_claim": "The 25 Greatest Brothers in Sports History Complex",
+   "central_knowledge_unit": "the 25 greatest brothers in sports history complex",
+   "content_id": "a11dd2b3fdd86a93",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "d95efbec3f88a060",
+    "145c8c77be61f351"
+   ],
+   "legacy": true,
+   "normalized_subject": "the 25 greatest brothers in sports history",
+   "people": [],
+   "published_at": "2026-11-28T10:19:37.671983+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "First / Last / Only",
+   "source_urls": [
+    "complex.com/sports/a/doug-sibor/the-25-greatest-brothers-in-sports-history"
+   ],
+   "sport_or_game": "The 25 Greatest Brothers in Sports History",
+   "telegram_message_id": 663
   }
  ],
  "schema": 1,
- "updated_at": "2026-11-28T10:19:37.671959+00:00"
+ "updated_at": "2026-11-28T21:41:42.567687+00:00"
 }
