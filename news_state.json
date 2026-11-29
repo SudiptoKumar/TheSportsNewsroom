@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-11-29T10:18:02.621276+00:00",
-  "last_request_id": "a620ddb4cbefe5fd-CMH",
+  "last_ok": "2026-11-29T21:44:50.457547+00:00",
+  "last_request_id": "a624cbc0fda84bce-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-11-29T10:18:07.983195+00:00",
+ "last_run_at": "2026-11-29T21:44:57.325717+00:00",
  "ledger": {},
  "posts": [
   {
@@ -8912,6 +8912,72 @@
    "urls": [
     "christianpost.com/news/4-things-to-know-about-the-christian-origins-of-basketball.html"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "How a trio of pioneers gave rise to racial integration in the NBA",
+   "claim": "How a trio of pioneers gave rise to racial integration in the NBA NBA.com",
+   "desk": "evergreen_v1",
+   "format": "Sports & Games People",
+   "headline": "Earl Lloyd, Nat Clifton, and Chuck Cooper Open NBA’s Color Line",
+   "image_status": "card_fallback",
+   "message_id": 666,
+   "normalized_subject": "How a trio of pioneers gave rise to racial integration in the NBA",
+   "posted_at": "2026-11-29T21:44:34.538011+00:00",
+   "research_urls": [
+    "",
+    "",
+    ""
+   ],
+   "run_id": "2026-11-30-AM",
+   "sector": "Sports & Games People",
+   "topic": "How a trio of pioneers gave rise to racial integration in the NBA",
+   "urls": [
+    "nba.com/news/how-chuck-cooper-nat-clifton-earl-lloyd-changed-nba-racial-integration"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "UEFA Nations League: Format, rules, promotion and relegation explained, and how it affects Euro 2028 qualifying",
+   "claim": "UEFA Nations League: Format, rules, promotion and relegation explained, and how it affects Euro 2028 qualifying Sky Sports",
+   "desk": "evergreen_v1",
+   "format": "How to Play",
+   "headline": "UEFA Nations League Promotion Determines Euro 2028 Play‑off Spots",
+   "image_status": "verified_external",
+   "message_id": 667,
+   "normalized_subject": "UEFA Nations League: Format, rules, promotion and relegation explained, and how it affects Euro 2028 qualifying",
+   "posted_at": "2026-11-29T21:44:41.770803+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-11-30-AM",
+   "sector": "How to Play",
+   "topic": "UEFA Nations League: Format, rules, promotion and relegation explained, and how it affects Euro 2028 qualifying",
+   "urls": [
+    "skysports.com/football/news/13611545/uefa-nations-league-format-rules-promotion-and-relegation-explained-and-how-it-affects-euro-2028-qualifying"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Meet The World Cup Player Who Went From Least Known To Most Interesting Overnight",
+   "claim": "Meet The World Cup Player Who Went From Least Known To Most Interesting Overnight FOX Sports",
+   "desk": "evergreen_v1",
+   "format": "Sport Discovery",
+   "headline": "New Zealand Defender Tim Payne’s Instagram Explodes After ‘Least Known’ Tag",
+   "image_status": "verified_external",
+   "message_id": 668,
+   "normalized_subject": "Meet The World Cup Player Who Went From Least Known To Most Interesting Overnight",
+   "posted_at": "2026-11-29T21:44:54.298485+00:00",
+   "research_urls": [
+    "",
+    ""
+   ],
+   "run_id": "2026-11-30-AM",
+   "sector": "Sport Discovery",
+   "topic": "Meet The World Cup Player Who Went From Least Known To Most Interesting Overnight",
+   "urls": [
+    "foxsports.com/stories/soccer/world-cup-tim-payne-new-zealand-instagram"
+   ]
   }
  ],
  "runs": [],
@@ -9420,22 +9486,32 @@
      "2026-11-29-AM",
      "2026-11-29-PM"
     ]
+   },
+   "2026-11-30": {
+    "published_sectors": [
+     "Sports & Games People",
+     "How to Play",
+     "Sport Discovery"
+    ],
+    "run_ids": [
+     "2026-11-30-AM"
+    ]
    }
   },
-  "last_run_at": "2026-11-29T10:18:07.983172+00:00",
+  "last_run_at": "2026-11-29T21:44:57.325679+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-11-29T10:18:07.983155+00:00"
+    "updated_at": "2026-11-29T21:44:57.325656+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-11-29T10:18:07.983150+00:00"
+    "updated_at": "2026-11-29T21:44:57.325648+00:00"
    }
   },
   "publication": {
@@ -10448,6 +10524,21 @@
     "message_id": 664,
     "posted_at": "2026-11-29T10:17:03.679503+00:00",
     "status": "posted"
+   },
+   "2026-11-30-AM:evergreen:670aa268897b5da8": {
+    "message_id": 667,
+    "posted_at": "2026-11-29T21:44:41.770572+00:00",
+    "status": "posted"
+   },
+   "2026-11-30-AM:evergreen:b421a11fc9ce8631": {
+    "message_id": 666,
+    "posted_at": "2026-11-29T21:44:34.537747+00:00",
+    "status": "posted"
+   },
+   "2026-11-30-AM:evergreen:b5f0cbe90ea01432": {
+    "message_id": 668,
+    "posted_at": "2026-11-29T21:44:54.298278+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -11248,6 +11339,17 @@
     "used_sectors": [
      "Interesting Game Fact",
      "Sport Origin"
+    ]
+   },
+   {
+    "at": "2026-11-29T21:44:57.325684+00:00",
+    "evergreen": 3,
+    "exit": 0,
+    "run_id": "2026-11-30-AM",
+    "used_sectors": [
+     "How to Play",
+     "Sport Discovery",
+     "Sports & Games People"
     ]
    }
   ],

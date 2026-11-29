@@ -19356,8 +19356,128 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 665
+  },
+  {
+   "central_claim": "Beyond the board: A virtual exhibition by FIDE and Google – International Chess Federation FIDE",
+   "central_knowledge_unit": "beyond the board a virtual exhibition by fide and google international chess federation fide",
+   "content_id": "b9276cf8aeac5f04",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "b38246c1e1a2437b",
+    "9ab050aa585a3a2e"
+   ],
+   "legacy": true,
+   "normalized_subject": "beyond the board a virtual exhibition by fide and google international chess federation",
+   "people": [],
+   "published_at": "2026-11-29T10:17:03.679707+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Interesting Game Fact",
+   "source_urls": [
+    "fide.com/beyond-the-board-a-virtual-exhibition-by-fide-and-google"
+   ],
+   "sport_or_game": "Beyond the board: A virtual exhibition by FIDE and Google – International Chess Federation",
+   "telegram_message_id": 664
+  },
+  {
+   "central_claim": "4 things to know about the Christian origins of basketball Christian Post",
+   "central_knowledge_unit": "4 things to know about the christian origins of basketball christian post",
+   "content_id": "df299d9125676d22",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "fcb28e06b6f54d01",
+    "86f2f760c7068ba9"
+   ],
+   "legacy": true,
+   "normalized_subject": "4 things to know about the christian origins of basketball",
+   "people": [],
+   "published_at": "2026-11-29T10:18:04.962640+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sport Origin",
+   "source_urls": [
+    "christianpost.com/news/4-things-to-know-about-the-christian-origins-of-basketball.html"
+   ],
+   "sport_or_game": "4 things to know about the Christian origins of basketball",
+   "telegram_message_id": 665
+  },
+  {
+   "central_claim": "How a trio of pioneers gave rise to racial integration in the NBA NBA.com",
+   "central_knowledge_unit": "how a trio of pioneers gave rise to racial integration in the nba",
+   "content_id": "bf222e9f9f670822",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "bf222e9f9f670822",
+    "5baa36e29a8ec3b5"
+   ],
+   "normalized_subject": "how a trio of pioneers gave rise to racial integration in the nba",
+   "people": [],
+   "published_at": "2026-11-29T21:44:34.537871+00:00",
+   "region": "",
+   "run_id": "2026-11-30-AM",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    "",
+    "",
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 666
+  },
+  {
+   "central_claim": "UEFA Nations League: Format, rules, promotion and relegation explained, and how it affects Euro 2028 qualifying Sky Sports",
+   "central_knowledge_unit": "uefa nations league format rules promotion and relegation explained and how it affects euro 2028 qualifying",
+   "content_id": "c114740129090f46",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "c114740129090f46",
+    "699ea104bbe8fdef"
+   ],
+   "normalized_subject": "uefa nations league format rules promotion and relegation explained and how it affects euro 2028 qualifying",
+   "people": [],
+   "published_at": "2026-11-29T21:44:41.770681+00:00",
+   "region": "",
+   "run_id": "2026-11-30-AM",
+   "sector": "How to Play",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 667
+  },
+  {
+   "central_claim": "Meet The World Cup Player Who Went From Least Known To Most Interesting Overnight FOX Sports",
+   "central_knowledge_unit": "meet the world cup player who went from least known to most interesting overnight",
+   "content_id": "6a939e84d7871696",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "6a939e84d7871696",
+    "4ad4a56e53d41dc0"
+   ],
+   "normalized_subject": "meet the world cup player who went from least known to most interesting overnight",
+   "people": [],
+   "published_at": "2026-11-29T21:44:54.298371+00:00",
+   "region": "",
+   "run_id": "2026-11-30-AM",
+   "sector": "Sport Discovery",
+   "source_urls": [
+    "",
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 668
   }
  ],
  "schema": 1,
- "updated_at": "2026-11-29T10:18:04.962616+00:00"
+ "updated_at": "2026-11-29T21:44:54.298457+00:00"
 }
