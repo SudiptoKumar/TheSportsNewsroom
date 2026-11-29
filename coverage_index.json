@@ -19310,8 +19310,54 @@
    ],
    "sport_or_game": "The 25 Greatest Brothers in Sports History",
    "telegram_message_id": 663
+  },
+  {
+   "central_claim": "Beyond the board: A virtual exhibition by FIDE and Google – International Chess Federation FIDE",
+   "central_knowledge_unit": "beyond the board a virtual exhibition by fide and google international chess federation",
+   "content_id": "0d090c2f6cc4b074",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "0d090c2f6cc4b074",
+    "b38246c1e1a2437b"
+   ],
+   "normalized_subject": "beyond the board a virtual exhibition by fide and google international chess federation",
+   "people": [],
+   "published_at": "2026-11-29T10:17:03.679586+00:00",
+   "region": "",
+   "run_id": "2026-11-29-PM",
+   "sector": "Interesting Game Fact",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 664
+  },
+  {
+   "central_claim": "4 things to know about the Christian origins of basketball Christian Post",
+   "central_knowledge_unit": "4 things to know about the christian origins of basketball",
+   "content_id": "2e8b8dda6824f852",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "2e8b8dda6824f852",
+    "fcb28e06b6f54d01"
+   ],
+   "normalized_subject": "4 things to know about the christian origins of basketball",
+   "people": [],
+   "published_at": "2026-11-29T10:18:04.962557+00:00",
+   "region": "",
+   "run_id": "2026-11-29-PM",
+   "sector": "Sport Origin",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 665
   }
  ],
  "schema": 1,
- "updated_at": "2026-11-28T21:41:42.567687+00:00"
+ "updated_at": "2026-11-29T10:18:04.962616+00:00"
 }

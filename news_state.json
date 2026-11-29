@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-11-28T10:20:00.436843+00:00",
-  "last_request_id": "",
-  "last_status": 0,
+  "last_ok": "2026-11-29T10:18:02.621276+00:00",
+  "last_request_id": "a620ddb4cbefe5fd-CMH",
+  "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-11-28T21:51:59.679434+00:00",
+ "last_run_at": "2026-11-29T10:18:07.983195+00:00",
  "ledger": {},
  "posts": [
   {
@@ -8870,6 +8870,48 @@
    "urls": [
     "complex.com/sports/a/doug-sibor/the-25-greatest-brothers-in-sports-history"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Beyond the board: A virtual exhibition by FIDE and Google – International Chess Federation",
+   "claim": "Beyond the board: A virtual exhibition by FIDE and Google – International Chess Federation FIDE",
+   "desk": "evergreen_v1",
+   "format": "Interesting Game Fact",
+   "headline": "FIDE Teams Up with Google for Virtual Chess Exhibition",
+   "image_status": "card_fallback",
+   "message_id": 664,
+   "normalized_subject": "Beyond the board: A virtual exhibition by FIDE and Google – International Chess Federation",
+   "posted_at": "2026-11-29T10:17:03.679707+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-11-29-PM",
+   "sector": "Interesting Game Fact",
+   "topic": "Beyond the board: A virtual exhibition by FIDE and Google – International Chess Federation",
+   "urls": [
+    "fide.com/beyond-the-board-a-virtual-exhibition-by-fide-and-google"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "4 things to know about the Christian origins of basketball",
+   "claim": "4 things to know about the Christian origins of basketball Christian Post",
+   "desk": "evergreen_v1",
+   "format": "Sport Origin",
+   "headline": "James Naismith’s Christian Roots Shaped Basketball’s Birth",
+   "image_status": "verified_external",
+   "message_id": 665,
+   "normalized_subject": "4 things to know about the Christian origins of basketball",
+   "posted_at": "2026-11-29T10:18:04.962640+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-11-29-PM",
+   "sector": "Sport Origin",
+   "topic": "4 things to know about the Christian origins of basketball",
+   "urls": [
+    "christianpost.com/news/4-things-to-know-about-the-christian-origins-of-basketball.html"
+   ]
   }
  ],
  "runs": [],
@@ -9370,26 +9412,30 @@
     ]
    },
    "2026-11-29": {
-    "published_sectors": [],
+    "published_sectors": [
+     "Interesting Game Fact",
+     "Sport Origin"
+    ],
     "run_ids": [
-     "2026-11-29-AM"
+     "2026-11-29-AM",
+     "2026-11-29-PM"
     ]
    }
   },
-  "last_run_at": "2026-11-28T21:51:59.679416+00:00",
+  "last_run_at": "2026-11-29T10:18:07.983172+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-11-28T21:51:59.679397+00:00"
+    "updated_at": "2026-11-29T10:18:07.983155+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-11-28T21:51:59.679391+00:00"
+    "updated_at": "2026-11-29T10:18:07.983150+00:00"
    }
   },
   "publication": {
@@ -10392,6 +10438,16 @@
     "message_id": 663,
     "posted_at": "2026-11-28T10:19:37.671815+00:00",
     "status": "posted"
+   },
+   "2026-11-29-PM:evergreen:93ddaff961f7b9d5": {
+    "message_id": 665,
+    "posted_at": "2026-11-29T10:18:04.962463+00:00",
+    "status": "posted"
+   },
+   "2026-11-29-PM:evergreen:e830ebbc0e6a6776": {
+    "message_id": 664,
+    "posted_at": "2026-11-29T10:17:03.679503+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -11183,6 +11239,16 @@
     "exit": 0,
     "run_id": "2026-11-29-AM",
     "used_sectors": []
+   },
+   {
+    "at": "2026-11-29T10:18:07.983175+00:00",
+    "evergreen": 2,
+    "exit": 0,
+    "run_id": "2026-11-29-PM",
+    "used_sectors": [
+     "Interesting Game Fact",
+     "Sport Origin"
+    ]
    }
   ],
   "schema": 1
