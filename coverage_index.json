@@ -19476,8 +19476,126 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 668
+  },
+  {
+   "central_claim": "How a trio of pioneers gave rise to racial integration in the NBA NBA.com",
+   "central_knowledge_unit": "how a trio of pioneers gave rise to racial integration in the nba nba com",
+   "content_id": "9a34e208995f801f",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "5baa36e29a8ec3b5",
+    "fd8e9c7721c4cd55"
+   ],
+   "legacy": true,
+   "normalized_subject": "how a trio of pioneers gave rise to racial integration in the nba",
+   "people": [],
+   "published_at": "2026-11-29T21:44:34.538011+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    "nba.com/news/how-chuck-cooper-nat-clifton-earl-lloyd-changed-nba-racial-integration"
+   ],
+   "sport_or_game": "How a trio of pioneers gave rise to racial integration in the NBA",
+   "telegram_message_id": 666
+  },
+  {
+   "central_claim": "UEFA Nations League: Format, rules, promotion and relegation explained, and how it affects Euro 2028 qualifying Sky Sports",
+   "central_knowledge_unit": "uefa nations league format rules promotion and relegation explained and how it affects euro 2028 qualifying sky sports",
+   "content_id": "cff3c98aa3aa460d",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "699ea104bbe8fdef",
+    "2153ef17cfc57a77"
+   ],
+   "legacy": true,
+   "normalized_subject": "uefa nations league format rules promotion and relegation explained and how it affects euro 2028 qualifying",
+   "people": [],
+   "published_at": "2026-11-29T21:44:41.770803+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "How to Play",
+   "source_urls": [
+    "skysports.com/football/news/13611545/uefa-nations-league-format-rules-promotion-and-relegation-explained-and-how-it-affects-euro-2028-qualifying"
+   ],
+   "sport_or_game": "UEFA Nations League: Format, rules, promotion and relegation explained, and how it affects Euro 2028 qualifying",
+   "telegram_message_id": 667
+  },
+  {
+   "central_claim": "Meet The World Cup Player Who Went From Least Known To Most Interesting Overnight FOX Sports",
+   "central_knowledge_unit": "meet the world cup player who went from least known to most interesting overnight fox sports",
+   "content_id": "68605f8c50e2fffd",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "4ad4a56e53d41dc0",
+    "e82c2f598d1b04f8"
+   ],
+   "legacy": true,
+   "normalized_subject": "meet the world cup player who went from least known to most interesting overnight",
+   "people": [],
+   "published_at": "2026-11-29T21:44:54.298485+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sport Discovery",
+   "source_urls": [
+    "foxsports.com/stories/soccer/world-cup-tim-payne-new-zealand-instagram"
+   ],
+   "sport_or_game": "Meet The World Cup Player Who Went From Least Known To Most Interesting Overnight",
+   "telegram_message_id": 668
+  },
+  {
+   "central_claim": "GM Hikaru Nakamura achieved one of the most astonishing feats in Bullet Brawl history on Saturday, winning the tournament despite missing more than 30 minutes of the event to record a YouTube recap of the Salesforce FIDE World Championship 2026. ...",
+   "central_knowledge_unit": "nakamura skips more than 30 minutes of bullet brawl still wins",
+   "content_id": "ecb7847a1601eb5d",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "ecb7847a1601eb5d",
+    "ee49cf30021b7446"
+   ],
+   "normalized_subject": "nakamura skips more than 30 minutes of bullet brawl still wins",
+   "people": [],
+   "published_at": "2026-11-30T11:31:27.186999+00:00",
+   "region": "",
+   "run_id": "2026-11-30-PM",
+   "sector": "Game Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 669
+  },
+  {
+   "central_claim": "Tabletop industry veteran Ryan Dancey loses Alderac COO job after saying AI can generate game ideas as good as some of his company’s designs BoardGameWire",
+   "central_knowledge_unit": "tabletop industry veteran ryan dancey loses alderac coo job after saying ai can generate game ideas as good as some of his company s designs",
+   "content_id": "50d9b0a615b46c6a",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "50d9b0a615b46c6a",
+    "0027f0894204e760"
+   ],
+   "normalized_subject": "tabletop industry veteran ryan dancey loses alderac coo job after saying ai can generate game ideas as good as some of his company s designs",
+   "people": [],
+   "published_at": "2026-11-30T11:31:39.222379+00:00",
+   "region": "",
+   "run_id": "2026-11-30-PM",
+   "sector": "New Tabletop Game Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 670
   }
  ],
  "schema": 1,
- "updated_at": "2026-11-29T21:44:54.298457+00:00"
+ "updated_at": "2026-11-30T11:31:39.222460+00:00"
 }

@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-11-29T21:44:50.457547+00:00",
-  "last_request_id": "a624cbc0fda84bce-CMH",
+  "last_ok": "2026-11-30T11:31:36.799524+00:00",
+  "last_request_id": "a62986d928944ca8-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-11-29T21:44:57.325717+00:00",
+ "last_run_at": "2026-11-30T11:31:42.244283+00:00",
  "ledger": {},
  "posts": [
   {
@@ -8978,6 +8978,48 @@
    "urls": [
     "foxsports.com/stories/soccer/world-cup-tim-payne-new-zealand-instagram"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Nakamura Skips More Than 30 Minutes Of Bullet Brawl, Still Wins",
+   "claim": "GM Hikaru Nakamura achieved one of the most astonishing feats in Bullet Brawl history on Saturday, winning the tournament despite missing more than 30 minutes of the event to record a YouTube recap of the Salesforce FIDE World Championship 2026. ...",
+   "desk": "evergreen_v1",
+   "format": "Game Discovery",
+   "headline": "Nakamura Wins Bullet Brawl After Skipping Over 30 Minutes",
+   "image_status": "verified_external",
+   "message_id": 669,
+   "normalized_subject": "Nakamura Skips More Than 30 Minutes Of Bullet Brawl, Still Wins",
+   "posted_at": "2026-11-30T11:31:27.187103+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-11-30-PM",
+   "sector": "Game Discovery",
+   "topic": "Nakamura Skips More Than 30 Minutes Of Bullet Brawl, Still Wins",
+   "urls": [
+    "chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-nov-28-2026"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Tabletop industry veteran Ryan Dancey loses Alderac COO job after saying AI can generate game ideas as good as some of his company’s designs",
+   "claim": "Tabletop industry veteran Ryan Dancey loses Alderac COO job after saying AI can generate game ideas as good as some of his company’s designs BoardGameWire",
+   "desk": "evergreen_v1",
+   "format": "New Tabletop Game Discovery",
+   "headline": "Ryan Dancey Dismissed as Alderac COO After AI Design Claim",
+   "image_status": "card_fallback",
+   "message_id": 670,
+   "normalized_subject": "Tabletop industry veteran Ryan Dancey loses Alderac COO job after saying AI can generate game ideas as good as some of his company’s designs",
+   "posted_at": "2026-11-30T11:31:39.222486+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-11-30-PM",
+   "sector": "New Tabletop Game Discovery",
+   "topic": "Tabletop industry veteran Ryan Dancey loses Alderac COO job after saying AI can generate game ideas as good as some of his company’s designs",
+   "urls": [
+    "boardgamewire.com/index.php/2026/02/19/tabletop-industry-veteran-ryan-dancey-loses-alderac-coo-job-after-saying-ai-can-generate-game-ideas-as-good-as-some-of-his-companys-designs"
+   ]
   }
  ],
  "runs": [],
@@ -9491,27 +9533,30 @@
     "published_sectors": [
      "Sports & Games People",
      "How to Play",
-     "Sport Discovery"
+     "Sport Discovery",
+     "Game Discovery",
+     "New Tabletop Game Discovery"
     ],
     "run_ids": [
-     "2026-11-30-AM"
+     "2026-11-30-AM",
+     "2026-11-30-PM"
     ]
    }
   },
-  "last_run_at": "2026-11-29T21:44:57.325679+00:00",
+  "last_run_at": "2026-11-30T11:31:42.244254+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-11-29T21:44:57.325656+00:00"
+    "updated_at": "2026-11-30T11:31:42.244232+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-11-29T21:44:57.325648+00:00"
+    "updated_at": "2026-11-30T11:31:42.244226+00:00"
    }
   },
   "publication": {
@@ -10539,6 +10584,16 @@
     "message_id": 668,
     "posted_at": "2026-11-29T21:44:54.298278+00:00",
     "status": "posted"
+   },
+   "2026-11-30-PM:evergreen:17f54aadfee98eee": {
+    "message_id": 670,
+    "posted_at": "2026-11-30T11:31:39.222266+00:00",
+    "status": "posted"
+   },
+   "2026-11-30-PM:evergreen:a05bdb4479980a64": {
+    "message_id": 669,
+    "posted_at": "2026-11-30T11:31:27.186912+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -11350,6 +11405,16 @@
      "How to Play",
      "Sport Discovery",
      "Sports & Games People"
+    ]
+   },
+   {
+    "at": "2026-11-30T11:31:42.244259+00:00",
+    "evergreen": 2,
+    "exit": 0,
+    "run_id": "2026-11-30-PM",
+    "used_sectors": [
+     "Game Discovery",
+     "New Tabletop Game Discovery"
     ]
    }
   ],
