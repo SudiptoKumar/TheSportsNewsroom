@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-11-30T11:31:36.799524+00:00",
-  "last_request_id": "a62986d928944ca8-CMH",
+  "last_ok": "2026-12-01T04:41:43.741604+00:00",
+  "last_request_id": "a62f6bce7aecbd22-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-11-30T11:31:42.244283+00:00",
+ "last_run_at": "2026-12-01T04:41:50.120389+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9020,6 +9020,48 @@
    "urls": [
     "boardgamewire.com/index.php/2026/02/19/tabletop-industry-veteran-ryan-dancey-loses-alderac-coo-job-after-saying-ai-can-generate-game-ideas-as-good-as-some-of-his-companys-designs"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "The History of the Southwest Classic: Arkansas Razorbacks vs. Texas A&M Aggies",
+   "claim": "The History of the Southwest Classic: Arkansas Razorbacks vs. Texas A&M Aggies Sports Illustrated",
+   "desk": "evergreen_v1",
+   "format": "Forgotten Game",
+   "headline": "Southwest Classic Rivalry Traces Roots Back to 1903 Matchup",
+   "image_status": "verified_external",
+   "message_id": 671,
+   "normalized_subject": "The History of the Southwest Classic: Arkansas Razorbacks vs. Texas A&M Aggies",
+   "posted_at": "2026-12-01T04:41:22.395140+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-01-AM",
+   "sector": "Forgotten Game",
+   "topic": "The History of the Southwest Classic: Arkansas Razorbacks vs. Texas A&M Aggies",
+   "urls": [
+    "si.com/college/arkansas/football/the-history-of-the-southwest-classic-arkansas-razorbacks-vs-texas-a-m-aggies-01m3hwbpg55j"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Square Enix & KessCo Announce New Final Fantasy Board Game",
+   "claim": "Square Enix & KessCo Announce New Final Fantasy Board Game Bleeding Cool News",
+   "desk": "evergreen_v1",
+   "format": "New Tabletop Game Discovery",
+   "headline": "Square Enix Teams with KessCo for Final Fantasy Board Game Series",
+   "image_status": "verified_external",
+   "message_id": 672,
+   "normalized_subject": "Square Enix & KessCo Announce New Final Fantasy Board Game",
+   "posted_at": "2026-12-01T04:41:47.099695+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-01-AM",
+   "sector": "New Tabletop Game Discovery",
+   "topic": "Square Enix & KessCo Announce New Final Fantasy Board Game",
+   "urls": [
+    "bleedingcool.com/games/square-enix-kessco-announce-new-final-fantasy-board-game"
+   ]
   }
  ],
  "runs": [],
@@ -9541,22 +9583,31 @@
      "2026-11-30-AM",
      "2026-11-30-PM"
     ]
+   },
+   "2026-12-01": {
+    "published_sectors": [
+     "Forgotten Game",
+     "New Tabletop Game Discovery"
+    ],
+    "run_ids": [
+     "2026-12-01-AM"
+    ]
    }
   },
-  "last_run_at": "2026-11-30T11:31:42.244254+00:00",
+  "last_run_at": "2026-12-01T04:41:50.120363+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-11-30T11:31:42.244232+00:00"
+    "updated_at": "2026-12-01T04:41:50.120343+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-11-30T11:31:42.244226+00:00"
+    "updated_at": "2026-12-01T04:41:50.120334+00:00"
    }
   },
   "publication": {
@@ -10594,6 +10645,16 @@
     "message_id": 669,
     "posted_at": "2026-11-30T11:31:27.186912+00:00",
     "status": "posted"
+   },
+   "2026-12-01-AM:evergreen:53c3579befc3b724": {
+    "message_id": 672,
+    "posted_at": "2026-12-01T04:41:47.099520+00:00",
+    "status": "posted"
+   },
+   "2026-12-01-AM:evergreen:996001eee7fbc564": {
+    "message_id": 671,
+    "posted_at": "2026-12-01T04:41:22.394963+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -11414,6 +11475,16 @@
     "run_id": "2026-11-30-PM",
     "used_sectors": [
      "Game Discovery",
+     "New Tabletop Game Discovery"
+    ]
+   },
+   {
+    "at": "2026-12-01T04:41:50.120367+00:00",
+    "evergreen": 2,
+    "exit": 0,
+    "run_id": "2026-12-01-AM",
+    "used_sectors": [
+     "Forgotten Game",
      "New Tabletop Game Discovery"
     ]
    }

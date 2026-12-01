@@ -19594,8 +19594,102 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 670
+  },
+  {
+   "central_claim": "GM Hikaru Nakamura achieved one of the most astonishing feats in Bullet Brawl history on Saturday, winning the tournament despite missing more than 30 minutes of the event to record a YouTube recap of the Salesforce FIDE World Championship 2026. ...",
+   "central_knowledge_unit": "gm hikaru nakamura achieved one of the most astonishing feats in bullet brawl history on saturday winning the tournament despite missing more than 30 minutes of the event to record a youtube recap of the salesforce fide ",
+   "content_id": "f30f1c3243e8f25f",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "ee49cf30021b7446",
+    "18b3eb1b0801bf00"
+   ],
+   "legacy": true,
+   "normalized_subject": "nakamura skips more than 30 minutes of bullet brawl still wins",
+   "people": [],
+   "published_at": "2026-11-30T11:31:27.187103+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Game Discovery",
+   "source_urls": [
+    "chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-nov-28-2026"
+   ],
+   "sport_or_game": "Nakamura Skips More Than 30 Minutes Of Bullet Brawl, Still Wins",
+   "telegram_message_id": 669
+  },
+  {
+   "central_claim": "Tabletop industry veteran Ryan Dancey loses Alderac COO job after saying AI can generate game ideas as good as some of his company’s designs BoardGameWire",
+   "central_knowledge_unit": "tabletop industry veteran ryan dancey loses alderac coo job after saying ai can generate game ideas as good as some of his company s designs boardgamewire",
+   "content_id": "ba92f07810418ff9",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "0027f0894204e760",
+    "b39d4fe8a97c8e05"
+   ],
+   "legacy": true,
+   "normalized_subject": "tabletop industry veteran ryan dancey loses alderac coo job after saying ai can generate game ideas as good as some of his company s designs",
+   "people": [],
+   "published_at": "2026-11-30T11:31:39.222486+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "New Tabletop Game Discovery",
+   "source_urls": [
+    "boardgamewire.com/index.php/2026/02/19/tabletop-industry-veteran-ryan-dancey-loses-alderac-coo-job-after-saying-ai-can-generate-game-ideas-as-good-as-some-of-his-companys-designs"
+   ],
+   "sport_or_game": "Tabletop industry veteran Ryan Dancey loses Alderac COO job after saying AI can generate game ideas as good as some of his company’s designs",
+   "telegram_message_id": 670
+  },
+  {
+   "central_claim": "The History of the Southwest Classic: Arkansas Razorbacks vs. Texas A&M Aggies Sports Illustrated",
+   "central_knowledge_unit": "the history of the southwest classic arkansas razorbacks vs texas a m aggies",
+   "content_id": "c5c38f1f2058a5eb",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "c5c38f1f2058a5eb",
+    "ddad368d89a8046b"
+   ],
+   "normalized_subject": "the history of the southwest classic arkansas razorbacks vs texas a m aggies",
+   "people": [],
+   "published_at": "2026-12-01T04:41:22.395049+00:00",
+   "region": "",
+   "run_id": "2026-12-01-AM",
+   "sector": "Forgotten Game",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 671
+  },
+  {
+   "central_claim": "Square Enix & KessCo Announce New Final Fantasy Board Game Bleeding Cool News",
+   "central_knowledge_unit": "square enix kessco announce new final fantasy board game",
+   "content_id": "06d88ee3a4c2ad84",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "06d88ee3a4c2ad84",
+    "49e0feab9abe9a3b"
+   ],
+   "normalized_subject": "square enix kessco announce new final fantasy board game",
+   "people": [],
+   "published_at": "2026-12-01T04:41:47.099613+00:00",
+   "region": "",
+   "run_id": "2026-12-01-AM",
+   "sector": "New Tabletop Game Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 672
   }
  ],
  "schema": 1,
- "updated_at": "2026-11-30T11:31:39.222460+00:00"
+ "updated_at": "2026-12-01T04:41:47.099673+00:00"
 }
