@@ -19688,8 +19688,102 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 672
+  },
+  {
+   "central_claim": "The History of the Southwest Classic: Arkansas Razorbacks vs. Texas A&M Aggies Sports Illustrated",
+   "central_knowledge_unit": "the history of the southwest classic arkansas razorbacks vs texas a m aggies sports illustrated",
+   "content_id": "9641ae674f6b22c6",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "ddad368d89a8046b",
+    "7e55bd471f6e629d"
+   ],
+   "legacy": true,
+   "normalized_subject": "the history of the southwest classic arkansas razorbacks vs texas a m aggies",
+   "people": [],
+   "published_at": "2026-12-01T04:41:22.395140+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Forgotten Game",
+   "source_urls": [
+    "si.com/college/arkansas/football/the-history-of-the-southwest-classic-arkansas-razorbacks-vs-texas-a-m-aggies-01m3hwbpg55j"
+   ],
+   "sport_or_game": "The History of the Southwest Classic: Arkansas Razorbacks vs. Texas A&M Aggies",
+   "telegram_message_id": 671
+  },
+  {
+   "central_claim": "Square Enix & KessCo Announce New Final Fantasy Board Game Bleeding Cool News",
+   "central_knowledge_unit": "square enix kessco announce new final fantasy board game bleeding cool news",
+   "content_id": "1882bf4caa796d1d",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "49e0feab9abe9a3b",
+    "60a59a4043af6e84"
+   ],
+   "legacy": true,
+   "normalized_subject": "square enix kessco announce new final fantasy board game",
+   "people": [],
+   "published_at": "2026-12-01T04:41:47.099695+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "New Tabletop Game Discovery",
+   "source_urls": [
+    "bleedingcool.com/games/square-enix-kessco-announce-new-final-fantasy-board-game"
+   ],
+   "sport_or_game": "Square Enix & KessCo Announce New Final Fantasy Board Game",
+   "telegram_message_id": 672
+  },
+  {
+   "central_claim": "NFL's mysterious one-point safety: The bizarre scoring play that's never happened and how it finally could CBS Sports",
+   "central_knowledge_unit": "nfl s mysterious one point safety the bizarre scoring play that s never happened and how it finally could",
+   "content_id": "e3534cd89f6dea59",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "e3534cd89f6dea59",
+    "d2b0894ac1adf16b"
+   ],
+   "normalized_subject": "nfl s mysterious one point safety the bizarre scoring play that s never happened and how it finally could",
+   "people": [],
+   "published_at": "2026-12-02T12:26:51.658437+00:00",
+   "region": "",
+   "run_id": "2026-12-02-PM",
+   "sector": "Rule Check",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 673
+  },
+  {
+   "central_claim": "Study: Popular culture drives Gen Z sports fandom Sports Business Journal",
+   "central_knowledge_unit": "study popular culture drives gen z sports fandom",
+   "content_id": "c8a73fe574976454",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "c8a73fe574976454",
+    "ede030de5a9b74a1"
+   ],
+   "normalized_subject": "study popular culture drives gen z sports fandom",
+   "people": [],
+   "published_at": "2026-12-02T12:27:17.225868+00:00",
+   "region": "",
+   "run_id": "2026-12-02-PM",
+   "sector": "New Sport Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 674
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-01T04:41:47.099673+00:00"
+ "updated_at": "2026-12-02T12:27:17.225918+00:00"
 }
