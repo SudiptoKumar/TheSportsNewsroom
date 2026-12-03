@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-02T12:27:13.817327+00:00",
-  "last_request_id": "a63a5311491428f0-DFW",
+  "last_ok": "2026-12-03T16:32:43.823673+00:00",
+  "last_request_id": "a643f80f7847a2a1-ORD",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-02T12:27:20.241773+00:00",
+ "last_run_at": "2026-12-03T16:32:49.133382+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9104,6 +9104,48 @@
    "urls": [
     "sportsbusinessjournal.com/Articles/2026/07/20/study-popular-culture-drives-gen-z-sports-fandom"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Meet the five female champions who made sports history",
+   "claim": "Meet the five female champions who made sports history Guinness World Records",
+   "desk": "evergreen_v1",
+   "format": "First / Last / Only",
+   "headline": "Guinness World Records Highlights Five Female Sports Trailblazers",
+   "image_status": "verified_external",
+   "message_id": 675,
+   "normalized_subject": "Meet the five female champions who made sports history",
+   "posted_at": "2026-12-03T16:32:09.762911+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-03-PM",
+   "sector": "First / Last / Only",
+   "topic": "Meet the five female champions who made sports history",
+   "urls": [
+    "guinnessworldrecords.com/news/2025/6/discover-the-five-women-who-made-sports-history"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Summer Olympics: 128 years of history in 5 charts",
+   "claim": "Summer Olympics: 128 years of history in 5 charts EarthSky",
+   "desk": "evergreen_v1",
+   "format": "Then vs Now",
+   "headline": "Summer Olympics Mark 128 Years Through Five Insightful Charts",
+   "image_status": "verified_external",
+   "message_id": 676,
+   "normalized_subject": "Summer Olympics: 128 years of history in 5 charts",
+   "posted_at": "2026-12-03T16:32:46.104203+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-03-PM",
+   "sector": "Then vs Now",
+   "topic": "Summer Olympics: 128 years of history in 5 charts",
+   "urls": [
+    "earthsky.org/human-world/summer-olympics-128-years-history-5-charts"
+   ]
   }
  ],
  "runs": [],
@@ -9643,22 +9685,31 @@
     "run_ids": [
      "2026-12-02-PM"
     ]
+   },
+   "2026-12-03": {
+    "published_sectors": [
+     "First / Last / Only",
+     "Then vs Now"
+    ],
+    "run_ids": [
+     "2026-12-03-PM"
+    ]
    }
   },
-  "last_run_at": "2026-12-02T12:27:20.241747+00:00",
+  "last_run_at": "2026-12-03T16:32:49.133349+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-02T12:27:20.241726+00:00"
+    "updated_at": "2026-12-03T16:32:49.133322+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-02T12:27:20.241722+00:00"
+    "updated_at": "2026-12-03T16:32:49.133314+00:00"
    }
   },
   "publication": {
@@ -10716,6 +10767,16 @@
     "message_id": 673,
     "posted_at": "2026-12-02T12:26:51.658350+00:00",
     "status": "posted"
+   },
+   "2026-12-03-PM:evergreen:3d8c8d3bad19eba1": {
+    "message_id": 675,
+    "posted_at": "2026-12-03T16:32:09.762717+00:00",
+    "status": "posted"
+   },
+   "2026-12-03-PM:evergreen:4ee3b321728ba0d5": {
+    "message_id": 676,
+    "posted_at": "2026-12-03T16:32:46.103970+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -11557,6 +11618,16 @@
     "used_sectors": [
      "New Sport Discovery",
      "Rule Check"
+    ]
+   },
+   {
+    "at": "2026-12-03T16:32:49.133355+00:00",
+    "evergreen": 2,
+    "exit": 0,
+    "run_id": "2026-12-03-PM",
+    "used_sectors": [
+     "First / Last / Only",
+     "Then vs Now"
     ]
    }
   ],

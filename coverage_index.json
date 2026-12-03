@@ -19782,8 +19782,102 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 674
+  },
+  {
+   "central_claim": "NFL's mysterious one-point safety: The bizarre scoring play that's never happened and how it finally could CBS Sports",
+   "central_knowledge_unit": "nfl s mysterious one point safety the bizarre scoring play that s never happened and how it finally could cbs sports",
+   "content_id": "9bf50d644f6ea9a4",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "d2b0894ac1adf16b",
+    "3a8568988949f29a"
+   ],
+   "legacy": true,
+   "normalized_subject": "nfl s mysterious one point safety the bizarre scoring play that s never happened and how it finally could",
+   "people": [],
+   "published_at": "2026-12-02T12:26:51.658522+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Rule Check",
+   "source_urls": [
+    "cbssports.com/nfl/news/nfl-one-point-safety-explained"
+   ],
+   "sport_or_game": "NFL's mysterious one-point safety: The bizarre scoring play that's never happened and how it finally could",
+   "telegram_message_id": 673
+  },
+  {
+   "central_claim": "Study: Popular culture drives Gen Z sports fandom Sports Business Journal",
+   "central_knowledge_unit": "study popular culture drives gen z sports fandom sports business journal",
+   "content_id": "a4b88d5d9e5d6680",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "ede030de5a9b74a1",
+    "e9bcc8ff6deb4d02"
+   ],
+   "legacy": true,
+   "normalized_subject": "study popular culture drives gen z sports fandom",
+   "people": [],
+   "published_at": "2026-12-02T12:27:17.225938+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "New Sport Discovery",
+   "source_urls": [
+    "sportsbusinessjournal.com/Articles/2026/07/20/study-popular-culture-drives-gen-z-sports-fandom"
+   ],
+   "sport_or_game": "Study: Popular culture drives Gen Z sports fandom",
+   "telegram_message_id": 674
+  },
+  {
+   "central_claim": "Meet the five female champions who made sports history Guinness World Records",
+   "central_knowledge_unit": "meet the five female champions who made sports history",
+   "content_id": "32acc6faeb4aa0ec",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "32acc6faeb4aa0ec",
+    "97148b3286a2d161"
+   ],
+   "normalized_subject": "meet the five female champions who made sports history",
+   "people": [],
+   "published_at": "2026-12-03T16:32:09.762805+00:00",
+   "region": "",
+   "run_id": "2026-12-03-PM",
+   "sector": "First / Last / Only",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 675
+  },
+  {
+   "central_claim": "Summer Olympics: 128 years of history in 5 charts EarthSky",
+   "central_knowledge_unit": "summer olympics 128 years of history in 5 charts",
+   "content_id": "cde196e8605e9790",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "cde196e8605e9790",
+    "e14c80cfd1c8d028"
+   ],
+   "normalized_subject": "summer olympics 128 years of history in 5 charts",
+   "people": [],
+   "published_at": "2026-12-03T16:32:46.104068+00:00",
+   "region": "",
+   "run_id": "2026-12-03-PM",
+   "sector": "Then vs Now",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 676
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-02T12:27:17.225918+00:00"
+ "updated_at": "2026-12-03T16:32:46.104138+00:00"
 }
