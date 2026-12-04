@@ -19971,8 +19971,125 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 678
+  },
+  {
+   "central_claim": "Formula One (F1) | History, 2026 Schedule, Drivers, Teams, Grand Prix, Drive to Survive, & Facts Britannica",
+   "central_knowledge_unit": "formula one f1 history 2026 schedule drivers teams grand prix drive to survive facts britannica",
+   "content_id": "4937bee83e9a2f7d",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "118728336bb31d40",
+    "db09a53b3015baf6"
+   ],
+   "legacy": true,
+   "normalized_subject": "formula one f1 history 2026 schedule drivers teams grand prix drive to survive facts",
+   "people": [],
+   "published_at": "2026-12-04T13:55:09.979194+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sport Origin",
+   "source_urls": [
+    "britannica.com/sports/Formula-One-automobile-racing"
+   ],
+   "sport_or_game": "Formula One (F1) | History, 2026 Schedule, Drivers, Teams, Grand Prix, Drive to Survive, & Facts",
+   "telegram_message_id": 677
+  },
+  {
+   "central_claim": "This Day in Sports History: December 4 102.7 Coyote Country",
+   "central_knowledge_unit": "this day in sports history december 4 102 7 coyote country",
+   "content_id": "fcb8f1237865c06c",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "2db301538205b749",
+    "839b2dc6b3510787"
+   ],
+   "legacy": true,
+   "normalized_subject": "this day in sports history december 4 102 7 coyote country",
+   "people": [],
+   "published_at": "2026-12-04T13:55:34.866831+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "coyotecountrylv.com/2026/12/04/this-day-in-sports-history-december-4-2"
+   ],
+   "sport_or_game": "This Day in Sports History: December 4 - 102.7 Coyote Country",
+   "telegram_message_id": 678
+  },
+  {
+   "central_claim": "After another humbling College Football Playoff showing, the SEC no longer deserves the benefit of the doubt CBS Sports",
+   "central_knowledge_unit": "after another humbling college football playoff showing the sec no longer deserves the benefit of the doubt",
+   "content_id": "6ca7f3f736c61f7e",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "6ca7f3f736c61f7e",
+    "54f13a80235b06d3"
+   ],
+   "normalized_subject": "after another humbling college football playoff showing the sec no longer deserves the benefit of the doubt",
+   "people": [],
+   "published_at": "2026-12-04T22:12:05.639068+00:00",
+   "region": "",
+   "run_id": "2026-12-05-AM",
+   "sector": "Forgotten Sport",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 679
+  },
+  {
+   "central_claim": "Here are the longest lockouts, labor strikes in professional sports history LiveNOW from FOX",
+   "central_knowledge_unit": "here are the longest lockouts labor strikes in professional sports history livenow from fox",
+   "content_id": "00626066005a4c5d",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "00626066005a4c5d",
+    "3d370cf8512b0f50"
+   ],
+   "normalized_subject": "here are the longest lockouts labor strikes in professional sports history livenow from fox",
+   "people": [],
+   "published_at": "2026-12-04T22:12:30.825708+00:00",
+   "region": "",
+   "run_id": "2026-12-05-AM",
+   "sector": "On This Date",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 680
+  },
+  {
+   "central_claim": "Houston City Councilman Edward Pollard Joins HCU Athletics for Black History Month Houston Christian University Athletics",
+   "central_knowledge_unit": "houston city councilman edward pollard joins hcu athletics for black history month houston christian university athletics",
+   "content_id": "e3543df95003c1d1",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "e3543df95003c1d1",
+    "9dc1d48cd7a41eff"
+   ],
+   "normalized_subject": "houston city councilman edward pollard joins hcu athletics for black history month houston christian university athletics",
+   "people": [],
+   "published_at": "2026-12-04T22:12:42.877654+00:00",
+   "region": "",
+   "run_id": "2026-12-05-AM",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 681
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-04T13:55:34.866810+00:00"
+ "updated_at": "2026-12-04T22:12:42.877718+00:00"
 }

@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-04T13:55:32.617165+00:00",
-  "last_request_id": "a64b4f2f0cdbe895-CMH",
+  "last_ok": "2026-12-04T22:12:41.309342+00:00",
+  "last_request_id": "a64e276cba704709-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-04T13:55:37.885013+00:00",
+ "last_run_at": "2026-12-04T22:12:45.897697+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9189,6 +9189,69 @@
    "urls": [
     "coyotecountrylv.com/2026/12/04/this-day-in-sports-history-december-4-2"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "After another humbling College Football Playoff showing, the SEC no longer deserves the benefit of the doubt",
+   "claim": "After another humbling College Football Playoff showing, the SEC no longer deserves the benefit of the doubt CBS Sports",
+   "desk": "evergreen_v1",
+   "format": "Forgotten Sport",
+   "headline": "SEC’s Playoff Drought Deepens After Fifth Team’s Fiesta Bowl Loss",
+   "image_status": "verified_external",
+   "message_id": 679,
+   "normalized_subject": "After another humbling College Football Playoff showing, the SEC no longer deserves the benefit of the doubt",
+   "posted_at": "2026-12-04T22:12:05.639161+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-05-AM",
+   "sector": "Forgotten Sport",
+   "topic": "After another humbling College Football Playoff showing, the SEC no longer deserves the benefit of the doubt",
+   "urls": [
+    "cbssports.com/college-football/news/college-football-playoff-sec-no-longer-deserves-benefit-of-doubt"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Here are the longest lockouts, labor strikes in professional sports history - LiveNOW from FOX",
+   "claim": "Here are the longest lockouts, labor strikes in professional sports history LiveNOW from FOX",
+   "desk": "evergreen_v1",
+   "format": "On This Date",
+   "headline": "NHL Holds Record with 319-Day Work Stoppage",
+   "image_status": "verified_external",
+   "message_id": 680,
+   "normalized_subject": "Here are the longest lockouts, labor strikes in professional sports history - LiveNOW from FOX",
+   "posted_at": "2026-12-04T22:12:30.825797+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-05-AM",
+   "sector": "On This Date",
+   "topic": "Here are the longest lockouts, labor strikes in professional sports history - LiveNOW from FOX",
+   "urls": [
+    "livenowfox.com/sports/longest-lockouts-strikes-sports-history"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Houston City Councilman Edward Pollard Joins HCU Athletics for Black History Month - Houston Christian University Athletics",
+   "claim": "Houston City Councilman Edward Pollard Joins HCU Athletics for Black History Month Houston Christian University Athletics",
+   "desk": "evergreen_v1",
+   "format": "Sports & Games People",
+   "headline": "Councilman Edward Pollard Engages HCU Athletes for Black History Month",
+   "image_status": "verified_external",
+   "message_id": 681,
+   "normalized_subject": "Houston City Councilman Edward Pollard Joins HCU Athletics for Black History Month - Houston Christian University Athletics",
+   "posted_at": "2026-12-04T22:12:42.877739+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-05-AM",
+   "sector": "Sports & Games People",
+   "topic": "Houston City Councilman Edward Pollard Joins HCU Athletics for Black History Month - Houston Christian University Athletics",
+   "urls": [
+    "hcuhuskies.com/news/2026/2/12/general-houston-city-councilman-edward-pollard-joins-hcu-athletics-for-black-history-month.aspx"
+   ]
   }
  ],
  "runs": [],
@@ -9746,22 +9809,32 @@
     "run_ids": [
      "2026-12-04-PM"
     ]
+   },
+   "2026-12-05": {
+    "published_sectors": [
+     "Forgotten Sport",
+     "On This Date",
+     "Sports & Games People"
+    ],
+    "run_ids": [
+     "2026-12-05-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-04T13:55:37.884987+00:00",
+  "last_run_at": "2026-12-04T22:12:45.897672+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-04T13:55:37.884965+00:00"
+    "updated_at": "2026-12-04T22:12:45.897655+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-04T13:55:37.884959+00:00"
+    "updated_at": "2026-12-04T22:12:45.897651+00:00"
    }
   },
   "publication": {
@@ -10839,6 +10912,21 @@
     "message_id": 678,
     "posted_at": "2026-12-04T13:55:34.866662+00:00",
     "status": "posted"
+   },
+   "2026-12-05-AM:evergreen:9ebd6875f645937c": {
+    "message_id": 680,
+    "posted_at": "2026-12-04T22:12:30.825603+00:00",
+    "status": "posted"
+   },
+   "2026-12-05-AM:evergreen:cd66fc42bf5f3eae": {
+    "message_id": 681,
+    "posted_at": "2026-12-04T22:12:42.877554+00:00",
+    "status": "posted"
+   },
+   "2026-12-05-AM:evergreen:d3a6f00a118f13b8": {
+    "message_id": 679,
+    "posted_at": "2026-12-04T22:12:05.638978+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -11700,6 +11788,17 @@
     "used_sectors": [
      "On This Date",
      "Sport Origin"
+    ]
+   },
+   {
+    "at": "2026-12-04T22:12:45.897675+00:00",
+    "evergreen": 3,
+    "exit": 0,
+    "run_id": "2026-12-05-AM",
+    "used_sectors": [
+     "Forgotten Sport",
+     "On This Date",
+     "Sports & Games People"
     ]
    }
   ],
