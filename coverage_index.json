@@ -19876,8 +19876,103 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 676
+  },
+  {
+   "central_claim": "Meet the five female champions who made sports history Guinness World Records",
+   "central_knowledge_unit": "meet the five female champions who made sports history guinness world records",
+   "content_id": "435d1b897a653009",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "97148b3286a2d161",
+    "6eb81e076e6ba087"
+   ],
+   "legacy": true,
+   "normalized_subject": "meet the five female champions who made sports history",
+   "people": [],
+   "published_at": "2026-12-03T16:32:09.762911+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "First / Last / Only",
+   "source_urls": [
+    "guinnessworldrecords.com/news/2025/6/discover-the-five-women-who-made-sports-history"
+   ],
+   "sport_or_game": "Meet the five female champions who made sports history",
+   "telegram_message_id": 675
+  },
+  {
+   "central_claim": "Summer Olympics: 128 years of history in 5 charts EarthSky",
+   "central_knowledge_unit": "summer olympics 128 years of history in 5 charts earthsky",
+   "content_id": "41bd861afc87d9fb",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "e14c80cfd1c8d028",
+    "dcf675d3b008ed8d"
+   ],
+   "legacy": true,
+   "normalized_subject": "summer olympics 128 years of history in 5 charts",
+   "people": [],
+   "published_at": "2026-12-03T16:32:46.104203+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Then vs Now",
+   "source_urls": [
+    "earthsky.org/human-world/summer-olympics-128-years-history-5-charts"
+   ],
+   "sport_or_game": "Summer Olympics: 128 years of history in 5 charts",
+   "telegram_message_id": 676
+  },
+  {
+   "central_claim": "Formula One (F1) | History, 2026 Schedule, Drivers, Teams, Grand Prix, Drive to Survive, & Facts Britannica",
+   "central_knowledge_unit": "formula one f1 history 2026 schedule drivers teams grand prix drive to survive facts",
+   "content_id": "49e0ef74178086b8",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "49e0ef74178086b8",
+    "118728336bb31d40"
+   ],
+   "normalized_subject": "formula one f1 history 2026 schedule drivers teams grand prix drive to survive facts",
+   "people": [],
+   "published_at": "2026-12-04T13:55:09.979098+00:00",
+   "region": "",
+   "run_id": "2026-12-04-PM",
+   "sector": "Sport Origin",
+   "source_urls": [
+    "",
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 677
+  },
+  {
+   "central_claim": "This Day in Sports History: December 4 102.7 Coyote Country",
+   "central_knowledge_unit": "this day in sports history december 4 102 7 coyote country",
+   "content_id": "5dd900f2d9cc15d0",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "5dd900f2d9cc15d0",
+    "2db301538205b749"
+   ],
+   "normalized_subject": "this day in sports history december 4 102 7 coyote country",
+   "people": [],
+   "published_at": "2026-12-04T13:55:34.866755+00:00",
+   "region": "",
+   "run_id": "2026-12-04-PM",
+   "sector": "On This Date",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 678
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-03T16:32:46.104138+00:00"
+ "updated_at": "2026-12-04T13:55:34.866810+00:00"
 }

@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-03T16:32:43.823673+00:00",
-  "last_request_id": "a643f80f7847a2a1-ORD",
+  "last_ok": "2026-12-04T13:55:32.617165+00:00",
+  "last_request_id": "a64b4f2f0cdbe895-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-03T16:32:49.133382+00:00",
+ "last_run_at": "2026-12-04T13:55:37.885013+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9146,6 +9146,49 @@
    "urls": [
     "earthsky.org/human-world/summer-olympics-128-years-history-5-charts"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Formula One (F1) | History, 2026 Schedule, Drivers, Teams, Grand Prix, Drive to Survive, & Facts",
+   "claim": "Formula One (F1) | History, 2026 Schedule, Drivers, Teams, Grand Prix, Drive to Survive, & Facts Britannica",
+   "desk": "evergreen_v1",
+   "format": "Sport Origin",
+   "headline": "Britannica Offers Comprehensive Overview of Formula One History and 2026 Season",
+   "image_status": "card_fallback",
+   "message_id": 677,
+   "normalized_subject": "Formula One (F1) | History, 2026 Schedule, Drivers, Teams, Grand Prix, Drive to Survive, & Facts",
+   "posted_at": "2026-12-04T13:55:09.979194+00:00",
+   "research_urls": [
+    "",
+    ""
+   ],
+   "run_id": "2026-12-04-PM",
+   "sector": "Sport Origin",
+   "topic": "Formula One (F1) | History, 2026 Schedule, Drivers, Teams, Grand Prix, Drive to Survive, & Facts",
+   "urls": [
+    "britannica.com/sports/Formula-One-automobile-racing"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "This Day in Sports History: December 4 - 102.7 Coyote Country",
+   "claim": "This Day in Sports History: December 4 102.7 Coyote Country",
+   "desk": "evergreen_v1",
+   "format": "On This Date",
+   "headline": "December 4 Marks the First Grey Cup Championship",
+   "image_status": "verified_external",
+   "message_id": 678,
+   "normalized_subject": "This Day in Sports History: December 4 - 102.7 Coyote Country",
+   "posted_at": "2026-12-04T13:55:34.866831+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-04-PM",
+   "sector": "On This Date",
+   "topic": "This Day in Sports History: December 4 - 102.7 Coyote Country",
+   "urls": [
+    "coyotecountrylv.com/2026/12/04/this-day-in-sports-history-december-4-2"
+   ]
   }
  ],
  "runs": [],
@@ -9694,22 +9737,31 @@
     "run_ids": [
      "2026-12-03-PM"
     ]
+   },
+   "2026-12-04": {
+    "published_sectors": [
+     "Sport Origin",
+     "On This Date"
+    ],
+    "run_ids": [
+     "2026-12-04-PM"
+    ]
    }
   },
-  "last_run_at": "2026-12-03T16:32:49.133349+00:00",
+  "last_run_at": "2026-12-04T13:55:37.884987+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-03T16:32:49.133322+00:00"
+    "updated_at": "2026-12-04T13:55:37.884965+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-03T16:32:49.133314+00:00"
+    "updated_at": "2026-12-04T13:55:37.884959+00:00"
    }
   },
   "publication": {
@@ -10777,6 +10829,16 @@
     "message_id": 676,
     "posted_at": "2026-12-03T16:32:46.103970+00:00",
     "status": "posted"
+   },
+   "2026-12-04-PM:evergreen:70921ec8f16147a8": {
+    "message_id": 677,
+    "posted_at": "2026-12-04T13:55:09.979007+00:00",
+    "status": "posted"
+   },
+   "2026-12-04-PM:evergreen:839b2dc6b3510787": {
+    "message_id": 678,
+    "posted_at": "2026-12-04T13:55:34.866662+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -11628,6 +11690,16 @@
     "used_sectors": [
      "First / Last / Only",
      "Then vs Now"
+    ]
+   },
+   {
+    "at": "2026-12-04T13:55:37.884991+00:00",
+    "evergreen": 2,
+    "exit": 0,
+    "run_id": "2026-12-04-PM",
+    "used_sectors": [
+     "On This Date",
+     "Sport Origin"
     ]
    }
   ],
