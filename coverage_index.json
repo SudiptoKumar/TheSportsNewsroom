@@ -20160,8 +20160,77 @@
    ],
    "sport_or_game": "Houston City Councilman Edward Pollard Joins HCU Athletics for Black History Month - Houston Christian University Athletics",
    "telegram_message_id": 681
+  },
+  {
+   "central_claim": "This Day in Sports History: December 2 94.7 WCSX",
+   "central_knowledge_unit": "this day in sports history december 2 94 7 wcsx",
+   "content_id": "1db44f72edd7cae1",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "1db44f72edd7cae1",
+    "fc6c869eee872d8a"
+   ],
+   "normalized_subject": "this day in sports history december 2 94 7 wcsx",
+   "people": [],
+   "published_at": "2026-12-05T21:55:06.012818+00:00",
+   "region": "",
+   "run_id": "2026-12-06-AM",
+   "sector": "On This Date",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 682
+  },
+  {
+   "central_claim": "Gen Con 2026: How Vampire Survivors' Board Game Adaptation Outsmarts Veteran Tabletop Designers DualShockers",
+   "central_knowledge_unit": "gen con 2026 how vampire survivors board game adaptation outsmarts veteran tabletop designers",
+   "content_id": "474b59b73422b12b",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "474b59b73422b12b",
+    "931db02b913245af"
+   ],
+   "normalized_subject": "gen con 2026 how vampire survivors board game adaptation outsmarts veteran tabletop designers",
+   "people": [],
+   "published_at": "2026-12-05T21:55:19.947604+00:00",
+   "region": "",
+   "run_id": "2026-12-06-AM",
+   "sector": "New Tabletop Game Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 683
+  },
+  {
+   "central_claim": "Raksha Khadse Stresses Need To Promote Emerging Sports Rediff.com",
+   "central_knowledge_unit": "raksha khadse stresses need to promote emerging sports",
+   "content_id": "6d657653b6250b10",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "6d657653b6250b10",
+    "980ad6717c579169"
+   ],
+   "normalized_subject": "raksha khadse stresses need to promote emerging sports",
+   "people": [],
+   "published_at": "2026-12-05T21:55:30.207894+00:00",
+   "region": "",
+   "run_id": "2026-12-06-AM",
+   "sector": "New Sport Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 684
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-05T10:36:38.958027+00:00"
+ "updated_at": "2026-12-05T21:55:30.207979+00:00"
 }

@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-05T10:38:43.948718+00:00",
-  "last_request_id": "a6526c423b5fd6dc-CMH",
+  "last_ok": "2026-12-05T21:55:28.242378+00:00",
+  "last_request_id": "a6564b93af22491d-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-05T10:38:43.949359+00:00",
+ "last_run_at": "2026-12-05T21:55:33.236684+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9252,6 +9252,69 @@
    "urls": [
     "hcuhuskies.com/news/2026/2/12/general-houston-city-councilman-edward-pollard-joins-hcu-athletics-for-black-history-month.aspx"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "This Day in Sports History: December 2 - 94.7 WCSX",
+   "claim": "This Day in Sports History: December 2 94.7 WCSX",
+   "desk": "evergreen_v1",
+   "format": "On This Date",
+   "headline": "Tommy Burns Defends Heavyweight Title on December 2, 1907",
+   "image_status": "verified_external",
+   "message_id": 682,
+   "normalized_subject": "This Day in Sports History: December 2 - 94.7 WCSX",
+   "posted_at": "2026-12-05T21:55:06.012924+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-06-AM",
+   "sector": "On This Date",
+   "topic": "This Day in Sports History: December 2 - 94.7 WCSX",
+   "urls": [
+    "wcsx.com/2026/12/02/this-day-in-sports-history-december-2-2"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Gen Con 2026: How Vampire Survivors' Board Game Adaptation Outsmarts Veteran Tabletop Designers",
+   "claim": "Gen Con 2026: How Vampire Survivors' Board Game Adaptation Outsmarts Veteran Tabletop Designers DualShockers",
+   "desk": "evergreen_v1",
+   "format": "New Tabletop Game Discovery",
+   "headline": "Vampire Survivors Board Game Outsmarts Veteran Designers at Gen Con 2026",
+   "image_status": "card_fallback",
+   "message_id": 683,
+   "normalized_subject": "Gen Con 2026: How Vampire Survivors' Board Game Adaptation Outsmarts Veteran Tabletop Designers",
+   "posted_at": "2026-12-05T21:55:19.947715+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-06-AM",
+   "sector": "New Tabletop Game Discovery",
+   "topic": "Gen Con 2026: How Vampire Survivors' Board Game Adaptation Outsmarts Veteran Tabletop Designers",
+   "urls": [
+    "dualshockers.com/how-vampire-survivors-board-game-adaptation-outsmarts-veteran-tabletop-designers"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Raksha Khadse Stresses Need To Promote Emerging Sports",
+   "claim": "Raksha Khadse Stresses Need To Promote Emerging Sports Rediff.com",
+   "desk": "evergreen_v1",
+   "format": "New Sport Discovery",
+   "headline": "Union Minister Khadse Calls for Boosting Emerging Sports at Pickleball Launch",
+   "image_status": "verified_external",
+   "message_id": 684,
+   "normalized_subject": "Raksha Khadse Stresses Need To Promote Emerging Sports",
+   "posted_at": "2026-12-05T21:55:30.208010+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-06-AM",
+   "sector": "New Sport Discovery",
+   "topic": "Raksha Khadse Stresses Need To Promote Emerging Sports",
+   "urls": [
+    "rediff.com/sports/report/khadse-stresses-promotion-of-emerging-sports-and-participation/20261205.htm"
+   ]
   }
  ],
  "runs": [],
@@ -9820,22 +9883,32 @@
      "2026-12-05-AM",
      "2026-12-05-PM"
     ]
+   },
+   "2026-12-06": {
+    "published_sectors": [
+     "On This Date",
+     "New Tabletop Game Discovery",
+     "New Sport Discovery"
+    ],
+    "run_ids": [
+     "2026-12-06-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-05T10:38:43.949345+00:00",
+  "last_run_at": "2026-12-05T21:55:33.236638+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-05T10:38:43.949333+00:00"
+    "updated_at": "2026-12-05T21:55:33.236606+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-05T10:38:43.949329+00:00"
+    "updated_at": "2026-12-05T21:55:33.236597+00:00"
    }
   },
   "publication": {
@@ -10928,6 +11001,21 @@
     "message_id": 679,
     "posted_at": "2026-12-04T22:12:05.638978+00:00",
     "status": "posted"
+   },
+   "2026-12-06-AM:evergreen:68ca0355b429d445": {
+    "message_id": 684,
+    "posted_at": "2026-12-05T21:55:30.207793+00:00",
+    "status": "posted"
+   },
+   "2026-12-06-AM:evergreen:deb9ce85691916d1": {
+    "message_id": 683,
+    "posted_at": "2026-12-05T21:55:19.947501+00:00",
+    "status": "posted"
+   },
+   "2026-12-06-AM:evergreen:eca5270a15a250db": {
+    "message_id": 682,
+    "posted_at": "2026-12-05T21:55:06.012733+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -11808,6 +11896,17 @@
     "exit": 0,
     "run_id": "2026-12-05-PM",
     "used_sectors": []
+   },
+   {
+    "at": "2026-12-05T21:55:33.236647+00:00",
+    "evergreen": 3,
+    "exit": 0,
+    "run_id": "2026-12-06-AM",
+    "used_sectors": [
+     "New Sport Discovery",
+     "New Tabletop Game Discovery",
+     "On This Date"
+    ]
    }
   ],
   "schema": 1
