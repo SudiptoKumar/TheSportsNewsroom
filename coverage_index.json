@@ -20088,8 +20088,80 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 681
+  },
+  {
+   "central_claim": "After another humbling College Football Playoff showing, the SEC no longer deserves the benefit of the doubt CBS Sports",
+   "central_knowledge_unit": "after another humbling college football playoff showing the sec no longer deserves the benefit of the doubt cbs sports",
+   "content_id": "9b621b7c7b0f3f8a",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "54f13a80235b06d3",
+    "a43931071a5813a0"
+   ],
+   "legacy": true,
+   "normalized_subject": "after another humbling college football playoff showing the sec no longer deserves the benefit of the doubt",
+   "people": [],
+   "published_at": "2026-12-04T22:12:05.639161+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Forgotten Sport",
+   "source_urls": [
+    "cbssports.com/college-football/news/college-football-playoff-sec-no-longer-deserves-benefit-of-doubt"
+   ],
+   "sport_or_game": "After another humbling College Football Playoff showing, the SEC no longer deserves the benefit of the doubt",
+   "telegram_message_id": 679
+  },
+  {
+   "central_claim": "Here are the longest lockouts, labor strikes in professional sports history LiveNOW from FOX",
+   "central_knowledge_unit": "here are the longest lockouts labor strikes in professional sports history livenow from fox",
+   "content_id": "acfc313c454eb578",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "3d370cf8512b0f50",
+    "9ebd6875f645937c"
+   ],
+   "legacy": true,
+   "normalized_subject": "here are the longest lockouts labor strikes in professional sports history livenow from fox",
+   "people": [],
+   "published_at": "2026-12-04T22:12:30.825797+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "livenowfox.com/sports/longest-lockouts-strikes-sports-history"
+   ],
+   "sport_or_game": "Here are the longest lockouts, labor strikes in professional sports history - LiveNOW from FOX",
+   "telegram_message_id": 680
+  },
+  {
+   "central_claim": "Houston City Councilman Edward Pollard Joins HCU Athletics for Black History Month Houston Christian University Athletics",
+   "central_knowledge_unit": "houston city councilman edward pollard joins hcu athletics for black history month houston christian university athletics",
+   "content_id": "aa01c3e5ce15904a",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "9dc1d48cd7a41eff",
+    "cd66fc42bf5f3eae"
+   ],
+   "legacy": true,
+   "normalized_subject": "houston city councilman edward pollard joins hcu athletics for black history month houston christian university athletics",
+   "people": [],
+   "published_at": "2026-12-04T22:12:42.877739+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    "hcuhuskies.com/news/2026/2/12/general-houston-city-councilman-edward-pollard-joins-hcu-athletics-for-black-history-month.aspx"
+   ],
+   "sport_or_game": "Houston City Councilman Edward Pollard Joins HCU Athletics for Black History Month - Houston Christian University Athletics",
+   "telegram_message_id": 681
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-04T22:12:42.877718+00:00"
+ "updated_at": "2026-12-05T10:36:38.958027+00:00"
 }
