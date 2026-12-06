@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-05T21:55:28.242378+00:00",
-  "last_request_id": "a6564b93af22491d-CMH",
+  "last_ok": "2026-12-06T10:18:25.619089+00:00",
+  "last_request_id": "a65a8be4594bd64f-IAD",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-05T21:55:33.236684+00:00",
+ "last_run_at": "2026-12-06T10:18:30.904283+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9315,6 +9315,27 @@
    "urls": [
     "rediff.com/sports/report/khadse-stresses-promotion-of-emerging-sports-and-participation/20261205.htm"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "This Day in Sports History: December 6",
+   "claim": "This Day in Sports History: December 6 92.5 XTU",
+   "desk": "evergreen_v1",
+   "format": "On This Date",
+   "headline": "White Sox Defeat Giants in Historic 1913 Tokyo Exhibition",
+   "image_status": "verified_external",
+   "message_id": 685,
+   "normalized_subject": "This Day in Sports History: December 6",
+   "posted_at": "2026-12-06T10:18:27.874522+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-06-PM",
+   "sector": "On This Date",
+   "topic": "This Day in Sports History: December 6",
+   "urls": [
+    "925xtu.com/2026/12/06/this-day-in-sports-history-december-6-2"
+   ]
   }
  ],
  "runs": [],
@@ -9891,24 +9912,25 @@
      "New Sport Discovery"
     ],
     "run_ids": [
-     "2026-12-06-AM"
+     "2026-12-06-AM",
+     "2026-12-06-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-05T21:55:33.236638+00:00",
+  "last_run_at": "2026-12-06T10:18:30.904245+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-05T21:55:33.236606+00:00"
+    "updated_at": "2026-12-06T10:18:30.904205+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-05T21:55:33.236597+00:00"
+    "updated_at": "2026-12-06T10:18:30.904198+00:00"
    }
   },
   "publication": {
@@ -11016,6 +11038,11 @@
     "message_id": 682,
     "posted_at": "2026-12-05T21:55:06.012733+00:00",
     "status": "posted"
+   },
+   "2026-12-06-PM:evergreen:45cd53e4bd130b0f": {
+    "message_id": 685,
+    "posted_at": "2026-12-06T10:18:27.874326+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -11905,6 +11932,15 @@
     "used_sectors": [
      "New Sport Discovery",
      "New Tabletop Game Discovery",
+     "On This Date"
+    ]
+   },
+   {
+    "at": "2026-12-06T10:18:30.904253+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-06-PM",
+    "used_sectors": [
      "On This Date"
     ]
    }

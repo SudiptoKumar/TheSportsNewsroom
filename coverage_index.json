@@ -20229,8 +20229,103 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 684
+  },
+  {
+   "central_claim": "This Day in Sports History: December 2 94.7 WCSX",
+   "central_knowledge_unit": "this day in sports history december 2 94 7 wcsx",
+   "content_id": "c1a847a74ec9e06f",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "fc6c869eee872d8a",
+    "eca5270a15a250db"
+   ],
+   "legacy": true,
+   "normalized_subject": "this day in sports history december 2 94 7 wcsx",
+   "people": [],
+   "published_at": "2026-12-05T21:55:06.012924+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "wcsx.com/2026/12/02/this-day-in-sports-history-december-2-2"
+   ],
+   "sport_or_game": "This Day in Sports History: December 2 - 94.7 WCSX",
+   "telegram_message_id": 682
+  },
+  {
+   "central_claim": "Gen Con 2026: How Vampire Survivors' Board Game Adaptation Outsmarts Veteran Tabletop Designers DualShockers",
+   "central_knowledge_unit": "gen con 2026 how vampire survivors board game adaptation outsmarts veteran tabletop designers dualshockers",
+   "content_id": "782bbf9525596ffd",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "931db02b913245af",
+    "d237dae71d061a71"
+   ],
+   "legacy": true,
+   "normalized_subject": "gen con 2026 how vampire survivors board game adaptation outsmarts veteran tabletop designers",
+   "people": [],
+   "published_at": "2026-12-05T21:55:19.947715+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "New Tabletop Game Discovery",
+   "source_urls": [
+    "dualshockers.com/how-vampire-survivors-board-game-adaptation-outsmarts-veteran-tabletop-designers"
+   ],
+   "sport_or_game": "Gen Con 2026: How Vampire Survivors' Board Game Adaptation Outsmarts Veteran Tabletop Designers",
+   "telegram_message_id": 683
+  },
+  {
+   "central_claim": "Raksha Khadse Stresses Need To Promote Emerging Sports Rediff.com",
+   "central_knowledge_unit": "raksha khadse stresses need to promote emerging sports rediff com",
+   "content_id": "c93e8dac1cd80ea9",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "980ad6717c579169",
+    "138cae30eff7a389"
+   ],
+   "legacy": true,
+   "normalized_subject": "raksha khadse stresses need to promote emerging sports",
+   "people": [],
+   "published_at": "2026-12-05T21:55:30.208010+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "New Sport Discovery",
+   "source_urls": [
+    "rediff.com/sports/report/khadse-stresses-promotion-of-emerging-sports-and-participation/20261205.htm"
+   ],
+   "sport_or_game": "Raksha Khadse Stresses Need To Promote Emerging Sports",
+   "telegram_message_id": 684
+  },
+  {
+   "central_claim": "This Day in Sports History: December 6 92.5 XTU",
+   "central_knowledge_unit": "this day in sports history december 6",
+   "content_id": "3fc83d07d2ce9b64",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "3fc83d07d2ce9b64",
+    "bb29e47731001a07"
+   ],
+   "normalized_subject": "this day in sports history december 6",
+   "people": [],
+   "published_at": "2026-12-06T10:18:27.874410+00:00",
+   "region": "",
+   "run_id": "2026-12-06-PM",
+   "sector": "On This Date",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 685
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-05T21:55:30.207979+00:00"
+ "updated_at": "2026-12-06T10:18:27.874492+00:00"
 }
