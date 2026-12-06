@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-06T10:18:25.619089+00:00",
-  "last_request_id": "a65a8be4594bd64f-IAD",
+  "last_ok": "2026-12-06T21:50:58.688945+00:00",
+  "last_request_id": "a65e825f4c18f2a5-IAD",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-06T10:18:30.904283+00:00",
+ "last_run_at": "2026-12-06T21:51:19.482879+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9336,6 +9336,48 @@
    "urls": [
     "925xtu.com/2026/12/06/this-day-in-sports-history-december-6-2"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Witness History | Creating the board game Catan",
+   "claim": "Witness History | Creating the board game Catan BBC",
+   "desk": "evergreen_v1",
+   "format": "Game Origin",
+   "headline": "BBC’s Witness History Explores the Creation of Catan",
+   "image_status": "verified_external",
+   "message_id": 686,
+   "normalized_subject": "Witness History | Creating the board game Catan",
+   "posted_at": "2026-12-06T21:50:23.933459+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-07-AM",
+   "sector": "Game Origin",
+   "topic": "Witness History | Creating the board game Catan",
+   "urls": [
+    "bbc.com/audio/play/w3ct744y"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Raksha Khadse highlights importance of emerging sports at Hornbill Grand Slam Pickleball Championship in Kohima",
+   "claim": "Raksha Khadse highlights importance of emerging sports at Hornbill Grand Slam Pickleball Championship in Kohima DD India",
+   "desk": "evergreen_v1",
+   "format": "New Sport Discovery",
+   "headline": "Raksha Khadse Calls for Greater Support of Emerging Sports at Kohima Pickleball Event",
+   "image_status": "verified_external",
+   "message_id": 687,
+   "normalized_subject": "Raksha Khadse highlights importance of emerging sports at Hornbill Grand Slam Pickleball Championship in Kohima",
+   "posted_at": "2026-12-06T21:51:16.461867+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-07-AM",
+   "sector": "New Sport Discovery",
+   "topic": "Raksha Khadse highlights importance of emerging sports at Hornbill Grand Slam Pickleball Championship in Kohima",
+   "urls": [
+    "ddindia.co.in/2026/12/raksha-khadse-highlights-importance-of-emerging-sports-at-hornbill-grand-slam-pickleball-championship-in-kohima"
+   ]
   }
  ],
  "runs": [],
@@ -9915,22 +9957,31 @@
      "2026-12-06-AM",
      "2026-12-06-PM"
     ]
+   },
+   "2026-12-07": {
+    "published_sectors": [
+     "Game Origin",
+     "New Sport Discovery"
+    ],
+    "run_ids": [
+     "2026-12-07-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-06T10:18:30.904245+00:00",
+  "last_run_at": "2026-12-06T21:51:19.482856+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-06T10:18:30.904205+00:00"
+    "updated_at": "2026-12-06T21:51:19.482838+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-06T10:18:30.904198+00:00"
+    "updated_at": "2026-12-06T21:51:19.482833+00:00"
    }
   },
   "publication": {
@@ -11043,6 +11094,16 @@
     "message_id": 685,
     "posted_at": "2026-12-06T10:18:27.874326+00:00",
     "status": "posted"
+   },
+   "2026-12-07-AM:evergreen:170c96e5352fe6af": {
+    "message_id": 686,
+    "posted_at": "2026-12-06T21:50:23.933263+00:00",
+    "status": "posted"
+   },
+   "2026-12-07-AM:evergreen:554c1039f24c8f0f": {
+    "message_id": 687,
+    "posted_at": "2026-12-06T21:51:16.461682+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -11942,6 +12003,16 @@
     "run_id": "2026-12-06-PM",
     "used_sectors": [
      "On This Date"
+    ]
+   },
+   {
+    "at": "2026-12-06T21:51:19.482859+00:00",
+    "evergreen": 2,
+    "exit": 0,
+    "run_id": "2026-12-07-AM",
+    "used_sectors": [
+     "Game Origin",
+     "New Sport Discovery"
     ]
    }
   ],

@@ -20324,8 +20324,78 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 685
+  },
+  {
+   "central_claim": "This Day in Sports History: December 6 92.5 XTU",
+   "central_knowledge_unit": "this day in sports history december 6 92 5 xtu",
+   "content_id": "3541b44737d692f7",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "bb29e47731001a07",
+    "3e270c693a6a1e4d"
+   ],
+   "legacy": true,
+   "normalized_subject": "this day in sports history december 6",
+   "people": [],
+   "published_at": "2026-12-06T10:18:27.874522+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "925xtu.com/2026/12/06/this-day-in-sports-history-december-6-2"
+   ],
+   "sport_or_game": "This Day in Sports History: December 6",
+   "telegram_message_id": 685
+  },
+  {
+   "central_claim": "Witness History | Creating the board game Catan BBC",
+   "central_knowledge_unit": "witness history creating the board game catan",
+   "content_id": "4432c629e653678d",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "4432c629e653678d",
+    "289d095d5b2d385b"
+   ],
+   "normalized_subject": "witness history creating the board game catan",
+   "people": [],
+   "published_at": "2026-12-06T21:50:23.933369+00:00",
+   "region": "",
+   "run_id": "2026-12-07-AM",
+   "sector": "Game Origin",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 686
+  },
+  {
+   "central_claim": "Raksha Khadse highlights importance of emerging sports at Hornbill Grand Slam Pickleball Championship in Kohima DD India",
+   "central_knowledge_unit": "raksha khadse highlights importance of emerging sports at hornbill grand slam pickleball championship in kohima",
+   "content_id": "52f5a4ee0dc4f139",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "52f5a4ee0dc4f139",
+    "e79d693850da5366"
+   ],
+   "normalized_subject": "raksha khadse highlights importance of emerging sports at hornbill grand slam pickleball championship in kohima",
+   "people": [],
+   "published_at": "2026-12-06T21:51:16.461776+00:00",
+   "region": "",
+   "run_id": "2026-12-07-AM",
+   "sector": "New Sport Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 687
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-06T10:18:27.874492+00:00"
+ "updated_at": "2026-12-06T21:51:16.461843+00:00"
 }
