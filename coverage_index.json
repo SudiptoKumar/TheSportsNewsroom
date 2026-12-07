@@ -20394,8 +20394,56 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 687
+  },
+  {
+   "central_claim": "Witness History | Creating the board game Catan BBC",
+   "central_knowledge_unit": "witness history creating the board game catan bbc",
+   "content_id": "fc4a328a24f5d595",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "289d095d5b2d385b",
+    "2659f73cfad0c11f"
+   ],
+   "legacy": true,
+   "normalized_subject": "witness history creating the board game catan",
+   "people": [],
+   "published_at": "2026-12-06T21:50:23.933459+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Game Origin",
+   "source_urls": [
+    "bbc.com/audio/play/w3ct744y"
+   ],
+   "sport_or_game": "Witness History | Creating the board game Catan",
+   "telegram_message_id": 686
+  },
+  {
+   "central_claim": "Raksha Khadse highlights importance of emerging sports at Hornbill Grand Slam Pickleball Championship in Kohima DD India",
+   "central_knowledge_unit": "raksha khadse highlights importance of emerging sports at hornbill grand slam pickleball championship in kohima dd india",
+   "content_id": "c7d277731d77402e",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "e79d693850da5366",
+    "8b23d7bc439bf01d"
+   ],
+   "legacy": true,
+   "normalized_subject": "raksha khadse highlights importance of emerging sports at hornbill grand slam pickleball championship in kohima",
+   "people": [],
+   "published_at": "2026-12-06T21:51:16.461867+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "New Sport Discovery",
+   "source_urls": [
+    "ddindia.co.in/2026/12/raksha-khadse-highlights-importance-of-emerging-sports-at-hornbill-grand-slam-pickleball-championship-in-kohima"
+   ],
+   "sport_or_game": "Raksha Khadse highlights importance of emerging sports at Hornbill Grand Slam Pickleball Championship in Kohima",
+   "telegram_message_id": 687
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-06T21:51:16.461843+00:00"
+ "updated_at": "2026-12-07T11:27:01.618731+00:00"
 }

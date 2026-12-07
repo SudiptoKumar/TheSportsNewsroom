@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-06T21:50:58.688945+00:00",
-  "last_request_id": "a65e825f4c18f2a5-IAD",
+  "last_ok": "2026-12-07T11:29:11.767511+00:00",
+  "last_request_id": "a66330ee9857f896-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-06T21:51:19.482879+00:00",
+ "last_run_at": "2026-12-07T11:29:11.767735+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9964,24 +9964,25 @@
      "New Sport Discovery"
     ],
     "run_ids": [
-     "2026-12-07-AM"
+     "2026-12-07-AM",
+     "2026-12-07-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-06T21:51:19.482856+00:00",
+  "last_run_at": "2026-12-07T11:29:11.767720+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-06T21:51:19.482838+00:00"
+    "updated_at": "2026-12-07T11:29:11.767706+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-06T21:51:19.482833+00:00"
+    "updated_at": "2026-12-07T11:29:11.767702+00:00"
    }
   },
   "publication": {
@@ -12014,6 +12015,13 @@
      "Game Origin",
      "New Sport Discovery"
     ]
+   },
+   {
+    "at": "2026-12-07T11:29:11.767723+00:00",
+    "evergreen": 0,
+    "exit": 0,
+    "run_id": "2026-12-07-PM",
+    "used_sectors": []
    }
   ],
   "schema": 1
