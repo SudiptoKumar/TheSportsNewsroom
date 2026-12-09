@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-09T00:46:21.686614+00:00",
-  "last_request_id": "a66ffe07ec5bef88-CMH",
+  "last_ok": "2026-12-09T14:45:24.806427+00:00",
+  "last_request_id": "a674cb1c09ffac0d-PDX",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-09T00:46:27.418920+00:00",
+ "last_run_at": "2026-12-09T14:45:24.806687+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9420,6 +9420,27 @@
    "urls": [
     "ign.com/articles/clash-royale-the-grand-arena-board-game-kickstarter-reveal-and-interview"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Then and Now: How sports have evolved over the decades - Canadian Olympic Committee",
+   "claim": "Then and Now: How sports have evolved over the decades Canadian Olympic Committee",
+   "desk": "evergreen_v1",
+   "format": "Then vs Now",
+   "headline": "How Science and Culture Reshaped Figure Skating Over a Century",
+   "image_status": "verified_external",
+   "message_id": 690,
+   "normalized_subject": "Then and Now: How sports have evolved over the decades - Canadian Olympic Committee",
+   "posted_at": "2026-12-09T14:45:21.458098+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-09-PM",
+   "sector": "Then vs Now",
+   "topic": "Then and Now: How sports have evolved over the decades - Canadian Olympic Committee",
+   "urls": [
+    "olympic.ca/2020/11/10/then-and-now-how-sports-have-evolved-over-the-decades"
+   ]
   }
  ],
  "runs": [],
@@ -10020,27 +10041,29 @@
    },
    "2026-12-09": {
     "published_sectors": [
-     "New Tabletop Game Discovery"
+     "New Tabletop Game Discovery",
+     "Then vs Now"
     ],
     "run_ids": [
-     "2026-12-09-AM"
+     "2026-12-09-AM",
+     "2026-12-09-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-09T00:46:27.418898+00:00",
+  "last_run_at": "2026-12-09T14:45:24.806666+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-09T00:46:27.418881+00:00"
+    "updated_at": "2026-12-09T14:45:24.806647+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-09T00:46:27.418877+00:00"
+    "updated_at": "2026-12-09T14:45:24.806642+00:00"
    }
   },
   "publication": {
@@ -11173,6 +11196,11 @@
     "message_id": 689,
     "posted_at": "2026-12-09T00:46:24.396924+00:00",
     "status": "posted"
+   },
+   "2026-12-09-PM:evergreen:35c8a7ad197b47cb": {
+    "message_id": 690,
+    "posted_at": "2026-12-09T14:45:21.457922+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -12107,6 +12135,15 @@
     "run_id": "2026-12-09-AM",
     "used_sectors": [
      "New Tabletop Game Discovery"
+    ]
+   },
+   {
+    "at": "2026-12-09T14:45:24.806669+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-09-PM",
+    "used_sectors": [
+     "Then vs Now"
     ]
    }
   ],

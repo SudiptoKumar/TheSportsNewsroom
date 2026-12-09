@@ -20512,8 +20512,55 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 689
+  },
+  {
+   "central_claim": "Clash Royale: The Grand Arena Board Game Exclusive Trailer and Kickstarter Reveal IGN",
+   "central_knowledge_unit": "clash royale the grand arena board game exclusive trailer and kickstarter reveal ign",
+   "content_id": "02828af1683006b0",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "dc44d2e4a994300e",
+    "3306a6242c802047"
+   ],
+   "legacy": true,
+   "normalized_subject": "clash royale the grand arena board game exclusive trailer and kickstarter reveal",
+   "people": [],
+   "published_at": "2026-12-09T00:46:24.397142+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "New Tabletop Game Discovery",
+   "source_urls": [
+    "ign.com/articles/clash-royale-the-grand-arena-board-game-kickstarter-reveal-and-interview"
+   ],
+   "sport_or_game": "Clash Royale: The Grand Arena Board Game Exclusive Trailer and Kickstarter Reveal",
+   "telegram_message_id": 689
+  },
+  {
+   "central_claim": "Then and Now: How sports have evolved over the decades Canadian Olympic Committee",
+   "central_knowledge_unit": "then and now how sports have evolved over the decades canadian olympic committee",
+   "content_id": "5b539c52df13b414",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "5b539c52df13b414",
+    "8b040e617db54c3c"
+   ],
+   "normalized_subject": "then and now how sports have evolved over the decades canadian olympic committee",
+   "people": [],
+   "published_at": "2026-12-09T14:45:21.458007+00:00",
+   "region": "",
+   "run_id": "2026-12-09-PM",
+   "sector": "Then vs Now",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 690
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-09T00:46:24.397120+00:00"
+ "updated_at": "2026-12-09T14:45:21.458076+00:00"
 }
