@@ -20465,8 +20465,55 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 688
+  },
+  {
+   "central_claim": "Exactly two years apart, Olympic gold medalist Carlos Yulo and tennis star Alex Eala have turned August 4 into a day of historic victories, marking a significant milestone in Philippine sports history. Link to full story in the comments section. Facebook",
+   "central_knowledge_unit": "exactly two years apart olympic gold medalist carlos yulo and tennis star alex eala have turned august 4 into a day of historic victories marking a significant milestone in philippine sports history link to full story in",
+   "content_id": "fa6dd340ee779572",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "f79dff616461ac02",
+    "a5cd761237872257"
+   ],
+   "legacy": true,
+   "normalized_subject": "exactly two years apart olympic gold medalist carlos yulo and tennis star alex eala have turned august 4 into a day of historic victories marking a significant milestone in philippine sports history link to full story in the comments section",
+   "people": [],
+   "published_at": "2026-12-08T03:32:00.845812+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "facebook.com/abscbnNEWS/posts/exactly-two-years-apart-olympic-gold-medalist-carlos-yulo-and-tennis-star-alex-e/1626619419513308"
+   ],
+   "sport_or_game": "Exactly two years apart, Olympic gold medalist Carlos Yulo and tennis star Alex Eala have turned August 4 into a day of historic victories, marking a significant milestone in Philippine sports history. Link to full story in the comments section.",
+   "telegram_message_id": 688
+  },
+  {
+   "central_claim": "Clash Royale: The Grand Arena Board Game Exclusive Trailer and Kickstarter Reveal IGN",
+   "central_knowledge_unit": "clash royale the grand arena board game exclusive trailer and kickstarter reveal",
+   "content_id": "4c6792c69731b7f4",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "4c6792c69731b7f4",
+    "dc44d2e4a994300e"
+   ],
+   "normalized_subject": "clash royale the grand arena board game exclusive trailer and kickstarter reveal",
+   "people": [],
+   "published_at": "2026-12-09T00:46:24.397054+00:00",
+   "region": "",
+   "run_id": "2026-12-09-AM",
+   "sector": "New Tabletop Game Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 689
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-08T03:32:00.845790+00:00"
+ "updated_at": "2026-12-09T00:46:24.397120+00:00"
 }

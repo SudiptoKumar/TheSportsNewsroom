@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-08T03:31:56.665687+00:00",
-  "last_request_id": "a668b334cb98c895-PDX",
+  "last_ok": "2026-12-09T00:46:21.686614+00:00",
+  "last_request_id": "a66ffe07ec5bef88-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-08T03:32:03.867344+00:00",
+ "last_run_at": "2026-12-09T00:46:27.418920+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9399,6 +9399,27 @@
    "urls": [
     "facebook.com/abscbnNEWS/posts/exactly-two-years-apart-olympic-gold-medalist-carlos-yulo-and-tennis-star-alex-e/1626619419513308"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Clash Royale: The Grand Arena Board Game Exclusive Trailer and Kickstarter Reveal",
+   "claim": "Clash Royale: The Grand Arena Board Game Exclusive Trailer and Kickstarter Reveal IGN",
+   "desk": "evergreen_v1",
+   "format": "New Tabletop Game Discovery",
+   "headline": "Clash Royale: The Grand Arena Board Game Gets Exclusive Trailer and Kickstarter Launch",
+   "image_status": "verified_external",
+   "message_id": 689,
+   "normalized_subject": "Clash Royale: The Grand Arena Board Game Exclusive Trailer and Kickstarter Reveal",
+   "posted_at": "2026-12-09T00:46:24.397142+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-09-AM",
+   "sector": "New Tabletop Game Discovery",
+   "topic": "Clash Royale: The Grand Arena Board Game Exclusive Trailer and Kickstarter Reveal",
+   "urls": [
+    "ign.com/articles/clash-royale-the-grand-arena-board-game-kickstarter-reveal-and-interview"
+   ]
   }
  ],
  "runs": [],
@@ -9996,22 +10017,30 @@
     "run_ids": [
      "2026-12-08-AM"
     ]
+   },
+   "2026-12-09": {
+    "published_sectors": [
+     "New Tabletop Game Discovery"
+    ],
+    "run_ids": [
+     "2026-12-09-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-08T03:32:03.867323+00:00",
+  "last_run_at": "2026-12-09T00:46:27.418898+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-08T03:32:03.867306+00:00"
+    "updated_at": "2026-12-09T00:46:27.418881+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-08T03:32:03.867301+00:00"
+    "updated_at": "2026-12-09T00:46:27.418877+00:00"
    }
   },
   "publication": {
@@ -11139,6 +11168,11 @@
     "message_id": 688,
     "posted_at": "2026-12-08T03:32:00.845579+00:00",
     "status": "posted"
+   },
+   "2026-12-09-AM:evergreen:2701dccf94309753": {
+    "message_id": 689,
+    "posted_at": "2026-12-09T00:46:24.396924+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -12064,6 +12098,15 @@
     "run_id": "2026-12-08-AM",
     "used_sectors": [
      "On This Date"
+    ]
+   },
+   {
+    "at": "2026-12-09T00:46:27.418901+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-09-AM",
+    "used_sectors": [
+     "New Tabletop Game Discovery"
     ]
    }
   ],
