@@ -20559,8 +20559,103 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 690
+  },
+  {
+   "central_claim": "Then and Now: How sports have evolved over the decades Canadian Olympic Committee",
+   "central_knowledge_unit": "then and now how sports have evolved over the decades canadian olympic committee",
+   "content_id": "ed8108deb849ef1a",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "8b040e617db54c3c",
+    "35c8a7ad197b47cb"
+   ],
+   "legacy": true,
+   "normalized_subject": "then and now how sports have evolved over the decades canadian olympic committee",
+   "people": [],
+   "published_at": "2026-12-09T14:45:21.458098+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Then vs Now",
+   "source_urls": [
+    "olympic.ca/2020/11/10/then-and-now-how-sports-have-evolved-over-the-decades"
+   ],
+   "sport_or_game": "Then and Now: How sports have evolved over the decades - Canadian Olympic Committee",
+   "telegram_message_id": 690
+  },
+  {
+   "central_claim": "Meet the 11-year-old who has made chess history BBC",
+   "central_knowledge_unit": "meet the 11 year old who has made chess history",
+   "content_id": "ca9e460cc1e1c2bf",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "ca9e460cc1e1c2bf",
+    "de2e2bae26c9efec"
+   ],
+   "normalized_subject": "meet the 11 year old who has made chess history",
+   "people": [],
+   "published_at": "2026-12-10T16:48:21.823372+00:00",
+   "region": "",
+   "run_id": "2026-12-10-PM",
+   "sector": "Game Origin",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 691
+  },
+  {
+   "central_claim": "“Take Nadia Comăneci’s leap over the balance beam: in a photograph, you get the sense that she is flying”: A historian explores iconic images in the history of sports photography in Monaco Nice-Matin",
+   "central_knowledge_unit": "take nadia com neci s leap over the balance beam in a photograph you get the sense that she is flying a historian explores iconic images in the history of sports photography in monaco nice matin",
+   "content_id": "89f4f9b9f007b91d",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "89f4f9b9f007b91d",
+    "3945d6996d4bdfda"
+   ],
+   "normalized_subject": "take nadia com neci s leap over the balance beam in a photograph you get the sense that she is flying a historian explores iconic images in the history of sports photography in monaco nice matin",
+   "people": [],
+   "published_at": "2026-12-10T16:48:33.779168+00:00",
+   "region": "",
+   "run_id": "2026-12-10-PM",
+   "sector": "Then vs Now",
+   "source_urls": [
+    "",
+    "",
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 692
+  },
+  {
+   "central_claim": "Saina Nehwal: There is something about sport that refreshes you The New Indian Express",
+   "central_knowledge_unit": "saina nehwal there is something about sport that refreshes you the new indian express",
+   "content_id": "ed352f317de0bf96",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "ed352f317de0bf96",
+    "fa15f6f87dc6d425"
+   ],
+   "normalized_subject": "saina nehwal there is something about sport that refreshes you the new indian express",
+   "people": [],
+   "published_at": "2026-12-10T16:48:58.232703+00:00",
+   "region": "",
+   "run_id": "2026-12-10-PM",
+   "sector": "New Sport Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 693
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-09T14:45:21.458076+00:00"
+ "updated_at": "2026-12-10T16:48:58.232766+00:00"
 }

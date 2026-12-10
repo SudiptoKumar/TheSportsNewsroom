@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-09T14:45:24.806427+00:00",
-  "last_request_id": "a674cb1c09ffac0d-PDX",
+  "last_ok": "2026-12-10T16:48:55.696553+00:00",
+  "last_request_id": "a67dbd6a7872121f-PDX",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-09T14:45:24.806687+00:00",
+ "last_run_at": "2026-12-10T16:49:01.254376+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9441,6 +9441,71 @@
    "urls": [
     "olympic.ca/2020/11/10/then-and-now-how-sports-have-evolved-over-the-decades"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Meet the 11-year-old who has made chess history",
+   "claim": "Meet the 11-year-old who has made chess history BBC",
+   "desk": "evergreen_v1",
+   "format": "Game Origin",
+   "headline": "11‑year‑old Bodhana Sivanandan Becomes Youngest Woman Grandmaster",
+   "image_status": "verified_external",
+   "message_id": 691,
+   "normalized_subject": "Meet the 11-year-old who has made chess history",
+   "posted_at": "2026-12-10T16:48:21.823488+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-10-PM",
+   "sector": "Game Origin",
+   "topic": "Meet the 11-year-old who has made chess history",
+   "urls": [
+    "bbc.co.uk/newsround/articles/ckq63ey3rdl2o"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "“Take Nadia Comăneci’s leap over the balance beam: in a photograph, you get the sense that she is flying”: A historian explores iconic images in the history of sports photography in Monaco - Nice-Matin",
+   "claim": "“Take Nadia Comăneci’s leap over the balance beam: in a photograph, you get the sense that she is flying”: A historian explores iconic images in the history of sports photography in Monaco Nice-Matin",
+   "desk": "evergreen_v1",
+   "format": "Then vs Now",
+   "headline": "Historian Highlights Nadia Comăneci’s Iconic Beam Leap in Monaco Lecture",
+   "image_status": "card_fallback",
+   "message_id": 692,
+   "normalized_subject": "“Take Nadia Comăneci’s leap over the balance beam: in a photograph, you get the sense that she is flying”: A historian explores iconic images in the history of sports photography in Monaco - Nice-Matin",
+   "posted_at": "2026-12-10T16:48:33.779302+00:00",
+   "research_urls": [
+    "",
+    "",
+    ""
+   ],
+   "run_id": "2026-12-10-PM",
+   "sector": "Then vs Now",
+   "topic": "“Take Nadia Comăneci’s leap over the balance beam: in a photograph, you get the sense that she is flying”: A historian explores iconic images in the history of sports photography in Monaco - Nice-Matin",
+   "urls": [
+    "nicematin.com/en/sports/take-nadia-comneci-s-leap-over-the-balance-beam-in-a-photograph-you-get-the-sense-that-she-is-flying-a-historian-explores-iconic-images-in-the-history-of-sports-photography-in-monaco-10773699"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Saina Nehwal: There is something about sport that refreshes you - The New Indian Express",
+   "claim": "Saina Nehwal: There is something about sport that refreshes you The New Indian Express",
+   "desk": "evergreen_v1",
+   "format": "New Sport Discovery",
+   "headline": "Saina Nehwal Champions Pickleball Growth as Co‑Owner of Keerthi Warriors",
+   "image_status": "card_fallback",
+   "message_id": 693,
+   "normalized_subject": "Saina Nehwal: There is something about sport that refreshes you - The New Indian Express",
+   "posted_at": "2026-12-10T16:48:58.232787+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-10-PM",
+   "sector": "New Sport Discovery",
+   "topic": "Saina Nehwal: There is something about sport that refreshes you - The New Indian Express",
+   "urls": [
+    "newindianexpress.com/cities/hyderabad/2026/Dec/10/saina-nehwal-there-is-something-about-sport-that-refreshes-you"
+   ]
   }
  ],
  "runs": [],
@@ -10048,22 +10113,32 @@
      "2026-12-09-AM",
      "2026-12-09-PM"
     ]
+   },
+   "2026-12-10": {
+    "published_sectors": [
+     "Game Origin",
+     "Then vs Now",
+     "New Sport Discovery"
+    ],
+    "run_ids": [
+     "2026-12-10-PM"
+    ]
    }
   },
-  "last_run_at": "2026-12-09T14:45:24.806666+00:00",
+  "last_run_at": "2026-12-10T16:49:01.254342+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-09T14:45:24.806647+00:00"
+    "updated_at": "2026-12-10T16:49:01.254318+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-09T14:45:24.806642+00:00"
+    "updated_at": "2026-12-10T16:49:01.254312+00:00"
    }
   },
   "publication": {
@@ -11201,6 +11276,21 @@
     "message_id": 690,
     "posted_at": "2026-12-09T14:45:21.457922+00:00",
     "status": "posted"
+   },
+   "2026-12-10-PM:evergreen:cdb557d7fb759692": {
+    "message_id": 693,
+    "posted_at": "2026-12-10T16:48:58.232601+00:00",
+    "status": "posted"
+   },
+   "2026-12-10-PM:evergreen:f49698e6ee76665b": {
+    "message_id": 691,
+    "posted_at": "2026-12-10T16:48:21.823289+00:00",
+    "status": "posted"
+   },
+   "2026-12-10-PM:evergreen:fddc6b0b05e36026": {
+    "message_id": 692,
+    "posted_at": "2026-12-10T16:48:33.779029+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -12143,6 +12233,17 @@
     "exit": 0,
     "run_id": "2026-12-09-PM",
     "used_sectors": [
+     "Then vs Now"
+    ]
+   },
+   {
+    "at": "2026-12-10T16:49:01.254346+00:00",
+    "evergreen": 3,
+    "exit": 0,
+    "run_id": "2026-12-10-PM",
+    "used_sectors": [
+     "Game Origin",
+     "New Sport Discovery",
      "Then vs Now"
     ]
    }
