@@ -20654,8 +20654,80 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 693
+  },
+  {
+   "central_claim": "Meet the 11-year-old who has made chess history BBC",
+   "central_knowledge_unit": "meet the 11 year old who has made chess history bbc",
+   "content_id": "eba952e880ed361d",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "de2e2bae26c9efec",
+    "677cc1c6a0e4af62"
+   ],
+   "legacy": true,
+   "normalized_subject": "meet the 11 year old who has made chess history",
+   "people": [],
+   "published_at": "2026-12-10T16:48:21.823488+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Game Origin",
+   "source_urls": [
+    "bbc.co.uk/newsround/articles/ckq63ey3rdl2o"
+   ],
+   "sport_or_game": "Meet the 11-year-old who has made chess history",
+   "telegram_message_id": 691
+  },
+  {
+   "central_claim": "“Take Nadia Comăneci’s leap over the balance beam: in a photograph, you get the sense that she is flying”: A historian explores iconic images in the history of sports photography in Monaco Nice-Matin",
+   "central_knowledge_unit": "take nadia com neci s leap over the balance beam in a photograph you get the sense that she is flying a historian explores iconic images in the history of sports photography in monaco nice matin",
+   "content_id": "bc6f44006830cccd",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "3945d6996d4bdfda",
+    "fddc6b0b05e36026"
+   ],
+   "legacy": true,
+   "normalized_subject": "take nadia com neci s leap over the balance beam in a photograph you get the sense that she is flying a historian explores iconic images in the history of sports photography in monaco nice matin",
+   "people": [],
+   "published_at": "2026-12-10T16:48:33.779302+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Then vs Now",
+   "source_urls": [
+    "nicematin.com/en/sports/take-nadia-comneci-s-leap-over-the-balance-beam-in-a-photograph-you-get-the-sense-that-she-is-flying-a-historian-explores-iconic-images-in-the-history-of-sports-photography-in-monaco-10773699"
+   ],
+   "sport_or_game": "“Take Nadia Comăneci’s leap over the balance beam: in a photograph, you get the sense that she is flying”: A historian explores iconic images in the history of sports photography in Monaco - Nice-Matin",
+   "telegram_message_id": 692
+  },
+  {
+   "central_claim": "Saina Nehwal: There is something about sport that refreshes you The New Indian Express",
+   "central_knowledge_unit": "saina nehwal there is something about sport that refreshes you the new indian express",
+   "content_id": "0e578befc4962eb6",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "fa15f6f87dc6d425",
+    "cdb557d7fb759692"
+   ],
+   "legacy": true,
+   "normalized_subject": "saina nehwal there is something about sport that refreshes you the new indian express",
+   "people": [],
+   "published_at": "2026-12-10T16:48:58.232787+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "New Sport Discovery",
+   "source_urls": [
+    "newindianexpress.com/cities/hyderabad/2026/Dec/10/saina-nehwal-there-is-something-about-sport-that-refreshes-you"
+   ],
+   "sport_or_game": "Saina Nehwal: There is something about sport that refreshes you - The New Indian Express",
+   "telegram_message_id": 693
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-10T16:48:58.232766+00:00"
+ "updated_at": "2026-12-11T18:02:20.759292+00:00"
 }
