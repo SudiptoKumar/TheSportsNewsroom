@@ -20726,8 +20726,54 @@
    ],
    "sport_or_game": "Saina Nehwal: There is something about sport that refreshes you - The New Indian Express",
    "telegram_message_id": 693
+  },
+  {
+   "central_claim": "How elite athletes train their nerves for Olympic pressure National Geographic",
+   "central_knowledge_unit": "how elite athletes train their nerves for olympic pressure",
+   "content_id": "1d863d0a1e1e4f6f",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "1d863d0a1e1e4f6f",
+    "11d54f6ad5e0874f"
+   ],
+   "normalized_subject": "how elite athletes train their nerves for olympic pressure",
+   "people": [],
+   "published_at": "2026-12-12T16:52:13.270878+00:00",
+   "region": "",
+   "run_id": "2026-12-12-PM",
+   "sector": "Why Does This Happen?",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 694
+  },
+  {
+   "central_claim": "This Day in Sports History: December 2 Q105 | Listen Live",
+   "central_knowledge_unit": "this day in sports history december 2 q105 listen live",
+   "content_id": "dfa1e057233658b0",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "dfa1e057233658b0",
+    "0dcd7a654fe8bb17"
+   ],
+   "normalized_subject": "this day in sports history december 2 q105 listen live",
+   "people": [],
+   "published_at": "2026-12-12T16:52:25.937736+00:00",
+   "region": "",
+   "run_id": "2026-12-12-PM",
+   "sector": "On This Date",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 695
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-11T18:02:20.759292+00:00"
+ "updated_at": "2026-12-12T16:52:25.937797+00:00"
 }
