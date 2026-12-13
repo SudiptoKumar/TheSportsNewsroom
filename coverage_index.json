@@ -20772,8 +20772,81 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 695
+  },
+  {
+   "central_claim": "How elite athletes train their nerves for Olympic pressure National Geographic",
+   "central_knowledge_unit": "how elite athletes train their nerves for olympic pressure national geographic",
+   "content_id": "94b0dc5ff0e747de",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "11d54f6ad5e0874f",
+    "2a36b8b1489f48b1"
+   ],
+   "legacy": true,
+   "normalized_subject": "how elite athletes train their nerves for olympic pressure",
+   "people": [],
+   "published_at": "2026-12-12T16:52:13.270965+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Why Does This Happen?",
+   "source_urls": [
+    "nationalgeographic.com/science/article/how-athletes-handle-pressure-nervous-system"
+   ],
+   "sport_or_game": "How elite athletes train their nerves for Olympic pressure",
+   "telegram_message_id": 694
+  },
+  {
+   "central_claim": "This Day in Sports History: December 2 Q105 | Listen Live",
+   "central_knowledge_unit": "this day in sports history december 2 q105 listen live",
+   "content_id": "aae72714d115f18a",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "0dcd7a654fe8bb17",
+    "f8c7b65988421d9e"
+   ],
+   "legacy": true,
+   "normalized_subject": "this day in sports history december 2 q105 listen live",
+   "people": [],
+   "published_at": "2026-12-12T16:52:25.937821+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "myq105.com/2026/12/02/this-day-in-sports-history-december-2-2"
+   ],
+   "sport_or_game": "This Day in Sports History: December 2 - Q105 | Listen Live",
+   "telegram_message_id": 695
+  },
+  {
+   "central_claim": "4 days ago · Get the latest sports media news, in-depth interviews, industry trends, and analysis from the SI Media team—covering … Read more",
+   "central_knowledge_unit": "si media sports media news interviews analysis page 1",
+   "content_id": "1f2531bb03b357c8",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "1f2531bb03b357c8",
+    "d5cc7f67e31ef02b"
+   ],
+   "normalized_subject": "si media sports media news interviews analysis page 1",
+   "people": [],
+   "published_at": "2026-12-13T16:04:28.689198+00:00",
+   "region": "",
+   "run_id": "2026-12-13-PM",
+   "sector": "Game Discovery",
+   "source_urls": [
+    "",
+    "",
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 696
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-12T16:52:25.937797+00:00"
+ "updated_at": "2026-12-13T16:04:28.689288+00:00"
 }

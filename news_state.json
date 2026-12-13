@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-12T16:52:23.395525+00:00",
-  "last_request_id": "a68e3d3c0e68c4c2-IAD",
+  "last_ok": "2026-12-13T16:04:25.939805+00:00",
+  "last_request_id": "a696345bfc65debd-PDX",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-12T16:52:28.960294+00:00",
+ "last_run_at": "2026-12-13T16:04:31.710819+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9548,6 +9548,29 @@
    "urls": [
     "myq105.com/2026/12/02/this-day-in-sports-history-december-2-2"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "SI Media - Sports Media News, Interviews & Analysis - Page 1 ...",
+   "claim": "4 days ago · Get the latest sports media news, in-depth interviews, industry trends, and analysis from the SI Media team—covering … Read more",
+   "desk": "evergreen_v1",
+   "format": "Game Discovery",
+   "headline": "Poki’s Free Gaming Platform Highlights Top Trending Titles",
+   "image_status": "verified_external",
+   "message_id": 696,
+   "normalized_subject": "SI Media - Sports Media News, Interviews & Analysis - Page 1 ...",
+   "posted_at": "2026-12-13T16:04:28.689314+00:00",
+   "research_urls": [
+    "",
+    "",
+    ""
+   ],
+   "run_id": "2026-12-13-PM",
+   "sector": "Game Discovery",
+   "topic": "SI Media - Sports Media News, Interviews & Analysis - Page 1 ...",
+   "urls": [
+    "si.com/media/archive"
+   ]
   }
  ],
  "runs": [],
@@ -10175,22 +10198,30 @@
      "2026-12-12-AM",
      "2026-12-12-PM"
     ]
+   },
+   "2026-12-13": {
+    "published_sectors": [
+     "Game Discovery"
+    ],
+    "run_ids": [
+     "2026-12-13-PM"
+    ]
    }
   },
-  "last_run_at": "2026-12-12T16:52:28.960270+00:00",
+  "last_run_at": "2026-12-13T16:04:31.710793+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-12T16:52:28.960252+00:00"
+    "updated_at": "2026-12-13T16:04:31.710777+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-12T16:52:28.960247+00:00"
+    "updated_at": "2026-12-13T16:04:31.710772+00:00"
    }
   },
   "publication": {
@@ -11353,6 +11384,11 @@
     "message_id": 695,
     "posted_at": "2026-12-12T16:52:25.937633+00:00",
     "status": "posted"
+   },
+   "2026-12-13-PM:evergreen:6e56e3bc6f305391": {
+    "message_id": 696,
+    "posted_at": "2026-12-13T16:04:28.689092+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -12324,6 +12360,15 @@
     "used_sectors": [
      "On This Date",
      "Why Does This Happen?"
+    ]
+   },
+   {
+    "at": "2026-12-13T16:04:31.710796+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-13-PM",
+    "used_sectors": [
+     "Game Discovery"
     ]
    }
   ],
