@@ -20845,8 +20845,78 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 696
+  },
+  {
+   "central_claim": "4 days ago · Get the latest sports media news, in-depth interviews, industry trends, and analysis from the SI Media team—covering … Read more",
+   "central_knowledge_unit": "4 days ago get the latest sports media news in depth interviews industry trends and analysis from the si media team covering read more",
+   "content_id": "fdda61fdc9adb618",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "d5cc7f67e31ef02b",
+    "dfbdf0d02bcb16b9"
+   ],
+   "legacy": true,
+   "normalized_subject": "si media sports media news interviews analysis page 1",
+   "people": [],
+   "published_at": "2026-12-13T16:04:28.689314+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Game Discovery",
+   "source_urls": [
+    "si.com/media/archive"
+   ],
+   "sport_or_game": "SI Media - Sports Media News, Interviews & Analysis - Page 1 ...",
+   "telegram_message_id": 696
+  },
+  {
+   "central_claim": "NFL Thanksgiving Day Games History: Origin, traditions, records and more NBC Sports",
+   "central_knowledge_unit": "nfl thanksgiving day games history origin traditions records and more",
+   "content_id": "683aa33a6f951ab6",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "683aa33a6f951ab6",
+    "7946c2c9dcd553a2"
+   ],
+   "normalized_subject": "nfl thanksgiving day games history origin traditions records and more",
+   "people": [],
+   "published_at": "2026-12-14T17:17:45.037937+00:00",
+   "region": "",
+   "run_id": "2026-12-14-PM",
+   "sector": "First / Last / Only",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 697
+  },
+  {
+   "central_claim": "2026 World Cup red card rules explained: How it works, suspension unavoidable for USA's Folarin Balogun NBC Sports",
+   "central_knowledge_unit": "2026 world cup red card rules explained how it works suspension unavoidable for usa s folarin balogun",
+   "content_id": "6ee7bf729e183ffd",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "6ee7bf729e183ffd",
+    "cfa531cb9f932c78"
+   ],
+   "normalized_subject": "2026 world cup red card rules explained how it works suspension unavoidable for usa s folarin balogun",
+   "people": [],
+   "published_at": "2026-12-14T17:17:58.868349+00:00",
+   "region": "",
+   "run_id": "2026-12-14-PM",
+   "sector": "How to Play",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 698
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-13T16:04:28.689288+00:00"
+ "updated_at": "2026-12-14T17:17:58.868420+00:00"
 }

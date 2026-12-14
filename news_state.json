@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-13T16:04:25.939805+00:00",
-  "last_request_id": "a696345bfc65debd-PDX",
+  "last_ok": "2026-12-14T17:18:06.884571+00:00",
+  "last_request_id": "a69eddabafedb7b9-CLE",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-13T16:04:31.710819+00:00",
+ "last_run_at": "2026-12-14T17:18:06.884790+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9571,6 +9571,48 @@
    "urls": [
     "si.com/media/archive"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "NFL Thanksgiving Day Games History: Origin, traditions, records and more",
+   "claim": "NFL Thanksgiving Day Games History: Origin, traditions, records and more NBC Sports",
+   "desk": "evergreen_v1",
+   "format": "First / Last / Only",
+   "headline": "NFL Thanksgiving Day Games: Origins, Traditions, and Records Explained",
+   "image_status": "verified_external",
+   "message_id": 697,
+   "normalized_subject": "NFL Thanksgiving Day Games History: Origin, traditions, records and more",
+   "posted_at": "2026-12-14T17:17:45.038028+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-14-PM",
+   "sector": "First / Last / Only",
+   "topic": "NFL Thanksgiving Day Games History: Origin, traditions, records and more",
+   "urls": [
+    "nbcsports.com/nfl/news/nfl-thanksgiving-day-games-history-origin-traditions-records-and-more"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "2026 World Cup red card rules explained: How it works, suspension unavoidable for USA's Folarin Balogun",
+   "claim": "2026 World Cup red card rules explained: How it works, suspension unavoidable for USA's Folarin Balogun NBC Sports",
+   "desk": "evergreen_v1",
+   "format": "How to Play",
+   "headline": "Red Card Means Automatic Suspension for USA’s Folarin Balogun at 2026 World Cup",
+   "image_status": "verified_external",
+   "message_id": 698,
+   "normalized_subject": "2026 World Cup red card rules explained: How it works, suspension unavoidable for USA's Folarin Balogun",
+   "posted_at": "2026-12-14T17:17:58.868443+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-14-PM",
+   "sector": "How to Play",
+   "topic": "2026 World Cup red card rules explained: How it works, suspension unavoidable for USA's Folarin Balogun",
+   "urls": [
+    "nbcsports.com/soccer/news/2026-world-cup-red-card-rules-explained-how-it-works-suspension-unavoidable-for-usas-folarin-balogun"
+   ]
   }
  ],
  "runs": [],
@@ -10206,22 +10248,31 @@
     "run_ids": [
      "2026-12-13-PM"
     ]
+   },
+   "2026-12-14": {
+    "published_sectors": [
+     "First / Last / Only",
+     "How to Play"
+    ],
+    "run_ids": [
+     "2026-12-14-PM"
+    ]
    }
   },
-  "last_run_at": "2026-12-13T16:04:31.710793+00:00",
+  "last_run_at": "2026-12-14T17:18:06.884772+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-13T16:04:31.710777+00:00"
+    "updated_at": "2026-12-14T17:18:06.884759+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-13T16:04:31.710772+00:00"
+    "updated_at": "2026-12-14T17:18:06.884755+00:00"
    }
   },
   "publication": {
@@ -11389,6 +11440,16 @@
     "message_id": 696,
     "posted_at": "2026-12-13T16:04:28.689092+00:00",
     "status": "posted"
+   },
+   "2026-12-14-PM:evergreen:4cff49b9f1f4d48e": {
+    "message_id": 697,
+    "posted_at": "2026-12-14T17:17:45.037852+00:00",
+    "status": "posted"
+   },
+   "2026-12-14-PM:evergreen:d2c3437948ccbcef": {
+    "message_id": 698,
+    "posted_at": "2026-12-14T17:17:58.868243+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -12369,6 +12430,16 @@
     "run_id": "2026-12-13-PM",
     "used_sectors": [
      "Game Discovery"
+    ]
+   },
+   {
+    "at": "2026-12-14T17:18:06.884775+00:00",
+    "evergreen": 2,
+    "exit": 0,
+    "run_id": "2026-12-14-PM",
+    "used_sectors": [
+     "First / Last / Only",
+     "How to Play"
     ]
    }
   ],
