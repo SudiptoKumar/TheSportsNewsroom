@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-14T17:18:06.884571+00:00",
-  "last_request_id": "a69eddabafedb7b9-CLE",
+  "last_ok": "2026-12-15T21:36:57.265733+00:00",
+  "last_request_id": "a6a89633bdd0a2d8-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-14T17:18:06.884790+00:00",
+ "last_run_at": "2026-12-15T21:37:03.252909+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9613,6 +9613,48 @@
    "urls": [
     "nbcsports.com/soccer/news/2026-world-cup-red-card-rules-explained-how-it-works-suspension-unavoidable-for-usas-folarin-balogun"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "This Day in Sports History: December 15 - 93.3 WMMR",
+   "claim": "This Day in Sports History: December 15 93.3 WMMR",
+   "desk": "evergreen_v1",
+   "format": "On This Date",
+   "headline": "December 15 Marks Historic Milestones in Cricket, Baseball and Hockey",
+   "image_status": "verified_external",
+   "message_id": 699,
+   "normalized_subject": "This Day in Sports History: December 15 - 93.3 WMMR",
+   "posted_at": "2026-12-15T21:36:47.618785+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-16-AM",
+   "sector": "On This Date",
+   "topic": "This Day in Sports History: December 15 - 93.3 WMMR",
+   "urls": [
+    "wmmr.com/2026/12/15/this-day-in-sports-history-december-15-2"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Google - Wikipedia",
+   "claim": "Google LLC (also known simply as Google and pronounced / ˈɡuː.ɡəl / ⓘ or GOO-gəl) is an American multinational technology …",
+   "desk": "evergreen_v1",
+   "format": "Game Origin",
+   "headline": "Google LLC: From Startup to Global Tech Giant",
+   "image_status": "verified_external",
+   "message_id": 700,
+   "normalized_subject": "Google - Wikipedia",
+   "posted_at": "2026-12-15T21:37:00.233804+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-16-AM",
+   "sector": "Game Origin",
+   "topic": "Google - Wikipedia",
+   "urls": [
+    "en.wikipedia.org/wiki/Google"
+   ]
   }
  ],
  "runs": [],
@@ -10257,22 +10299,31 @@
     "run_ids": [
      "2026-12-14-PM"
     ]
+   },
+   "2026-12-16": {
+    "published_sectors": [
+     "On This Date",
+     "Game Origin"
+    ],
+    "run_ids": [
+     "2026-12-16-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-14T17:18:06.884772+00:00",
+  "last_run_at": "2026-12-15T21:37:03.252871+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-14T17:18:06.884759+00:00"
+    "updated_at": "2026-12-15T21:37:03.252850+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-14T17:18:06.884755+00:00"
+    "updated_at": "2026-12-15T21:37:03.252844+00:00"
    }
   },
   "publication": {
@@ -11450,6 +11501,16 @@
     "message_id": 698,
     "posted_at": "2026-12-14T17:17:58.868243+00:00",
     "status": "posted"
+   },
+   "2026-12-16-AM:evergreen:901a6e0a9e19989d": {
+    "message_id": 700,
+    "posted_at": "2026-12-15T21:37:00.233640+00:00",
+    "status": "posted"
+   },
+   "2026-12-16-AM:evergreen:a0b8517a9bdcf97d": {
+    "message_id": 699,
+    "posted_at": "2026-12-15T21:36:47.618614+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -12440,6 +12501,16 @@
     "used_sectors": [
      "First / Last / Only",
      "How to Play"
+    ]
+   },
+   {
+    "at": "2026-12-15T21:37:03.252875+00:00",
+    "evergreen": 2,
+    "exit": 0,
+    "run_id": "2026-12-16-AM",
+    "used_sectors": [
+     "Game Origin",
+     "On This Date"
     ]
    }
   ],

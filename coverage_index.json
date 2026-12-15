@@ -20915,8 +20915,102 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 698
+  },
+  {
+   "central_claim": "NFL Thanksgiving Day Games History: Origin, traditions, records and more NBC Sports",
+   "central_knowledge_unit": "nfl thanksgiving day games history origin traditions records and more nbc sports",
+   "content_id": "9f9da1a096ec3050",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "7946c2c9dcd553a2",
+    "291b115e3cf924dd"
+   ],
+   "legacy": true,
+   "normalized_subject": "nfl thanksgiving day games history origin traditions records and more",
+   "people": [],
+   "published_at": "2026-12-14T17:17:45.038028+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "First / Last / Only",
+   "source_urls": [
+    "nbcsports.com/nfl/news/nfl-thanksgiving-day-games-history-origin-traditions-records-and-more"
+   ],
+   "sport_or_game": "NFL Thanksgiving Day Games History: Origin, traditions, records and more",
+   "telegram_message_id": 697
+  },
+  {
+   "central_claim": "2026 World Cup red card rules explained: How it works, suspension unavoidable for USA's Folarin Balogun NBC Sports",
+   "central_knowledge_unit": "2026 world cup red card rules explained how it works suspension unavoidable for usa s folarin balogun nbc sports",
+   "content_id": "8920063e6172eb37",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "cfa531cb9f932c78",
+    "9b71012b923240cb"
+   ],
+   "legacy": true,
+   "normalized_subject": "2026 world cup red card rules explained how it works suspension unavoidable for usa s folarin balogun",
+   "people": [],
+   "published_at": "2026-12-14T17:17:58.868443+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "How to Play",
+   "source_urls": [
+    "nbcsports.com/soccer/news/2026-world-cup-red-card-rules-explained-how-it-works-suspension-unavoidable-for-usas-folarin-balogun"
+   ],
+   "sport_or_game": "2026 World Cup red card rules explained: How it works, suspension unavoidable for USA's Folarin Balogun",
+   "telegram_message_id": 698
+  },
+  {
+   "central_claim": "This Day in Sports History: December 15 93.3 WMMR",
+   "central_knowledge_unit": "this day in sports history december 15 93 3 wmmr",
+   "content_id": "47d882a12adf3bad",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "47d882a12adf3bad",
+    "285b5908b295cd8a"
+   ],
+   "normalized_subject": "this day in sports history december 15 93 3 wmmr",
+   "people": [],
+   "published_at": "2026-12-15T21:36:47.618689+00:00",
+   "region": "",
+   "run_id": "2026-12-16-AM",
+   "sector": "On This Date",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 699
+  },
+  {
+   "central_claim": "Google LLC (also known simply as Google and pronounced / ˈɡuː.ɡəl / ⓘ or GOO-gəl) is an American multinational technology …",
+   "central_knowledge_unit": "google wikipedia",
+   "content_id": "d5ec91a515e1e1f3",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "d5ec91a515e1e1f3",
+    "5856ad14ed64b545"
+   ],
+   "normalized_subject": "google wikipedia",
+   "people": [],
+   "published_at": "2026-12-15T21:37:00.233729+00:00",
+   "region": "",
+   "run_id": "2026-12-16-AM",
+   "sector": "Game Origin",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 700
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-14T17:17:58.868420+00:00"
+ "updated_at": "2026-12-15T21:37:00.233784+00:00"
 }
