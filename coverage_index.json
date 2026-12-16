@@ -21080,8 +21080,78 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 701
+  },
+  {
+   "central_claim": "Padel power — the new sports-inspired timepieces The Times",
+   "central_knowledge_unit": "padel power the new sports inspired timepieces the times",
+   "content_id": "b793eaff5d32c437",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "01520096d9bb9c03",
+    "53b557b0279872e9"
+   ],
+   "legacy": true,
+   "normalized_subject": "padel power the new sports inspired timepieces",
+   "people": [],
+   "published_at": "2026-12-16T13:27:20.842925+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "New Sport Discovery",
+   "source_urls": [
+    "thetimes.com/life-style/luxury/article/padel-power-watches-times-luxury-q5wljzdws"
+   ],
+   "sport_or_game": "Padel power — the new sports-inspired timepieces",
+   "telegram_message_id": 701
+  },
+  {
+   "central_claim": "Why The Lions And Cowboys Host NFL Thanksgiving Games Every Year FOX Sports",
+   "central_knowledge_unit": "why the lions and cowboys host nfl thanksgiving games every year",
+   "content_id": "2101d0a1bfca0cee",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "2101d0a1bfca0cee",
+    "aea174b073020df6"
+   ],
+   "normalized_subject": "why the lions and cowboys host nfl thanksgiving games every year",
+   "people": [],
+   "published_at": "2026-12-16T22:12:43.198728+00:00",
+   "region": "",
+   "run_id": "2026-12-17-AM",
+   "sector": "Forgotten Game",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 702
+  },
+  {
+   "central_claim": "USWNT's equal pay fight echoes challenges of female sports pioneers Western Michigan University",
+   "central_knowledge_unit": "uswnt s equal pay fight echoes challenges of female sports pioneers western michigan university",
+   "content_id": "8f18bbcff30a00a7",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "8f18bbcff30a00a7",
+    "987f2f11cfe08e36"
+   ],
+   "normalized_subject": "uswnt s equal pay fight echoes challenges of female sports pioneers western michigan university",
+   "people": [],
+   "published_at": "2026-12-16T22:12:53.597481+00:00",
+   "region": "",
+   "run_id": "2026-12-17-AM",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 703
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-16T13:27:20.842904+00:00"
+ "updated_at": "2026-12-16T22:12:53.597587+00:00"
 }
