@@ -21009,8 +21009,79 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 700
+  },
+  {
+   "central_claim": "This Day in Sports History: December 15 93.3 WMMR",
+   "central_knowledge_unit": "this day in sports history december 15 93 3 wmmr",
+   "content_id": "719aa3048bb01e50",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "285b5908b295cd8a",
+    "a0b8517a9bdcf97d"
+   ],
+   "legacy": true,
+   "normalized_subject": "this day in sports history december 15 93 3 wmmr",
+   "people": [],
+   "published_at": "2026-12-15T21:36:47.618785+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "wmmr.com/2026/12/15/this-day-in-sports-history-december-15-2"
+   ],
+   "sport_or_game": "This Day in Sports History: December 15 - 93.3 WMMR",
+   "telegram_message_id": 699
+  },
+  {
+   "central_claim": "Google LLC (also known simply as Google and pronounced / ˈɡuː.ɡəl / ⓘ or GOO-gəl) is an American multinational technology …",
+   "central_knowledge_unit": "google llc also known simply as google and pronounced u l or goo g l is an american multinational technology",
+   "content_id": "9365798dcf625b3f",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "5856ad14ed64b545",
+    "16a74dcc7ed49af2"
+   ],
+   "legacy": true,
+   "normalized_subject": "google wikipedia",
+   "people": [],
+   "published_at": "2026-12-15T21:37:00.233804+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Game Origin",
+   "source_urls": [
+    "en.wikipedia.org/wiki/Google"
+   ],
+   "sport_or_game": "Google - Wikipedia",
+   "telegram_message_id": 700
+  },
+  {
+   "central_claim": "Padel power — the new sports-inspired timepieces The Times",
+   "central_knowledge_unit": "padel power the new sports inspired timepieces",
+   "content_id": "7396e8b0a9d79a19",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "7396e8b0a9d79a19",
+    "01520096d9bb9c03"
+   ],
+   "normalized_subject": "padel power the new sports inspired timepieces",
+   "people": [],
+   "published_at": "2026-12-16T13:27:20.842847+00:00",
+   "region": "",
+   "run_id": "2026-12-16-PM",
+   "sector": "New Sport Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 701
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-15T21:37:00.233784+00:00"
+ "updated_at": "2026-12-16T13:27:20.842904+00:00"
 }
