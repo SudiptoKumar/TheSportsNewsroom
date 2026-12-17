@@ -21291,8 +21291,104 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 707
+  },
+  {
+   "central_claim": "NFL in Australia: Why are Los Angeles Rams playing San Francisco 49ers in Melbourne? BBC",
+   "central_knowledge_unit": "nfl in australia why are los angeles rams playing san francisco 49ers in melbourne bbc",
+   "content_id": "dbb60497519b97ec",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "efbe8ff68c65d082",
+    "e2ae9f1cdbb3f865"
+   ],
+   "legacy": true,
+   "normalized_subject": "nfl in australia why are los angeles rams playing san francisco 49ers in melbourne",
+   "people": [],
+   "published_at": "2026-12-17T08:23:17.289090+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "New Sport Discovery",
+   "source_urls": [
+    "bbc.com/sport/american-football/articles/cz64qdn4z6qo"
+   ],
+   "sport_or_game": "NFL in Australia: Why are Los Angeles Rams playing San Francisco 49ers in Melbourne?",
+   "telegram_message_id": 704
+  },
+  {
+   "central_claim": "NFL Week 3 Defining Stats: Milestones Mount, Unusual Records Fall FOX Sports",
+   "central_knowledge_unit": "nfl week 3 defining stats milestones mount unusual records fall fox sports",
+   "content_id": "e9bcb273a9fd3bb2",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "d5618f5babb38c09",
+    "c1b7b590df8cfd83"
+   ],
+   "legacy": true,
+   "normalized_subject": "nfl week 3 defining stats milestones mount unusual records fall",
+   "people": [],
+   "published_at": "2026-12-17T08:23:42.755101+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Records & Milestones",
+   "source_urls": [
+    "foxsports.com/stories/nfl/nfl-week-3-defining-stats-records-fall-stars-make-history"
+   ],
+   "sport_or_game": "NFL Week 3 Defining Stats: Milestones Mount, Unusual Records Fall",
+   "telegram_message_id": 705
+  },
+  {
+   "central_claim": "Today in Sports History, Dec. 10, Green Bay gets NFL’s first shutout in championship game Devil's Lake Daily Journal",
+   "central_knowledge_unit": "today in sports history dec 10 green bay gets nfl s first shutout in championship game devil s lake daily journal",
+   "content_id": "80a1e64f6170ac6b",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "3adf594801b34124",
+    "d27f3a3ad8026a9c"
+   ],
+   "legacy": true,
+   "normalized_subject": "today in sports history dec 10 green bay gets nfl s first shutout in championship game devil s lake daily journal",
+   "people": [],
+   "published_at": "2026-12-17T08:23:54.328381+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "devilslakejournal.com/sports/16120/today-in-sports-history-dec-10-green-bay-gets-nfls-first-shutout-in-championship-game"
+   ],
+   "sport_or_game": "Today in Sports History, Dec. 10, Green Bay gets NFL’s first shutout in championship game - Devil's Lake Daily Journal",
+   "telegram_message_id": 706
+  },
+  {
+   "central_claim": "FIFA's bizarre Folarin Balogun flip-flop stuns World Cup, but should anyone really be surprised? Yahoo Sports",
+   "central_knowledge_unit": "fifa s bizarre folarin balogun flip flop stuns world cup but should anyone really be surprised yahoo sports",
+   "content_id": "b6411b0c4cb85ede",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "16e80670f1ce277e",
+    "b258866a3343326d"
+   ],
+   "legacy": true,
+   "normalized_subject": "fifa s bizarre folarin balogun flip flop stuns world cup but should anyone really be surprised yahoo sports",
+   "people": [],
+   "published_at": "2026-12-17T08:24:07.335375+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sport Discovery",
+   "source_urls": [
+    "sports.yahoo.com/soccer/article/fifas-bizarre-folarin-balogun-flip-flop-stuns-world-cup-but-should-anyone-really-be-surprised-212530001.html"
+   ],
+   "sport_or_game": "FIFA's bizarre Folarin Balogun flip-flop stuns World Cup, but should anyone really be surprised? - Yahoo Sports",
+   "telegram_message_id": 707
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-17T08:24:07.335347+00:00"
+ "updated_at": "2026-12-17T18:58:33.691958+00:00"
 }
