@@ -21150,8 +21150,149 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 703
+  },
+  {
+   "central_claim": "Why The Lions And Cowboys Host NFL Thanksgiving Games Every Year FOX Sports",
+   "central_knowledge_unit": "why the lions and cowboys host nfl thanksgiving games every year fox sports",
+   "content_id": "5c4a3ab5563f6d36",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "aea174b073020df6",
+    "7671ed8a6b1e6eed"
+   ],
+   "legacy": true,
+   "normalized_subject": "why the lions and cowboys host nfl thanksgiving games every year",
+   "people": [],
+   "published_at": "2026-12-16T22:12:43.198819+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Forgotten Game",
+   "source_urls": [
+    "foxsports.com/stories/nfl/why-lions-cowboys-host-nfl-thanksgiving-games"
+   ],
+   "sport_or_game": "Why The Lions And Cowboys Host NFL Thanksgiving Games Every Year",
+   "telegram_message_id": 702
+  },
+  {
+   "central_claim": "USWNT's equal pay fight echoes challenges of female sports pioneers Western Michigan University",
+   "central_knowledge_unit": "uswnt s equal pay fight echoes challenges of female sports pioneers western michigan university",
+   "content_id": "5d61a5482e317ec6",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "987f2f11cfe08e36",
+    "6b62387d6fc76b08"
+   ],
+   "legacy": true,
+   "normalized_subject": "uswnt s equal pay fight echoes challenges of female sports pioneers western michigan university",
+   "people": [],
+   "published_at": "2026-12-16T22:12:53.597612+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    "wmich.edu/news/2019/07/54379"
+   ],
+   "sport_or_game": "USWNT's equal pay fight echoes challenges of female sports pioneers - Western Michigan University",
+   "telegram_message_id": 703
+  },
+  {
+   "central_claim": "NFL in Australia: Why are Los Angeles Rams playing San Francisco 49ers in Melbourne? BBC",
+   "central_knowledge_unit": "nfl in australia why are los angeles rams playing san francisco 49ers in melbourne",
+   "content_id": "97ba342e5cbd9b74",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "97ba342e5cbd9b74",
+    "efbe8ff68c65d082"
+   ],
+   "normalized_subject": "nfl in australia why are los angeles rams playing san francisco 49ers in melbourne",
+   "people": [],
+   "published_at": "2026-12-17T08:23:17.288983+00:00",
+   "region": "",
+   "run_id": "2026-12-17-PM",
+   "sector": "New Sport Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 704
+  },
+  {
+   "central_claim": "NFL Week 3 Defining Stats: Milestones Mount, Unusual Records Fall FOX Sports",
+   "central_knowledge_unit": "nfl week 3 defining stats milestones mount unusual records fall",
+   "content_id": "d126e6e18f3c1f90",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "d126e6e18f3c1f90",
+    "d5618f5babb38c09"
+   ],
+   "normalized_subject": "nfl week 3 defining stats milestones mount unusual records fall",
+   "people": [],
+   "published_at": "2026-12-17T08:23:42.754998+00:00",
+   "region": "",
+   "run_id": "2026-12-17-PM",
+   "sector": "Records & Milestones",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 705
+  },
+  {
+   "central_claim": "Today in Sports History, Dec. 10, Green Bay gets NFL’s first shutout in championship game Devil's Lake Daily Journal",
+   "central_knowledge_unit": "today in sports history dec 10 green bay gets nfl s first shutout in championship game devil s lake daily journal",
+   "content_id": "bc4502c20ac7bc8e",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "bc4502c20ac7bc8e",
+    "3adf594801b34124"
+   ],
+   "normalized_subject": "today in sports history dec 10 green bay gets nfl s first shutout in championship game devil s lake daily journal",
+   "people": [],
+   "published_at": "2026-12-17T08:23:54.328265+00:00",
+   "region": "",
+   "run_id": "2026-12-17-PM",
+   "sector": "On This Date",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 706
+  },
+  {
+   "central_claim": "FIFA's bizarre Folarin Balogun flip-flop stuns World Cup, but should anyone really be surprised? Yahoo Sports",
+   "central_knowledge_unit": "fifa s bizarre folarin balogun flip flop stuns world cup but should anyone really be surprised yahoo sports",
+   "content_id": "5e4bee0f1cd3e038",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "5e4bee0f1cd3e038",
+    "16e80670f1ce277e"
+   ],
+   "normalized_subject": "fifa s bizarre folarin balogun flip flop stuns world cup but should anyone really be surprised yahoo sports",
+   "people": [],
+   "published_at": "2026-12-17T08:24:07.335255+00:00",
+   "region": "",
+   "run_id": "2026-12-17-PM",
+   "sector": "Sport Discovery",
+   "source_urls": [
+    "",
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 707
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-16T22:12:53.597587+00:00"
+ "updated_at": "2026-12-17T08:24:07.335347+00:00"
 }

@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-16T22:12:50.535160+00:00",
-  "last_request_id": "a6b108268e265eec-ORD",
+  "last_ok": "2026-12-17T08:24:03.965960+00:00",
+  "last_request_id": "a6b4877f7837cd3f-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-16T22:12:56.619352+00:00",
+ "last_run_at": "2026-12-17T08:24:10.363738+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9718,6 +9718,91 @@
    "urls": [
     "wmich.edu/news/2019/07/54379"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "NFL in Australia: Why are Los Angeles Rams playing San Francisco 49ers in Melbourne?",
+   "claim": "NFL in Australia: Why are Los Angeles Rams playing San Francisco 49ers in Melbourne? BBC",
+   "desk": "evergreen_v1",
+   "format": "New Sport Discovery",
+   "headline": "Rams and 49ers to Play First NFL Regular‑Season Game in Australia",
+   "image_status": "verified_external",
+   "message_id": 704,
+   "normalized_subject": "NFL in Australia: Why are Los Angeles Rams playing San Francisco 49ers in Melbourne?",
+   "posted_at": "2026-12-17T08:23:17.289090+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-17-PM",
+   "sector": "New Sport Discovery",
+   "topic": "NFL in Australia: Why are Los Angeles Rams playing San Francisco 49ers in Melbourne?",
+   "urls": [
+    "bbc.com/sport/american-football/articles/cz64qdn4z6qo"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "NFL Week 3 Defining Stats: Milestones Mount, Unusual Records Fall",
+   "claim": "NFL Week 3 Defining Stats: Milestones Mount, Unusual Records Fall FOX Sports",
+   "desk": "evergreen_v1",
+   "format": "Records & Milestones",
+   "headline": "Jaxon Smith‑Njigba Joins Jerry Rice and Marvin Harrison on Exclusive NFL List",
+   "image_status": "verified_external",
+   "message_id": 705,
+   "normalized_subject": "NFL Week 3 Defining Stats: Milestones Mount, Unusual Records Fall",
+   "posted_at": "2026-12-17T08:23:42.755101+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-17-PM",
+   "sector": "Records & Milestones",
+   "topic": "NFL Week 3 Defining Stats: Milestones Mount, Unusual Records Fall",
+   "urls": [
+    "foxsports.com/stories/nfl/nfl-week-3-defining-stats-records-fall-stars-make-history"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Today in Sports History, Dec. 10, Green Bay gets NFL’s first shutout in championship game - Devil's Lake Daily Journal",
+   "claim": "Today in Sports History, Dec. 10, Green Bay gets NFL’s first shutout in championship game Devil's Lake Daily Journal",
+   "desk": "evergreen_v1",
+   "format": "On This Date",
+   "headline": "Green Bay Packers Record First NFL Championship Shutout, 27-0",
+   "image_status": "verified_external",
+   "message_id": 706,
+   "normalized_subject": "Today in Sports History, Dec. 10, Green Bay gets NFL’s first shutout in championship game - Devil's Lake Daily Journal",
+   "posted_at": "2026-12-17T08:23:54.328381+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-17-PM",
+   "sector": "On This Date",
+   "topic": "Today in Sports History, Dec. 10, Green Bay gets NFL’s first shutout in championship game - Devil's Lake Daily Journal",
+   "urls": [
+    "devilslakejournal.com/sports/16120/today-in-sports-history-dec-10-green-bay-gets-nfls-first-shutout-in-championship-game"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "FIFA's bizarre Folarin Balogun flip-flop stuns World Cup, but should anyone really be surprised? - Yahoo Sports",
+   "claim": "FIFA's bizarre Folarin Balogun flip-flop stuns World Cup, but should anyone really be surprised? Yahoo Sports",
+   "desk": "evergreen_v1",
+   "format": "Sport Discovery",
+   "headline": "FIFA’s sudden reversal on Balogun selection shocks World Cup squads",
+   "image_status": "verified_external",
+   "message_id": 707,
+   "normalized_subject": "FIFA's bizarre Folarin Balogun flip-flop stuns World Cup, but should anyone really be surprised? - Yahoo Sports",
+   "posted_at": "2026-12-17T08:24:07.335375+00:00",
+   "research_urls": [
+    "",
+    ""
+   ],
+   "run_id": "2026-12-17-PM",
+   "sector": "Sport Discovery",
+   "topic": "FIFA's bizarre Folarin Balogun flip-flop stuns World Cup, but should anyone really be surprised? - Yahoo Sports",
+   "urls": [
+    "sports.yahoo.com/soccer/article/fifas-bizarre-folarin-balogun-flip-flop-stuns-world-cup-but-should-anyone-really-be-surprised-212530001.html"
+   ]
   }
  ],
  "runs": [],
@@ -10377,27 +10462,32 @@
    "2026-12-17": {
     "published_sectors": [
      "Forgotten Game",
-     "Sports & Games People"
+     "Sports & Games People",
+     "New Sport Discovery",
+     "Records & Milestones",
+     "On This Date",
+     "Sport Discovery"
     ],
     "run_ids": [
-     "2026-12-17-AM"
+     "2026-12-17-AM",
+     "2026-12-17-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-16T22:12:56.619328+00:00",
+  "last_run_at": "2026-12-17T08:24:10.363693+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-16T22:12:56.619309+00:00"
+    "updated_at": "2026-12-17T08:24:10.363667+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-16T22:12:56.619304+00:00"
+    "updated_at": "2026-12-17T08:24:10.363660+00:00"
    }
   },
   "publication": {
@@ -11600,6 +11690,26 @@
     "message_id": 702,
     "posted_at": "2026-12-16T22:12:43.198638+00:00",
     "status": "posted"
+   },
+   "2026-12-17-PM:evergreen:56facabf77b5e909": {
+    "message_id": 704,
+    "posted_at": "2026-12-17T08:23:17.288886+00:00",
+    "status": "posted"
+   },
+   "2026-12-17-PM:evergreen:b258866a3343326d": {
+    "message_id": 707,
+    "posted_at": "2026-12-17T08:24:07.335139+00:00",
+    "status": "posted"
+   },
+   "2026-12-17-PM:evergreen:d27f3a3ad8026a9c": {
+    "message_id": 706,
+    "posted_at": "2026-12-17T08:23:54.328139+00:00",
+    "status": "posted"
+   },
+   "2026-12-17-PM:evergreen:f9c9d38f799b7a99": {
+    "message_id": 705,
+    "posted_at": "2026-12-17T08:23:42.754898+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -12619,6 +12729,18 @@
     "used_sectors": [
      "Forgotten Game",
      "Sports & Games People"
+    ]
+   },
+   {
+    "at": "2026-12-17T08:24:10.363698+00:00",
+    "evergreen": 4,
+    "exit": 0,
+    "run_id": "2026-12-17-PM",
+    "used_sectors": [
+     "New Sport Discovery",
+     "On This Date",
+     "Records & Milestones",
+     "Sport Discovery"
     ]
    }
   ],
