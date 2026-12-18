@@ -25,6 +25,7 @@ Evergreen sports and games knowledge with relevant photos.
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="The Sports Newsroom phone screenshot" width="300" /> |
 
+
 </div>
 
 ## 1. Production engine
@@ -205,12 +206,11 @@ The GitHub Actions regression-test step now runs with external provider credenti
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Runtime | GitHub Actions |
-| Language | Python |
-| Publishing | Telegram Bot API |
-| Editorial AI | Cerebras |
+- **Runtime** — GitHub Actions
+- **Language** — Python
+- **Publishing** — Telegram Bot API
+- **Editorial AI** — Cerebras
+
 
 ## Author
 
@@ -220,14 +220,13 @@ The GitHub Actions regression-test step now runs with external provider credenti
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Discovery | Finds fresh the sports newsroom stories from trusted sources |
-| Editorial ranking | Scores and selects only high-value items |
-| Verification | Checks facts and sources before publishing |
-| Image cards | Clean photo cards with source branding |
-| Scheduling | Runs automatically on GitHub Actions |
-| Deduplication | Never repeats the same story |
+- **Discovery** — Finds fresh the sports newsroom stories from trusted sources
+- **Editorial ranking** — Scores and selects only high-value items
+- **Verification** — Checks facts and sources before publishing
+- **Image cards** — Clean photo cards with source branding
+- **Scheduling** — Runs automatically on GitHub Actions
+- **Deduplication** — Never repeats the same story
+
 
 ## How it works
 
