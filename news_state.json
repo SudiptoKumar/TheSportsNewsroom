@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-17T19:01:57.914241+00:00",
-  "last_request_id": "a6b82deb890c2419-IAD",
+  "last_ok": "2026-12-18T08:08:54.640945+00:00",
+  "last_request_id": "a6bcaeabcda0483d-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-17T19:01:57.915144+00:00",
+ "last_run_at": "2026-12-18T08:08:54.641746+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9803,6 +9803,27 @@
    "urls": [
     "sports.yahoo.com/soccer/article/fifas-bizarre-folarin-balogun-flip-flop-stuns-world-cup-but-should-anyone-really-be-surprised-212530001.html"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Kabaddi tops a menu of regional sports at the Asian Games that may be unfamiliar",
+   "claim": "Kabaddi tops a menu of regional sports at the Asian Games that may be unfamiliar FOX Sports",
+   "desk": "evergreen_v1",
+   "format": "Traditional / Regional Game",
+   "headline": "Kabaddi Steals Spotlight as India Sweeps Asian Games Finals",
+   "image_status": "verified_external",
+   "message_id": 708,
+   "normalized_subject": "Kabaddi tops a menu of regional sports at the Asian Games that may be unfamiliar",
+   "posted_at": "2026-12-18T08:08:45.531373+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-18-PM",
+   "sector": "Traditional / Regional Game",
+   "topic": "Kabaddi tops a menu of regional sports at the Asian Games that may be unfamiliar",
+   "urls": [
+    "foxsports.com/articles/soccer/kabaddi-tops-a-menu-of-regional-sports-at-the-asian-games-that-may-be-unfamiliar"
+   ]
   }
  ],
  "runs": [],
@@ -10474,26 +10495,29 @@
     ]
    },
    "2026-12-18": {
-    "published_sectors": [],
+    "published_sectors": [
+     "Traditional / Regional Game"
+    ],
     "run_ids": [
-     "2026-12-18-AM"
+     "2026-12-18-AM",
+     "2026-12-18-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-17T19:01:57.915104+00:00",
+  "last_run_at": "2026-12-18T08:08:54.641719+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-17T19:01:57.915078+00:00"
+    "updated_at": "2026-12-18T08:08:54.641686+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-17T19:01:57.915067+00:00"
+    "updated_at": "2026-12-18T08:08:54.641680+00:00"
    }
   },
   "publication": {
@@ -11716,6 +11740,11 @@
     "message_id": 705,
     "posted_at": "2026-12-17T08:23:42.754898+00:00",
     "status": "posted"
+   },
+   "2026-12-18-PM:evergreen:52aa836d97efb087": {
+    "message_id": 708,
+    "posted_at": "2026-12-18T08:08:45.531092+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -12755,6 +12784,15 @@
     "exit": 0,
     "run_id": "2026-12-18-AM",
     "used_sectors": []
+   },
+   {
+    "at": "2026-12-18T08:08:54.641727+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-18-PM",
+    "used_sectors": [
+     "Traditional / Regional Game"
+    ]
    }
   ],
   "schema": 1

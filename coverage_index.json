@@ -21387,8 +21387,31 @@
    ],
    "sport_or_game": "FIFA's bizarre Folarin Balogun flip-flop stuns World Cup, but should anyone really be surprised? - Yahoo Sports",
    "telegram_message_id": 707
+  },
+  {
+   "central_claim": "Kabaddi tops a menu of regional sports at the Asian Games that may be unfamiliar FOX Sports",
+   "central_knowledge_unit": "kabaddi tops a menu of regional sports at the asian games that may be unfamiliar",
+   "content_id": "5f8831d4d099363a",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "5f8831d4d099363a",
+    "a4092989f6fa263a"
+   ],
+   "normalized_subject": "kabaddi tops a menu of regional sports at the asian games that may be unfamiliar",
+   "people": [],
+   "published_at": "2026-12-18T08:08:45.531229+00:00",
+   "region": "",
+   "run_id": "2026-12-18-PM",
+   "sector": "Traditional / Regional Game",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 708
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-17T18:58:33.691958+00:00"
+ "updated_at": "2026-12-18T08:08:45.531339+00:00"
 }
