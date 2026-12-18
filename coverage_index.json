@@ -21410,8 +21410,78 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 708
+  },
+  {
+   "central_claim": "Kabaddi tops a menu of regional sports at the Asian Games that may be unfamiliar FOX Sports",
+   "central_knowledge_unit": "kabaddi tops a menu of regional sports at the asian games that may be unfamiliar fox sports",
+   "content_id": "87e36c833e133eaa",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "a4092989f6fa263a",
+    "6bc27e22ab97d234"
+   ],
+   "legacy": true,
+   "normalized_subject": "kabaddi tops a menu of regional sports at the asian games that may be unfamiliar",
+   "people": [],
+   "published_at": "2026-12-18T08:08:45.531373+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Traditional / Regional Game",
+   "source_urls": [
+    "foxsports.com/articles/soccer/kabaddi-tops-a-menu-of-regional-sports-at-the-asian-games-that-may-be-unfamiliar"
+   ],
+   "sport_or_game": "Kabaddi tops a menu of regional sports at the Asian Games that may be unfamiliar",
+   "telegram_message_id": 708
+  },
+  {
+   "central_claim": "New BYU board game brings Cougar history to life through trivia, storytelling KSL",
+   "central_knowledge_unit": "new byu board game brings cougar history to life through trivia storytelling",
+   "content_id": "c17b136bc943a517",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "c17b136bc943a517",
+    "99ce40c142e1e62e"
+   ],
+   "normalized_subject": "new byu board game brings cougar history to life through trivia storytelling",
+   "people": [],
+   "published_at": "2026-12-18T19:03:50.436989+00:00",
+   "region": "",
+   "run_id": "2026-12-19-AM",
+   "sector": "Interesting Game Fact",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 709
+  },
+  {
+   "central_claim": "Here are the rules for World Cup soccer as explained by the University of Houston’s team Houston Public Media",
+   "central_knowledge_unit": "here are the rules for world cup soccer as explained by the university of houston s team",
+   "content_id": "3de4b08172bd10b9",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "3de4b08172bd10b9",
+    "3e73341b49da3ad6"
+   ],
+   "normalized_subject": "here are the rules for world cup soccer as explained by the university of houston s team",
+   "people": [],
+   "published_at": "2026-12-18T19:04:03.563930+00:00",
+   "region": "",
+   "run_id": "2026-12-19-AM",
+   "sector": "How to Play",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 710
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-18T08:08:45.531339+00:00"
+ "updated_at": "2026-12-18T19:04:03.564043+00:00"
 }
