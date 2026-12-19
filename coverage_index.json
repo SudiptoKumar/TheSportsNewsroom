@@ -21480,8 +21480,102 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 710
+  },
+  {
+   "central_claim": "New BYU board game brings Cougar history to life through trivia, storytelling KSL",
+   "central_knowledge_unit": "new byu board game brings cougar history to life through trivia storytelling ksl",
+   "content_id": "a4c7e63896130a9f",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "99ce40c142e1e62e",
+    "eb987551e5002107"
+   ],
+   "legacy": true,
+   "normalized_subject": "new byu board game brings cougar history to life through trivia storytelling",
+   "people": [],
+   "published_at": "2026-12-18T19:03:50.437131+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Interesting Game Fact",
+   "source_urls": [
+    "ksl.com/article/51652908/new-byu-board-game-brings-cougar-history-to-life-through-trivia-storytelling"
+   ],
+   "sport_or_game": "New BYU board game brings Cougar history to life through trivia, storytelling",
+   "telegram_message_id": 709
+  },
+  {
+   "central_claim": "Here are the rules for World Cup soccer as explained by the University of Houston’s team Houston Public Media",
+   "central_knowledge_unit": "here are the rules for world cup soccer as explained by the university of houston s team houston public media",
+   "content_id": "42ace6ff63813ffc",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "3e73341b49da3ad6",
+    "884c1e1bb9135751"
+   ],
+   "legacy": true,
+   "normalized_subject": "here are the rules for world cup soccer as explained by the university of houston s team",
+   "people": [],
+   "published_at": "2026-12-18T19:04:03.564083+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "How to Play",
+   "source_urls": [
+    "houstonpublicmedia.org/articles/news/sports/world-cup/2026/06/11/554279/world-cup-houston-soccer-rules-explained-uh-team"
+   ],
+   "sport_or_game": "Here are the rules for World Cup soccer as explained by the University of Houston’s team",
+   "telegram_message_id": 710
+  },
+  {
+   "central_claim": "Trae Young trade is latest example of an NBA archetype going extinct CBS Sports",
+   "central_knowledge_unit": "trae young trade is latest example of an nba archetype going extinct",
+   "content_id": "e309741c9dbee2c0",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "e309741c9dbee2c0",
+    "679c8f221d2b6a4a"
+   ],
+   "normalized_subject": "trae young trade is latest example of an nba archetype going extinct",
+   "people": [],
+   "published_at": "2026-12-19T18:22:32.779424+00:00",
+   "region": "",
+   "run_id": "2026-12-20-AM",
+   "sector": "Forgotten Sport",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 711
+  },
+  {
+   "central_claim": "This Day in Sports History: December 17 105.7 WROR",
+   "central_knowledge_unit": "this day in sports history december 17 105 7 wror",
+   "content_id": "8ab1c19daf7b604f",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "8ab1c19daf7b604f",
+    "fcaa420227feaad4"
+   ],
+   "normalized_subject": "this day in sports history december 17 105 7 wror",
+   "people": [],
+   "published_at": "2026-12-19T18:23:10.083827+00:00",
+   "region": "",
+   "run_id": "2026-12-20-AM",
+   "sector": "On This Date",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 712
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-18T19:04:03.564043+00:00"
+ "updated_at": "2026-12-19T18:23:10.083889+00:00"
 }

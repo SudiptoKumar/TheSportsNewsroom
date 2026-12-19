@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-18T19:04:00.152110+00:00",
-  "last_request_id": "a6c06e474fe45b23-MSP",
+  "last_ok": "2026-12-19T18:23:07.179872+00:00",
+  "last_request_id": "a6c86fc3fabcfc89-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-18T19:04:06.594441+00:00",
+ "last_run_at": "2026-12-19T18:23:13.109004+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9866,6 +9866,48 @@
    "urls": [
     "houstonpublicmedia.org/articles/news/sports/world-cup/2026/06/11/554279/world-cup-houston-soccer-rules-explained-uh-team"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Trae Young trade is latest example of an NBA archetype going extinct",
+   "claim": "Trae Young trade is latest example of an NBA archetype going extinct CBS Sports",
+   "desk": "evergreen_v1",
+   "format": "Forgotten Sport",
+   "headline": "Trae Young Trade Marks End of Small‑Guard Era in NBA",
+   "image_status": "verified_external",
+   "message_id": 711,
+   "normalized_subject": "Trae Young trade is latest example of an NBA archetype going extinct",
+   "posted_at": "2026-12-19T18:22:32.779514+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-20-AM",
+   "sector": "Forgotten Sport",
+   "topic": "Trae Young trade is latest example of an NBA archetype going extinct",
+   "urls": [
+    "cbssports.com/nba/news/trae-young-trade-nba-small-point-guards-extinct"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "This Day in Sports History: December 17 - 105.7 WROR",
+   "claim": "This Day in Sports History: December 17 105.7 WROR",
+   "desk": "evergreen_v1",
+   "format": "On This Date",
+   "headline": "First Scoreless NHL Game Marked December 17, 1924",
+   "image_status": "verified_external",
+   "message_id": 712,
+   "normalized_subject": "This Day in Sports History: December 17 - 105.7 WROR",
+   "posted_at": "2026-12-19T18:23:10.083910+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-20-AM",
+   "sector": "On This Date",
+   "topic": "This Day in Sports History: December 17 - 105.7 WROR",
+   "urls": [
+    "wror.com/2026/12/17/this-day-in-sports-history-december-17-2"
+   ]
   }
  ],
  "runs": [],
@@ -10553,22 +10595,31 @@
     "run_ids": [
      "2026-12-19-AM"
     ]
+   },
+   "2026-12-20": {
+    "published_sectors": [
+     "Forgotten Sport",
+     "On This Date"
+    ],
+    "run_ids": [
+     "2026-12-20-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-18T19:04:06.594410+00:00",
+  "last_run_at": "2026-12-19T18:23:13.108971+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-19T07:48:10.383047+00:00"
+    "updated_at": "2026-12-19T18:23:13.108948+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-19T07:48:10.383043+00:00"
+    "updated_at": "2026-12-19T18:23:13.108941+00:00"
    }
   },
   "publication": {
@@ -11806,6 +11857,16 @@
     "message_id": 710,
     "posted_at": "2026-12-18T19:04:03.563781+00:00",
     "status": "posted"
+   },
+   "2026-12-20-AM:evergreen:4d7e8df0d631b7d7": {
+    "message_id": 712,
+    "posted_at": "2026-12-19T18:23:10.083726+00:00",
+    "status": "posted"
+   },
+   "2026-12-20-AM:evergreen:675d98990986fdf2": {
+    "message_id": 711,
+    "posted_at": "2026-12-19T18:22:32.779335+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -12863,6 +12924,16 @@
     "used_sectors": [
      "How to Play",
      "Interesting Game Fact"
+    ]
+   },
+   {
+    "at": "2026-12-19T18:23:13.108976+00:00",
+    "evergreen": 2,
+    "exit": 0,
+    "run_id": "2026-12-20-AM",
+    "used_sectors": [
+     "Forgotten Sport",
+     "On This Date"
     ]
    }
   ],
