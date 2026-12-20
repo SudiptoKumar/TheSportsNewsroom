@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-19T18:23:07.179872+00:00",
-  "last_request_id": "a6c86fc3fabcfc89-CMH",
+  "last_ok": "2026-12-20T18:20:40.561063+00:00",
+  "last_request_id": "a6d0a98fa88fc675-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-19T18:23:13.109004+00:00",
+ "last_run_at": "2026-12-20T18:20:40.561796+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10604,22 +10604,28 @@
     "run_ids": [
      "2026-12-20-AM"
     ]
+   },
+   "2026-12-21": {
+    "published_sectors": [],
+    "run_ids": [
+     "2026-12-21-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-19T18:23:13.108971+00:00",
+  "last_run_at": "2026-12-20T18:20:40.561777+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-20T07:58:34.077331+00:00"
+    "updated_at": "2026-12-20T18:20:40.561754+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-20T07:58:34.077327+00:00"
+    "updated_at": "2026-12-20T18:20:40.561749+00:00"
    }
   },
   "publication": {
@@ -12935,6 +12941,13 @@
      "Forgotten Sport",
      "On This Date"
     ]
+   },
+   {
+    "at": "2026-12-20T18:20:40.561782+00:00",
+    "evergreen": 0,
+    "exit": 0,
+    "run_id": "2026-12-21-AM",
+    "used_sectors": []
    }
   ],
   "schema": 1

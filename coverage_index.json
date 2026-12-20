@@ -21574,8 +21574,56 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 712
+  },
+  {
+   "central_claim": "Trae Young trade is latest example of an NBA archetype going extinct CBS Sports",
+   "central_knowledge_unit": "trae young trade is latest example of an nba archetype going extinct cbs sports",
+   "content_id": "04621855f1857701",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "679c8f221d2b6a4a",
+    "2775f9ad5e976ab6"
+   ],
+   "legacy": true,
+   "normalized_subject": "trae young trade is latest example of an nba archetype going extinct",
+   "people": [],
+   "published_at": "2026-12-19T18:22:32.779514+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Forgotten Sport",
+   "source_urls": [
+    "cbssports.com/nba/news/trae-young-trade-nba-small-point-guards-extinct"
+   ],
+   "sport_or_game": "Trae Young trade is latest example of an NBA archetype going extinct",
+   "telegram_message_id": 711
+  },
+  {
+   "central_claim": "This Day in Sports History: December 17 105.7 WROR",
+   "central_knowledge_unit": "this day in sports history december 17 105 7 wror",
+   "content_id": "cd759ee9b54da7cd",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "fcaa420227feaad4",
+    "4d7e8df0d631b7d7"
+   ],
+   "legacy": true,
+   "normalized_subject": "this day in sports history december 17 105 7 wror",
+   "people": [],
+   "published_at": "2026-12-19T18:23:10.083910+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "wror.com/2026/12/17/this-day-in-sports-history-december-17-2"
+   ],
+   "sport_or_game": "This Day in Sports History: December 17 - 105.7 WROR",
+   "telegram_message_id": 712
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-19T18:23:10.083889+00:00"
+ "updated_at": "2026-12-20T18:18:28.292257+00:00"
 }
