@@ -21737,8 +21737,128 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 717
+  },
+  {
+   "central_claim": "What is the Calcio Storico and why do you need to go see it once in your life? WSYX",
+   "central_knowledge_unit": "what is the calcio storico and why do you need to go see it once in your life wsyx",
+   "content_id": "f1f3e234b01997b8",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "a738edf3dfd1af94",
+    "4c0ec1a35d620fc1"
+   ],
+   "legacy": true,
+   "normalized_subject": "what is the calcio storico and why do you need to go see it once in your life wsyx",
+   "people": [],
+   "published_at": "2026-12-21T08:49:39.343487+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sport Discovery",
+   "source_urls": [
+    "abc6onyourside.com/sports/sports-newsletter/what-is-the-calcio-storico-fiorentino-florence-chianina-calf-cow-italy-azzurri-blues-croce-basilica-bianchi-whites-santa-spirito-rossi-reds-maria-novella-verdi-greens-san-giovanni-district-world-cup-soccer-rugby-mma"
+   ],
+   "sport_or_game": "What is the Calcio Storico and why do you need to go see it once in your life? - WSYX",
+   "telegram_message_id": 713
+  },
+  {
+   "central_claim": "The 30 Greatest Forgotten Race Tracks, Ranked Sports Car Digest",
+   "central_knowledge_unit": "the 30 greatest forgotten race tracks ranked sports car digest",
+   "content_id": "6f225827f8e8d203",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "688f6448ae8057c7",
+    "12709ec1f2d5d05d"
+   ],
+   "legacy": true,
+   "normalized_subject": "the 30 greatest forgotten race tracks ranked",
+   "people": [],
+   "published_at": "2026-12-21T08:49:50.887029+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Forgotten Sport",
+   "source_urls": [
+    "sportscardigest.com/greatest-forgotten-race-tracks"
+   ],
+   "sport_or_game": "The 30 Greatest Forgotten Race Tracks, Ranked",
+   "telegram_message_id": 714
+  },
+  {
+   "central_claim": "The Surprising History of Synchronized Swimming in the Olympics and Its Showbiz Roots Georgetown University",
+   "central_knowledge_unit": "the surprising history of synchronized swimming in the olympics and its showbiz roots georgetown university",
+   "content_id": "6091e97147aadc01",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "40bbb8feaa42fb55",
+    "44237967ba2f115c"
+   ],
+   "legacy": true,
+   "normalized_subject": "the surprising history of synchronized swimming in the olympics and its showbiz roots georgetown university",
+   "people": [],
+   "published_at": "2026-12-21T08:50:02.673280+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Then vs Now",
+   "source_urls": [
+    "georgetown.edu/news/the-surprising-history-of-synchronized-swimming-in-the-olympics"
+   ],
+   "sport_or_game": "The Surprising History of Synchronized Swimming in the Olympics and Its Showbiz Roots - Georgetown University",
+   "telegram_message_id": 715
+  },
+  {
+   "central_claim": "Kona Destroys You Like No Other Ironman. We’ve Got the Receipts to Prove It. Triathlete",
+   "central_knowledge_unit": "kona destroys you like no other ironman we ve got the receipts to prove it triathlete",
+   "content_id": "98fb6d3160f460da",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "ac38e9415b872964",
+    "ce9237166462c30f"
+   ],
+   "legacy": true,
+   "normalized_subject": "kona destroys you like no other ironman we ve got the receipts to prove it",
+   "people": [],
+   "published_at": "2026-12-21T08:50:28.126387+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Why Does This Happen?",
+   "source_urls": [
+    "triathlete.com/culture/news/what-happens-to-your-body-after-racing-the-ironman-world-championship-in-kona"
+   ],
+   "sport_or_game": "Kona Destroys You Like No Other Ironman. We’ve Got the Receipts to Prove It.",
+   "telegram_message_id": 716
+  },
+  {
+   "central_claim": "2 player games are local multiplayer games built for two people on one screen with shared keyboard or touch controls. Poki hosts … Read more",
+   "central_knowledge_unit": "2 player games are local multiplayer games built for two people on one screen with shared keyboard or touch controls poki hosts read more",
+   "content_id": "68abd5d789d72a7d",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "1807dae23e865c0e",
+    "c77c0a9fbd31718c"
+   ],
+   "legacy": true,
+   "normalized_subject": "2 player games play online for free poki",
+   "people": [],
+   "published_at": "2026-12-21T08:50:40.930998+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Interesting Game Fact",
+   "source_urls": [
+    "poki.com/en/two-player?msockid=3dc37c96b574694a2ddc64a0b40268a9"
+   ],
+   "sport_or_game": "2 Player Games - Play Online for Free! - Poki",
+   "telegram_message_id": 717
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-21T08:50:40.930962+00:00"
+ "updated_at": "2026-12-21T22:01:46.715196+00:00"
 }
