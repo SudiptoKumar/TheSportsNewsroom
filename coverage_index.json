@@ -21622,8 +21622,123 @@
    ],
    "sport_or_game": "This Day in Sports History: December 17 - 105.7 WROR",
    "telegram_message_id": 712
+  },
+  {
+   "central_claim": "What is the Calcio Storico and why do you need to go see it once in your life? WSYX",
+   "central_knowledge_unit": "what is the calcio storico and why do you need to go see it once in your life wsyx",
+   "content_id": "58da4c89449879b4",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "58da4c89449879b4",
+    "a738edf3dfd1af94"
+   ],
+   "normalized_subject": "what is the calcio storico and why do you need to go see it once in your life wsyx",
+   "people": [],
+   "published_at": "2026-12-21T08:49:39.343389+00:00",
+   "region": "",
+   "run_id": "2026-12-21-PM",
+   "sector": "Sport Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 713
+  },
+  {
+   "central_claim": "The 30 Greatest Forgotten Race Tracks, Ranked Sports Car Digest",
+   "central_knowledge_unit": "the 30 greatest forgotten race tracks ranked",
+   "content_id": "d92e133962fe5c7f",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "d92e133962fe5c7f",
+    "688f6448ae8057c7"
+   ],
+   "normalized_subject": "the 30 greatest forgotten race tracks ranked",
+   "people": [],
+   "published_at": "2026-12-21T08:49:50.886948+00:00",
+   "region": "",
+   "run_id": "2026-12-21-PM",
+   "sector": "Forgotten Sport",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 714
+  },
+  {
+   "central_claim": "The Surprising History of Synchronized Swimming in the Olympics and Its Showbiz Roots Georgetown University",
+   "central_knowledge_unit": "the surprising history of synchronized swimming in the olympics and its showbiz roots georgetown university",
+   "content_id": "c01823971bab4951",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "c01823971bab4951",
+    "40bbb8feaa42fb55"
+   ],
+   "normalized_subject": "the surprising history of synchronized swimming in the olympics and its showbiz roots georgetown university",
+   "people": [],
+   "published_at": "2026-12-21T08:50:02.673150+00:00",
+   "region": "",
+   "run_id": "2026-12-21-PM",
+   "sector": "Then vs Now",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 715
+  },
+  {
+   "central_claim": "Kona Destroys You Like No Other Ironman. We’ve Got the Receipts to Prove It. Triathlete",
+   "central_knowledge_unit": "kona destroys you like no other ironman we ve got the receipts to prove it",
+   "content_id": "e12119a9884e0552",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "e12119a9884e0552",
+    "ac38e9415b872964"
+   ],
+   "normalized_subject": "kona destroys you like no other ironman we ve got the receipts to prove it",
+   "people": [],
+   "published_at": "2026-12-21T08:50:28.126294+00:00",
+   "region": "",
+   "run_id": "2026-12-21-PM",
+   "sector": "Why Does This Happen?",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 716
+  },
+  {
+   "central_claim": "2 player games are local multiplayer games built for two people on one screen with shared keyboard or touch controls. Poki hosts … Read more",
+   "central_knowledge_unit": "2 player games play online for free poki",
+   "content_id": "88160b0b0447e7e7",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "88160b0b0447e7e7",
+    "1807dae23e865c0e"
+   ],
+   "normalized_subject": "2 player games play online for free poki",
+   "people": [],
+   "published_at": "2026-12-21T08:50:40.930894+00:00",
+   "region": "",
+   "run_id": "2026-12-21-PM",
+   "sector": "Interesting Game Fact",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 717
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-20T18:18:28.292257+00:00"
+ "updated_at": "2026-12-21T08:50:40.930962+00:00"
 }

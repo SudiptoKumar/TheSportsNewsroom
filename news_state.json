@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-20T18:20:40.561063+00:00",
-  "last_request_id": "a6d0a98fa88fc675-CMH",
+  "last_ok": "2026-12-21T08:50:38.554935+00:00",
+  "last_request_id": "a6d5a3ed09b85d29-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-20T18:20:40.561796+00:00",
+ "last_run_at": "2026-12-21T08:50:43.955074+00:00",
  "ledger": {},
  "posts": [
   {
@@ -9908,6 +9908,111 @@
    "urls": [
     "wror.com/2026/12/17/this-day-in-sports-history-december-17-2"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "What is the Calcio Storico and why do you need to go see it once in your life? - WSYX",
+   "claim": "What is the Calcio Storico and why do you need to go see it once in your life? WSYX",
+   "desk": "evergreen_v1",
+   "format": "Sport Discovery",
+   "headline": "Calcio Storico Fiorentino: Florence’s 500‑Year‑Old Spectacle",
+   "image_status": "verified_external",
+   "message_id": 713,
+   "normalized_subject": "What is the Calcio Storico and why do you need to go see it once in your life? - WSYX",
+   "posted_at": "2026-12-21T08:49:39.343487+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-21-PM",
+   "sector": "Sport Discovery",
+   "topic": "What is the Calcio Storico and why do you need to go see it once in your life? - WSYX",
+   "urls": [
+    "abc6onyourside.com/sports/sports-newsletter/what-is-the-calcio-storico-fiorentino-florence-chianina-calf-cow-italy-azzurri-blues-croce-basilica-bianchi-whites-santa-spirito-rossi-reds-maria-novella-verdi-greens-san-giovanni-district-world-cup-soccer-rugby-mma"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "The 30 Greatest Forgotten Race Tracks, Ranked",
+   "claim": "The 30 Greatest Forgotten Race Tracks, Ranked Sports Car Digest",
+   "desk": "evergreen_v1",
+   "format": "Forgotten Sport",
+   "headline": "Forgotten Race Tracks Ranked by Their Lost Glory",
+   "image_status": "verified_external",
+   "message_id": 714,
+   "normalized_subject": "The 30 Greatest Forgotten Race Tracks, Ranked",
+   "posted_at": "2026-12-21T08:49:50.887029+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-21-PM",
+   "sector": "Forgotten Sport",
+   "topic": "The 30 Greatest Forgotten Race Tracks, Ranked",
+   "urls": [
+    "sportscardigest.com/greatest-forgotten-race-tracks"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "The Surprising History of Synchronized Swimming in the Olympics and Its Showbiz Roots - Georgetown University",
+   "claim": "The Surprising History of Synchronized Swimming in the Olympics and Its Showbiz Roots Georgetown University",
+   "desk": "evergreen_v1",
+   "format": "Then vs Now",
+   "headline": "Synchronized Swimming’s Olympic Rise Tied to Early Showbiz Roots",
+   "image_status": "card_fallback",
+   "message_id": 715,
+   "normalized_subject": "The Surprising History of Synchronized Swimming in the Olympics and Its Showbiz Roots - Georgetown University",
+   "posted_at": "2026-12-21T08:50:02.673280+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-21-PM",
+   "sector": "Then vs Now",
+   "topic": "The Surprising History of Synchronized Swimming in the Olympics and Its Showbiz Roots - Georgetown University",
+   "urls": [
+    "georgetown.edu/news/the-surprising-history-of-synchronized-swimming-in-the-olympics"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Kona Destroys You Like No Other Ironman. We’ve Got the Receipts to Prove It.",
+   "claim": "Kona Destroys You Like No Other Ironman. We’ve Got the Receipts to Prove It. Triathlete",
+   "desk": "evergreen_v1",
+   "format": "Why Does This Happen?",
+   "headline": "Kona’s Ironman Leaves Athletes With Muscle Damage and Brain Fog",
+   "image_status": "card_fallback",
+   "message_id": 716,
+   "normalized_subject": "Kona Destroys You Like No Other Ironman. We’ve Got the Receipts to Prove It.",
+   "posted_at": "2026-12-21T08:50:28.126387+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-21-PM",
+   "sector": "Why Does This Happen?",
+   "topic": "Kona Destroys You Like No Other Ironman. We’ve Got the Receipts to Prove It.",
+   "urls": [
+    "triathlete.com/culture/news/what-happens-to-your-body-after-racing-the-ironman-world-championship-in-kona"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "2 Player Games - Play Online for Free! - Poki",
+   "claim": "2 player games are local multiplayer games built for two people on one screen with shared keyboard or touch controls. Poki hosts … Read more",
+   "desk": "evergreen_v1",
+   "format": "Interesting Game Fact",
+   "headline": "Poki’s Free 2‑Player Games Offer Local Multiplayer Fun",
+   "image_status": "verified_external",
+   "message_id": 717,
+   "normalized_subject": "2 Player Games - Play Online for Free! - Poki",
+   "posted_at": "2026-12-21T08:50:40.930998+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-21-PM",
+   "sector": "Interesting Game Fact",
+   "topic": "2 Player Games - Play Online for Free! - Poki",
+   "urls": [
+    "poki.com/en/two-player?msockid=3dc37c96b574694a2ddc64a0b40268a9"
+   ]
   }
  ],
  "runs": [],
@@ -10606,26 +10711,33 @@
     ]
    },
    "2026-12-21": {
-    "published_sectors": [],
+    "published_sectors": [
+     "Sport Discovery",
+     "Forgotten Sport",
+     "Then vs Now",
+     "Why Does This Happen?",
+     "Interesting Game Fact"
+    ],
     "run_ids": [
-     "2026-12-21-AM"
+     "2026-12-21-AM",
+     "2026-12-21-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-20T18:20:40.561777+00:00",
+  "last_run_at": "2026-12-21T08:50:43.955041+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-20T18:20:40.561754+00:00"
+    "updated_at": "2026-12-21T08:50:43.955025+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-20T18:20:40.561749+00:00"
+    "updated_at": "2026-12-21T08:50:43.955020+00:00"
    }
   },
   "publication": {
@@ -11873,6 +11985,31 @@
     "message_id": 711,
     "posted_at": "2026-12-19T18:22:32.779335+00:00",
     "status": "posted"
+   },
+   "2026-12-21-PM:evergreen:44237967ba2f115c": {
+    "message_id": 715,
+    "posted_at": "2026-12-21T08:50:02.673054+00:00",
+    "status": "posted"
+   },
+   "2026-12-21-PM:evergreen:4c0ec1a35d620fc1": {
+    "message_id": 713,
+    "posted_at": "2026-12-21T08:49:39.343307+00:00",
+    "status": "posted"
+   },
+   "2026-12-21-PM:evergreen:631719b5a31eadf6": {
+    "message_id": 716,
+    "posted_at": "2026-12-21T08:50:28.126146+00:00",
+    "status": "posted"
+   },
+   "2026-12-21-PM:evergreen:e4693c18444b3248": {
+    "message_id": 714,
+    "posted_at": "2026-12-21T08:49:50.886862+00:00",
+    "status": "posted"
+   },
+   "2026-12-21-PM:evergreen:e79436ecd97728f0": {
+    "message_id": 717,
+    "posted_at": "2026-12-21T08:50:40.930792+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -12948,6 +13085,19 @@
     "exit": 0,
     "run_id": "2026-12-21-AM",
     "used_sectors": []
+   },
+   {
+    "at": "2026-12-21T08:50:43.955048+00:00",
+    "evergreen": 5,
+    "exit": 0,
+    "run_id": "2026-12-21-PM",
+    "used_sectors": [
+     "Forgotten Sport",
+     "Interesting Game Fact",
+     "Sport Discovery",
+     "Then vs Now",
+     "Why Does This Happen?"
+    ]
    }
   ],
   "schema": 1
