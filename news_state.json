@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-22T08:48:30.230149+00:00",
-  "last_request_id": "a6ddde2b0c6d502f-CMH",
+  "last_ok": "2026-12-22T20:25:31.797667+00:00",
+  "last_request_id": "a6e1db33e8c90556-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-22T08:48:30.230763+00:00",
+ "last_run_at": "2026-12-22T20:25:31.797891+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10034,6 +10034,27 @@
    "urls": [
     "theguardian.com/books/2026/mar/16/the-infinity-machine-by-sebastian-mallaby-review-the-story-of-the-man-who-changed-the-world"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Premier League data scientist answers Football Extra readers' questions",
+   "claim": "Premier League data scientist answers Football Extra readers' questions BBC",
+   "desk": "evergreen_v1",
+   "format": "Why Does This Happen?",
+   "headline": "Premier League Data Scientists Reveal Their Tactical Influence",
+   "image_status": "verified_external",
+   "message_id": 719,
+   "normalized_subject": "Premier League data scientist answers Football Extra readers' questions",
+   "posted_at": "2026-12-22T20:25:21.983726+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-23-AM",
+   "sector": "Why Does This Happen?",
+   "topic": "Premier League data scientist answers Football Extra readers' questions",
+   "urls": [
+    "bbc.com/sport/articles/cmde871nrpyko"
+   ]
   }
  ],
  "runs": [],
@@ -10752,22 +10773,30 @@
      "2026-12-22-AM",
      "2026-12-22-PM"
     ]
+   },
+   "2026-12-23": {
+    "published_sectors": [
+     "Why Does This Happen?"
+    ],
+    "run_ids": [
+     "2026-12-23-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-22T08:48:30.230742+00:00",
+  "last_run_at": "2026-12-22T20:25:31.797873+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-22T08:48:30.230729+00:00"
+    "updated_at": "2026-12-22T20:25:31.797860+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-22T08:48:30.230726+00:00"
+    "updated_at": "2026-12-22T20:25:31.797856+00:00"
    }
   },
   "publication": {
@@ -12045,6 +12074,11 @@
     "message_id": 718,
     "posted_at": "2026-12-22T08:48:20.491021+00:00",
     "status": "posted"
+   },
+   "2026-12-23-AM:evergreen:e80c74656a91c92f": {
+    "message_id": 719,
+    "posted_at": "2026-12-22T20:25:21.983561+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13148,6 +13182,15 @@
     "run_id": "2026-12-22-PM",
     "used_sectors": [
      "Sports & Games People"
+    ]
+   },
+   {
+    "at": "2026-12-22T20:25:31.797876+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-23-AM",
+    "used_sectors": [
+     "Why Does This Happen?"
     ]
    }
   ],

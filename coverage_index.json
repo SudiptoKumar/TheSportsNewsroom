@@ -21880,8 +21880,55 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 718
+  },
+  {
+   "central_claim": "The Infinity Machine by Sebastian Mallaby review – the story of the man who changed the world The Guardian",
+   "central_knowledge_unit": "the infinity machine by sebastian mallaby review the story of the man who changed the world the guardian",
+   "content_id": "198b4307805648de",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "ca7631b0a08fd88a",
+    "0ee766231a7594a4"
+   ],
+   "legacy": true,
+   "normalized_subject": "the infinity machine by sebastian mallaby review the story of the man who changed the world",
+   "people": [],
+   "published_at": "2026-12-22T08:48:20.491214+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    "theguardian.com/books/2026/mar/16/the-infinity-machine-by-sebastian-mallaby-review-the-story-of-the-man-who-changed-the-world"
+   ],
+   "sport_or_game": "The Infinity Machine by Sebastian Mallaby review – the story of the man who changed the world",
+   "telegram_message_id": 718
+  },
+  {
+   "central_claim": "Premier League data scientist answers Football Extra readers' questions BBC",
+   "central_knowledge_unit": "premier league data scientist answers football extra readers questions",
+   "content_id": "b133751892221b0d",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "b133751892221b0d",
+    "81b5bf0858a59857"
+   ],
+   "normalized_subject": "premier league data scientist answers football extra readers questions",
+   "people": [],
+   "published_at": "2026-12-22T20:25:21.983641+00:00",
+   "region": "",
+   "run_id": "2026-12-23-AM",
+   "sector": "Why Does This Happen?",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 719
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-22T08:48:20.491191+00:00"
+ "updated_at": "2026-12-22T20:25:21.983705+00:00"
 }
