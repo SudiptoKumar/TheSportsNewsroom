@@ -21857,8 +21857,31 @@
    ],
    "sport_or_game": "2 Player Games - Play Online for Free! - Poki",
    "telegram_message_id": 717
+  },
+  {
+   "central_claim": "The Infinity Machine by Sebastian Mallaby review – the story of the man who changed the world The Guardian",
+   "central_knowledge_unit": "the infinity machine by sebastian mallaby review the story of the man who changed the world",
+   "content_id": "b47550bf30f570f7",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "b47550bf30f570f7",
+    "ca7631b0a08fd88a"
+   ],
+   "normalized_subject": "the infinity machine by sebastian mallaby review the story of the man who changed the world",
+   "people": [],
+   "published_at": "2026-12-22T08:48:20.491118+00:00",
+   "region": "",
+   "run_id": "2026-12-22-PM",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 718
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-21T22:01:46.715196+00:00"
+ "updated_at": "2026-12-22T08:48:20.491191+00:00"
 }
