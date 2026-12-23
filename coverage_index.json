@@ -21974,8 +21974,32 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 720
+  },
+  {
+   "central_claim": "Cristiano Ronaldo Facts: Amazing Things You Didn’t Know About the Soccer Icon Sports Illustrated",
+   "central_knowledge_unit": "cristiano ronaldo facts amazing things you didn t know about the soccer icon sports illustrated",
+   "content_id": "fdc5404c6debc200",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "6f889e4d100e1420",
+    "fc84229efa90a9ee"
+   ],
+   "legacy": true,
+   "normalized_subject": "cristiano ronaldo facts amazing things you didn t know about the soccer icon",
+   "people": [],
+   "published_at": "2026-12-23T08:44:29.865573+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Interesting Sports Fact",
+   "source_urls": [
+    "si.com/soccer/cristiano-ronaldo-facts-amazing-things-didnt-know-soccer-icon"
+   ],
+   "sport_or_game": "Cristiano Ronaldo Facts: Amazing Things You Didn’t Know About the Soccer Icon",
+   "telegram_message_id": 720
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-23T08:44:29.865555+00:00"
+ "updated_at": "2026-12-23T19:55:11.733619+00:00"
 }
