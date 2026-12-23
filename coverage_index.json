@@ -21927,8 +21927,55 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 719
+  },
+  {
+   "central_claim": "Premier League data scientist answers Football Extra readers' questions BBC",
+   "central_knowledge_unit": "premier league data scientist answers football extra readers questions bbc",
+   "content_id": "2c546e364a778d31",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "81b5bf0858a59857",
+    "8bce4c57e95fde45"
+   ],
+   "legacy": true,
+   "normalized_subject": "premier league data scientist answers football extra readers questions",
+   "people": [],
+   "published_at": "2026-12-22T20:25:21.983726+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Why Does This Happen?",
+   "source_urls": [
+    "bbc.com/sport/articles/cmde871nrpyko"
+   ],
+   "sport_or_game": "Premier League data scientist answers Football Extra readers' questions",
+   "telegram_message_id": 719
+  },
+  {
+   "central_claim": "Cristiano Ronaldo Facts: Amazing Things You Didn’t Know About the Soccer Icon Sports Illustrated",
+   "central_knowledge_unit": "cristiano ronaldo facts amazing things you didn t know about the soccer icon",
+   "content_id": "78c425f2867dcebe",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "78c425f2867dcebe",
+    "6f889e4d100e1420"
+   ],
+   "normalized_subject": "cristiano ronaldo facts amazing things you didn t know about the soccer icon",
+   "people": [],
+   "published_at": "2026-12-23T08:44:29.865495+00:00",
+   "region": "",
+   "run_id": "2026-12-23-PM",
+   "sector": "Interesting Sports Fact",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 720
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-22T20:25:21.983705+00:00"
+ "updated_at": "2026-12-23T08:44:29.865555+00:00"
 }

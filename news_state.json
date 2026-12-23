@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-22T20:25:31.797667+00:00",
-  "last_request_id": "a6e1db33e8c90556-CMH",
+  "last_ok": "2026-12-23T08:44:51.710537+00:00",
+  "last_request_id": "a6e616360f684840-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-22T20:25:31.797891+00:00",
+ "last_run_at": "2026-12-23T08:44:51.711088+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10055,6 +10055,27 @@
    "urls": [
     "bbc.com/sport/articles/cmde871nrpyko"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Cristiano Ronaldo Facts: Amazing Things You Didn’t Know About the Soccer Icon",
+   "claim": "Cristiano Ronaldo Facts: Amazing Things You Didn’t Know About the Soccer Icon Sports Illustrated",
+   "desk": "evergreen_v1",
+   "format": "Interesting Sports Fact",
+   "headline": "Cristiano Ronaldo Crowned Soccer’s Greatest Goalscorer Across Five Nations",
+   "image_status": "verified_external",
+   "message_id": 720,
+   "normalized_subject": "Cristiano Ronaldo Facts: Amazing Things You Didn’t Know About the Soccer Icon",
+   "posted_at": "2026-12-23T08:44:29.865573+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-23-PM",
+   "sector": "Interesting Sports Fact",
+   "topic": "Cristiano Ronaldo Facts: Amazing Things You Didn’t Know About the Soccer Icon",
+   "urls": [
+    "si.com/soccer/cristiano-ronaldo-facts-amazing-things-didnt-know-soccer-icon"
+   ]
   }
  ],
  "runs": [],
@@ -10776,27 +10797,29 @@
    },
    "2026-12-23": {
     "published_sectors": [
-     "Why Does This Happen?"
+     "Why Does This Happen?",
+     "Interesting Sports Fact"
     ],
     "run_ids": [
-     "2026-12-23-AM"
+     "2026-12-23-AM",
+     "2026-12-23-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-22T20:25:31.797873+00:00",
+  "last_run_at": "2026-12-23T08:44:51.711060+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-22T20:25:31.797860+00:00"
+    "updated_at": "2026-12-23T08:44:51.711045+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-22T20:25:31.797856+00:00"
+    "updated_at": "2026-12-23T08:44:51.711040+00:00"
    }
   },
   "publication": {
@@ -12079,6 +12102,11 @@
     "message_id": 719,
     "posted_at": "2026-12-22T20:25:21.983561+00:00",
     "status": "posted"
+   },
+   "2026-12-23-PM:evergreen:532d8b34b2082a2e": {
+    "message_id": 720,
+    "posted_at": "2026-12-23T08:44:29.865419+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13191,6 +13219,15 @@
     "run_id": "2026-12-23-AM",
     "used_sectors": [
      "Why Does This Happen?"
+    ]
+   },
+   {
+    "at": "2026-12-23T08:44:51.711063+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-23-PM",
+    "used_sectors": [
+     "Interesting Sports Fact"
     ]
    }
   ],
