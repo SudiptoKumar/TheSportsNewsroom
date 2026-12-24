@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-24T08:48:18.291528+00:00",
-  "last_request_id": "a6ee58a14ef959ce-IAD",
+  "last_ok": "2026-12-24T19:58:28.689196+00:00",
+  "last_request_id": "a6f22e534e94accf-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-24T08:48:23.186453+00:00",
+ "last_run_at": "2026-12-24T19:58:34.731607+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10140,6 +10140,27 @@
    "urls": [
     "freep.com/press-release/story/224432/bandpass-design-addresses-growing-demand-for-multi-purpose-board-game-dining-tables"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Ethnosports score big as ancient games captivate Riyadh crowds | Daily Sabah",
+   "claim": "Ethnosports score big as ancient games captivate Riyadh crowds | Daily Sabah Daily Sabah",
+   "desk": "evergreen_v1",
+   "format": "Traditional / Regional Game",
+   "headline": "Ancient Ethnosports Thrill Riyadh Audiences, Boosting Popularity",
+   "image_status": "verified_external",
+   "message_id": 724,
+   "normalized_subject": "Ethnosports score big as ancient games captivate Riyadh crowds | Daily Sabah",
+   "posted_at": "2026-12-24T19:58:31.712899+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-25-AM",
+   "sector": "Traditional / Regional Game",
+   "topic": "Ethnosports score big as ancient games captivate Riyadh crowds | Daily Sabah",
+   "urls": [
+    "dailysabah.com/sports/ethnosports-score-big-as-ancient-games-captivate-riyadh-crowds/news"
+   ]
   }
  ],
  "runs": [],
@@ -10879,22 +10900,30 @@
      "2026-12-24-AM",
      "2026-12-24-PM"
     ]
+   },
+   "2026-12-25": {
+    "published_sectors": [
+     "Traditional / Regional Game"
+    ],
+    "run_ids": [
+     "2026-12-25-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-24T08:48:23.186408+00:00",
+  "last_run_at": "2026-12-24T19:58:34.731584+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-24T08:48:23.186389+00:00"
+    "updated_at": "2026-12-24T19:58:34.731567+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-24T08:48:23.186383+00:00"
+    "updated_at": "2026-12-24T19:58:34.731563+00:00"
    }
   },
   "publication": {
@@ -12197,6 +12226,11 @@
     "message_id": 722,
     "posted_at": "2026-12-24T08:48:07.919118+00:00",
     "status": "posted"
+   },
+   "2026-12-25-AM:evergreen:f9dc6af0813137e5": {
+    "message_id": 724,
+    "posted_at": "2026-12-24T19:58:31.712745+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13336,6 +13370,15 @@
      "First / Last / Only",
      "New Tabletop Game Discovery",
      "On This Date"
+    ]
+   },
+   {
+    "at": "2026-12-24T19:58:34.731587+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-25-AM",
+    "used_sectors": [
+     "Traditional / Regional Game"
     ]
    }
   ],

@@ -22068,8 +22068,103 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 723
+  },
+  {
+   "central_claim": "Dec. 21 in Sports History: Bears Win Back-to-Back NFL Titles RiverBender.com",
+   "central_knowledge_unit": "dec 21 in sports history bears win back to back nfl titles riverbender com",
+   "content_id": "fae08e7fe14a2ca3",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "c9dbe4bbdec6fed0",
+    "a7de29d7a6bb2bb8"
+   ],
+   "legacy": true,
+   "normalized_subject": "dec 21 in sports history bears win back to back nfl titles",
+   "people": [],
+   "published_at": "2026-12-24T08:47:55.752094+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "riverbender.com/news/details/dec-21-in-sports-history-bears-win-backtoback-nfl-titles-99247.cfm"
+   ],
+   "sport_or_game": "Dec. 21 in Sports History: Bears Win Back-to-Back NFL Titles",
+   "telegram_message_id": 721
+  },
+  {
+   "central_claim": "Cape Verde script World Cup history: First-ever goal from direct free-kick sets record in Uruguay draw The Times of India",
+   "central_knowledge_unit": "cape verde script world cup history first ever goal from direct free kick sets record in uruguay draw the times of india",
+   "content_id": "b9f74acd15044e1f",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "34712a4b06885a23",
+    "a2caf7098bcd16dc"
+   ],
+   "legacy": true,
+   "normalized_subject": "cape verde script world cup history first ever goal from direct free kick sets record in uruguay draw the times of india",
+   "people": [],
+   "published_at": "2026-12-24T08:48:07.919395+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "First / Last / Only",
+   "source_urls": [
+    "timesofindia.indiatimes.com/sports/football/fifa-world-cup/cape-verde-script-world-cup-history-first-ever-goal-from-direct-free-kick-sets-record-in-uruguay-draw/articleshow/131902652.cms"
+   ],
+   "sport_or_game": "Cape Verde script World Cup history: First-ever goal from direct free-kick sets record in Uruguay draw - The Times of India",
+   "telegram_message_id": 722
+  },
+  {
+   "central_claim": "Bandpass Design Addresses Growing Demand for Multi-Purpose Board Game Dining Tables Detroit Free Press",
+   "central_knowledge_unit": "bandpass design addresses growing demand for multi purpose board game dining tables detroit free press",
+   "content_id": "ca9971bdcdb66076",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "be16e6714b239386",
+    "7ef4612c533d882c"
+   ],
+   "legacy": true,
+   "normalized_subject": "bandpass design addresses growing demand for multi purpose board game dining tables detroit free press",
+   "people": [],
+   "published_at": "2026-12-24T08:48:20.156556+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "New Tabletop Game Discovery",
+   "source_urls": [
+    "freep.com/press-release/story/224432/bandpass-design-addresses-growing-demand-for-multi-purpose-board-game-dining-tables"
+   ],
+   "sport_or_game": "Bandpass Design Addresses Growing Demand for Multi-Purpose Board Game Dining Tables - Detroit Free Press",
+   "telegram_message_id": 723
+  },
+  {
+   "central_claim": "Ethnosports score big as ancient games captivate Riyadh crowds | Daily Sabah Daily Sabah",
+   "central_knowledge_unit": "ethnosports score big as ancient games captivate riyadh crowds daily sabah",
+   "content_id": "8c1754efb88ff03f",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "8c1754efb88ff03f",
+    "06d204283044c469"
+   ],
+   "normalized_subject": "ethnosports score big as ancient games captivate riyadh crowds daily sabah",
+   "people": [],
+   "published_at": "2026-12-24T19:58:31.712821+00:00",
+   "region": "",
+   "run_id": "2026-12-25-AM",
+   "sector": "Traditional / Regional Game",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 724
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-24T08:48:20.156522+00:00"
+ "updated_at": "2026-12-24T19:58:31.712879+00:00"
 }
