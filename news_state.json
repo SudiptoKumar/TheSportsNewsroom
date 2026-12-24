@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-23T19:57:24.911094+00:00",
-  "last_request_id": "a6e9ef658ba03eea-IAD",
+  "last_ok": "2026-12-24T08:48:18.291528+00:00",
+  "last_request_id": "a6ee58a14ef959ce-IAD",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-23T19:57:24.912225+00:00",
+ "last_run_at": "2026-12-24T08:48:23.186453+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10076,6 +10076,70 @@
    "urls": [
     "si.com/soccer/cristiano-ronaldo-facts-amazing-things-didnt-know-soccer-icon"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Dec. 21 in Sports History: Bears Win Back-to-Back NFL Titles",
+   "claim": "Dec. 21 in Sports History: Bears Win Back-to-Back NFL Titles RiverBender.com",
+   "desk": "evergreen_v1",
+   "format": "On This Date",
+   "headline": "Chicago Bears Secure Second Straight NFL Title on Dec. 21, 1941",
+   "image_status": "verified_external",
+   "message_id": 721,
+   "normalized_subject": "Dec. 21 in Sports History: Bears Win Back-to-Back NFL Titles",
+   "posted_at": "2026-12-24T08:47:55.752094+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-24-PM",
+   "sector": "On This Date",
+   "topic": "Dec. 21 in Sports History: Bears Win Back-to-Back NFL Titles",
+   "urls": [
+    "riverbender.com/news/details/dec-21-in-sports-history-bears-win-backtoback-nfl-titles-99247.cfm"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Cape Verde script World Cup history: First-ever goal from direct free-kick sets record in Uruguay draw - The Times of India",
+   "claim": "Cape Verde script World Cup history: First-ever goal from direct free-kick sets record in Uruguay draw The Times of India",
+   "desk": "evergreen_v1",
+   "format": "First / Last / Only",
+   "headline": "Cape Verde scores first World Cup direct‑free‑kick goal in Uruguay draw",
+   "image_status": "card_fallback",
+   "message_id": 722,
+   "normalized_subject": "Cape Verde script World Cup history: First-ever goal from direct free-kick sets record in Uruguay draw - The Times of India",
+   "posted_at": "2026-12-24T08:48:07.919395+00:00",
+   "research_urls": [
+    "",
+    ""
+   ],
+   "run_id": "2026-12-24-PM",
+   "sector": "First / Last / Only",
+   "topic": "Cape Verde script World Cup history: First-ever goal from direct free-kick sets record in Uruguay draw - The Times of India",
+   "urls": [
+    "timesofindia.indiatimes.com/sports/football/fifa-world-cup/cape-verde-script-world-cup-history-first-ever-goal-from-direct-free-kick-sets-record-in-uruguay-draw/articleshow/131902652.cms"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Bandpass Design Addresses Growing Demand for Multi-Purpose Board Game Dining Tables - Detroit Free Press",
+   "claim": "Bandpass Design Addresses Growing Demand for Multi-Purpose Board Game Dining Tables Detroit Free Press",
+   "desk": "evergreen_v1",
+   "format": "New Tabletop Game Discovery",
+   "headline": "Bandpass Design Launches Dresden Table for Dining and Board Games",
+   "image_status": "card_fallback",
+   "message_id": 723,
+   "normalized_subject": "Bandpass Design Addresses Growing Demand for Multi-Purpose Board Game Dining Tables - Detroit Free Press",
+   "posted_at": "2026-12-24T08:48:20.156556+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-24-PM",
+   "sector": "New Tabletop Game Discovery",
+   "topic": "Bandpass Design Addresses Growing Demand for Multi-Purpose Board Game Dining Tables - Detroit Free Press",
+   "urls": [
+    "freep.com/press-release/story/224432/bandpass-design-addresses-growing-demand-for-multi-purpose-board-game-dining-tables"
+   ]
   }
  ],
  "runs": [],
@@ -10806,26 +10870,31 @@
     ]
    },
    "2026-12-24": {
-    "published_sectors": [],
+    "published_sectors": [
+     "On This Date",
+     "First / Last / Only",
+     "New Tabletop Game Discovery"
+    ],
     "run_ids": [
-     "2026-12-24-AM"
+     "2026-12-24-AM",
+     "2026-12-24-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-23T19:57:24.912203+00:00",
+  "last_run_at": "2026-12-24T08:48:23.186408+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-23T19:57:24.912182+00:00"
+    "updated_at": "2026-12-24T08:48:23.186389+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-23T19:57:24.912174+00:00"
+    "updated_at": "2026-12-24T08:48:23.186383+00:00"
    }
   },
   "publication": {
@@ -12113,6 +12182,21 @@
     "message_id": 720,
     "posted_at": "2026-12-23T08:44:29.865419+00:00",
     "status": "posted"
+   },
+   "2026-12-24-PM:evergreen:45df2ecfcdc6cbf7": {
+    "message_id": 721,
+    "posted_at": "2026-12-24T08:47:55.751869+00:00",
+    "status": "posted"
+   },
+   "2026-12-24-PM:evergreen:7ef4612c533d882c": {
+    "message_id": 723,
+    "posted_at": "2026-12-24T08:48:20.156269+00:00",
+    "status": "posted"
+   },
+   "2026-12-24-PM:evergreen:a2caf7098bcd16dc": {
+    "message_id": 722,
+    "posted_at": "2026-12-24T08:48:07.919118+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13242,6 +13326,17 @@
     "exit": 0,
     "run_id": "2026-12-24-AM",
     "used_sectors": []
+   },
+   {
+    "at": "2026-12-24T08:48:23.186412+00:00",
+    "evergreen": 3,
+    "exit": 0,
+    "run_id": "2026-12-24-PM",
+    "used_sectors": [
+     "First / Last / Only",
+     "New Tabletop Game Discovery",
+     "On This Date"
+    ]
    }
   ],
   "schema": 1

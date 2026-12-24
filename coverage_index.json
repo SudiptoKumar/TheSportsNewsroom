@@ -21998,8 +21998,78 @@
    ],
    "sport_or_game": "Cristiano Ronaldo Facts: Amazing Things You Didn’t Know About the Soccer Icon",
    "telegram_message_id": 720
+  },
+  {
+   "central_claim": "Dec. 21 in Sports History: Bears Win Back-to-Back NFL Titles RiverBender.com",
+   "central_knowledge_unit": "dec 21 in sports history bears win back to back nfl titles",
+   "content_id": "9a97031655528871",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "9a97031655528871",
+    "c9dbe4bbdec6fed0"
+   ],
+   "normalized_subject": "dec 21 in sports history bears win back to back nfl titles",
+   "people": [],
+   "published_at": "2026-12-24T08:47:55.751968+00:00",
+   "region": "",
+   "run_id": "2026-12-24-PM",
+   "sector": "On This Date",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 721
+  },
+  {
+   "central_claim": "Cape Verde script World Cup history: First-ever goal from direct free-kick sets record in Uruguay draw The Times of India",
+   "central_knowledge_unit": "cape verde script world cup history first ever goal from direct free kick sets record in uruguay draw the times of india",
+   "content_id": "5e01a27b9db9a406",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "5e01a27b9db9a406",
+    "34712a4b06885a23"
+   ],
+   "normalized_subject": "cape verde script world cup history first ever goal from direct free kick sets record in uruguay draw the times of india",
+   "people": [],
+   "published_at": "2026-12-24T08:48:07.919243+00:00",
+   "region": "",
+   "run_id": "2026-12-24-PM",
+   "sector": "First / Last / Only",
+   "source_urls": [
+    "",
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 722
+  },
+  {
+   "central_claim": "Bandpass Design Addresses Growing Demand for Multi-Purpose Board Game Dining Tables Detroit Free Press",
+   "central_knowledge_unit": "bandpass design addresses growing demand for multi purpose board game dining tables detroit free press",
+   "content_id": "3746f25be004800a",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "3746f25be004800a",
+    "be16e6714b239386"
+   ],
+   "normalized_subject": "bandpass design addresses growing demand for multi purpose board game dining tables detroit free press",
+   "people": [],
+   "published_at": "2026-12-24T08:48:20.156381+00:00",
+   "region": "",
+   "run_id": "2026-12-24-PM",
+   "sector": "New Tabletop Game Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 723
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-23T19:55:11.733619+00:00"
+ "updated_at": "2026-12-24T08:48:20.156522+00:00"
 }
