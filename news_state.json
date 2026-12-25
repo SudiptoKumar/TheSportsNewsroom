@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-25T08:58:37.262533+00:00",
-  "last_request_id": "a6f6a51dce34fe38-IAD",
+  "last_ok": "2026-12-25T19:48:34.493426+00:00",
+  "last_request_id": "a6fa5d31a991a1df-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-25T08:58:42.669704+00:00",
+ "last_run_at": "2026-12-25T19:48:34.493664+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10203,6 +10203,27 @@
    "urls": [
     "belloflostsouls.net/2024/02/board-games-retro-get-a-clue-about-the-history-of-clue.html"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Best Classic Board Game List for Timeless Entertainment for All Ages - Reader's Digest",
+   "claim": "Best Classic Board Game List for Timeless Entertainment for All Ages Reader's Digest",
+   "desk": "evergreen_v1",
+   "format": "New Tabletop Game Discovery",
+   "headline": "Chess Remains the Top‑Selling Classic Board Game Across Generations",
+   "image_status": "verified_external",
+   "message_id": 727,
+   "normalized_subject": "Best Classic Board Game List for Timeless Entertainment for All Ages - Reader's Digest",
+   "posted_at": "2026-12-25T19:48:12.367039+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-26-AM",
+   "sector": "New Tabletop Game Discovery",
+   "topic": "Best Classic Board Game List for Timeless Entertainment for All Ages - Reader's Digest",
+   "urls": [
+    "rd.com/list/classic-board-games"
+   ]
   }
  ],
  "runs": [],
@@ -10953,22 +10974,30 @@
      "2026-12-25-AM",
      "2026-12-25-PM"
     ]
+   },
+   "2026-12-26": {
+    "published_sectors": [
+     "New Tabletop Game Discovery"
+    ],
+    "run_ids": [
+     "2026-12-26-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-25T08:58:42.669666+00:00",
+  "last_run_at": "2026-12-25T19:48:34.493642+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-25T08:58:42.669630+00:00"
+    "updated_at": "2026-12-25T19:48:34.493619+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-25T08:58:42.669619+00:00"
+    "updated_at": "2026-12-25T19:48:34.493614+00:00"
    }
   },
   "publication": {
@@ -12286,6 +12315,11 @@
     "message_id": 725,
     "posted_at": "2026-12-25T08:58:28.243848+00:00",
     "status": "posted"
+   },
+   "2026-12-26-AM:evergreen:124da43369b9bd76": {
+    "message_id": 727,
+    "posted_at": "2026-12-25T19:48:12.366851+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13444,6 +13478,15 @@
     "used_sectors": [
      "Game Origin",
      "Records & Milestones"
+    ]
+   },
+   {
+    "at": "2026-12-25T19:48:34.493647+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-26-AM",
+    "used_sectors": [
+     "New Tabletop Game Discovery"
     ]
    }
   ],

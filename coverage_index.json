@@ -22233,8 +22233,79 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 726
+  },
+  {
+   "central_claim": "NFL Week 2 Defining Stats: Records Fall, Stars Make History FOX Sports",
+   "central_knowledge_unit": "nfl week 2 defining stats records fall stars make history fox sports",
+   "content_id": "172d339790a855f2",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "b3909c1b4c207b26",
+    "1994258dfb3fdf07"
+   ],
+   "legacy": true,
+   "normalized_subject": "nfl week 2 defining stats records fall stars make history",
+   "people": [],
+   "published_at": "2026-12-25T08:58:28.244045+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Records & Milestones",
+   "source_urls": [
+    "foxsports.com/stories/nfl/nfl-week-2-defining-stats-record-setting-scoring-historic-performances"
+   ],
+   "sport_or_game": "NFL Week 2 Defining Stats: Records Fall, Stars Make History",
+   "telegram_message_id": 725
+  },
+  {
+   "central_claim": "The Surprising Origin and History of the ‘Clue’ Board Game Bell of Lost Souls",
+   "central_knowledge_unit": "the surprising origin and history of the clue board game bell of lost souls",
+   "content_id": "c939487b1f284bd8",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "a8d6d721f226f7cc",
+    "d92e498cea9d1a6b"
+   ],
+   "legacy": true,
+   "normalized_subject": "the surprising origin and history of the clue board game",
+   "people": [],
+   "published_at": "2026-12-25T08:58:39.639190+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Game Origin",
+   "source_urls": [
+    "belloflostsouls.net/2024/02/board-games-retro-get-a-clue-about-the-history-of-clue.html"
+   ],
+   "sport_or_game": "The Surprising Origin and History of the ‘Clue’ Board Game",
+   "telegram_message_id": 726
+  },
+  {
+   "central_claim": "Best Classic Board Game List for Timeless Entertainment for All Ages Reader's Digest",
+   "central_knowledge_unit": "best classic board game list for timeless entertainment for all ages reader s digest",
+   "content_id": "13fe2b79a133df05",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "13fe2b79a133df05",
+    "5ddf398ac0cd0624"
+   ],
+   "normalized_subject": "best classic board game list for timeless entertainment for all ages reader s digest",
+   "people": [],
+   "published_at": "2026-12-25T19:48:12.366938+00:00",
+   "region": "",
+   "run_id": "2026-12-26-AM",
+   "sector": "New Tabletop Game Discovery",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 727
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-25T08:58:39.639161+00:00"
+ "updated_at": "2026-12-25T19:48:12.367014+00:00"
 }
