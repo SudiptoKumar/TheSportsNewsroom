@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-24T19:58:28.689196+00:00",
-  "last_request_id": "a6f22e534e94accf-CMH",
+  "last_ok": "2026-12-25T08:58:37.262533+00:00",
+  "last_request_id": "a6f6a51dce34fe38-IAD",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-24T19:58:34.731607+00:00",
+ "last_run_at": "2026-12-25T08:58:42.669704+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10161,6 +10161,48 @@
    "urls": [
     "dailysabah.com/sports/ethnosports-score-big-as-ancient-games-captivate-riyadh-crowds/news"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "NFL Week 2 Defining Stats: Records Fall, Stars Make History",
+   "claim": "NFL Week 2 Defining Stats: Records Fall, Stars Make History FOX Sports",
+   "desk": "evergreen_v1",
+   "format": "Records & Milestones",
+   "headline": "Dak Prescott Becomes Cowboys’ All‑Time Touchdown Pass Leader in Week 2",
+   "image_status": "verified_external",
+   "message_id": 725,
+   "normalized_subject": "NFL Week 2 Defining Stats: Records Fall, Stars Make History",
+   "posted_at": "2026-12-25T08:58:28.244045+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-25-PM",
+   "sector": "Records & Milestones",
+   "topic": "NFL Week 2 Defining Stats: Records Fall, Stars Make History",
+   "urls": [
+    "foxsports.com/stories/nfl/nfl-week-2-defining-stats-record-setting-scoring-historic-performances"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "The Surprising Origin and History of the ‘Clue’ Board Game",
+   "claim": "The Surprising Origin and History of the ‘Clue’ Board Game Bell of Lost Souls",
+   "desk": "evergreen_v1",
+   "format": "Game Origin",
+   "headline": "Clue’s WWII Roots: How Anthony Pratt Created the Classic Murder Mystery",
+   "image_status": "verified_external",
+   "message_id": 726,
+   "normalized_subject": "The Surprising Origin and History of the ‘Clue’ Board Game",
+   "posted_at": "2026-12-25T08:58:39.639190+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-25-PM",
+   "sector": "Game Origin",
+   "topic": "The Surprising Origin and History of the ‘Clue’ Board Game",
+   "urls": [
+    "belloflostsouls.net/2024/02/board-games-retro-get-a-clue-about-the-history-of-clue.html"
+   ]
   }
  ],
  "runs": [],
@@ -10903,27 +10945,30 @@
    },
    "2026-12-25": {
     "published_sectors": [
-     "Traditional / Regional Game"
+     "Traditional / Regional Game",
+     "Records & Milestones",
+     "Game Origin"
     ],
     "run_ids": [
-     "2026-12-25-AM"
+     "2026-12-25-AM",
+     "2026-12-25-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-24T19:58:34.731584+00:00",
+  "last_run_at": "2026-12-25T08:58:42.669666+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-24T19:58:34.731567+00:00"
+    "updated_at": "2026-12-25T08:58:42.669630+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-24T19:58:34.731563+00:00"
+    "updated_at": "2026-12-25T08:58:42.669619+00:00"
    }
   },
   "publication": {
@@ -12231,6 +12276,16 @@
     "message_id": 724,
     "posted_at": "2026-12-24T19:58:31.712745+00:00",
     "status": "posted"
+   },
+   "2026-12-25-PM:evergreen:96caa13ccaabb74c": {
+    "message_id": 726,
+    "posted_at": "2026-12-25T08:58:39.638967+00:00",
+    "status": "posted"
+   },
+   "2026-12-25-PM:evergreen:b40a78f833b7ac1e": {
+    "message_id": 725,
+    "posted_at": "2026-12-25T08:58:28.243848+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13379,6 +13434,16 @@
     "run_id": "2026-12-25-AM",
     "used_sectors": [
      "Traditional / Regional Game"
+    ]
+   },
+   {
+    "at": "2026-12-25T08:58:42.669672+00:00",
+    "evergreen": 2,
+    "exit": 0,
+    "run_id": "2026-12-25-PM",
+    "used_sectors": [
+     "Game Origin",
+     "Records & Milestones"
     ]
    }
   ],

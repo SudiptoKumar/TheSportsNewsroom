@@ -22163,8 +22163,78 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 724
+  },
+  {
+   "central_claim": "Ethnosports score big as ancient games captivate Riyadh crowds | Daily Sabah Daily Sabah",
+   "central_knowledge_unit": "ethnosports score big as ancient games captivate riyadh crowds daily sabah daily sabah",
+   "content_id": "64aa1decd84dae3b",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "06d204283044c469",
+    "8fbfd4006e9dd56d"
+   ],
+   "legacy": true,
+   "normalized_subject": "ethnosports score big as ancient games captivate riyadh crowds daily sabah",
+   "people": [],
+   "published_at": "2026-12-24T19:58:31.712899+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Traditional / Regional Game",
+   "source_urls": [
+    "dailysabah.com/sports/ethnosports-score-big-as-ancient-games-captivate-riyadh-crowds/news"
+   ],
+   "sport_or_game": "Ethnosports score big as ancient games captivate Riyadh crowds | Daily Sabah",
+   "telegram_message_id": 724
+  },
+  {
+   "central_claim": "NFL Week 2 Defining Stats: Records Fall, Stars Make History FOX Sports",
+   "central_knowledge_unit": "nfl week 2 defining stats records fall stars make history",
+   "content_id": "0489d9666590d3fd",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "0489d9666590d3fd",
+    "b3909c1b4c207b26"
+   ],
+   "normalized_subject": "nfl week 2 defining stats records fall stars make history",
+   "people": [],
+   "published_at": "2026-12-25T08:58:28.243933+00:00",
+   "region": "",
+   "run_id": "2026-12-25-PM",
+   "sector": "Records & Milestones",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 725
+  },
+  {
+   "central_claim": "The Surprising Origin and History of the ‘Clue’ Board Game Bell of Lost Souls",
+   "central_knowledge_unit": "the surprising origin and history of the clue board game",
+   "content_id": "659a2cce0015c9ca",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "659a2cce0015c9ca",
+    "a8d6d721f226f7cc"
+   ],
+   "normalized_subject": "the surprising origin and history of the clue board game",
+   "people": [],
+   "published_at": "2026-12-25T08:58:39.639082+00:00",
+   "region": "",
+   "run_id": "2026-12-25-PM",
+   "sector": "Game Origin",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 726
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-24T19:58:31.712879+00:00"
+ "updated_at": "2026-12-25T08:58:39.639161+00:00"
 }
