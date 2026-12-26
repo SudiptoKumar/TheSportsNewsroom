@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-26T08:36:45.221135+00:00",
-  "last_request_id": "a6fec2750ee09b2e-IAD",
+  "last_ok": "2026-12-26T18:50:44.965577+00:00",
+  "last_request_id": "a70245dd9e50b74e-PDX",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-26T08:36:50.886498+00:00",
+ "last_run_at": "2026-12-26T18:50:55.145460+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10247,6 +10247,27 @@
    "urls": [
     "timesofindia.indiatimes.com/sports/cricket/news/why-is-december-26-called-boxing-day-history-origin-and-two-big-test-matches-scheduled-for-2026/articleshow/137043918.cms"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "USMNT, American history in the Premier League: Stats, pioneers, trivia",
+   "claim": "USMNT, American history in the Premier League: Stats, pioneers, trivia NBC Sports",
+   "desk": "evergreen_v1",
+   "format": "Sports & Games People",
+   "headline": "American pioneers set Premier League appearance records for USMNT",
+   "image_status": "verified_external",
+   "message_id": 729,
+   "normalized_subject": "USMNT, American history in the Premier League: Stats, pioneers, trivia",
+   "posted_at": "2026-12-26T18:50:52.122311+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-27-AM",
+   "sector": "Sports & Games People",
+   "topic": "USMNT, American history in the Premier League: Stats, pioneers, trivia",
+   "urls": [
+    "nbcsports.com/soccer/news/usmnt-most-premier-league-appearances-goals-assists-americans"
+   ]
   }
  ],
  "runs": [],
@@ -11007,22 +11028,30 @@
      "2026-12-26-AM",
      "2026-12-26-PM"
     ]
+   },
+   "2026-12-27": {
+    "published_sectors": [
+     "Sports & Games People"
+    ],
+    "run_ids": [
+     "2026-12-27-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-26T08:36:50.886471+00:00",
+  "last_run_at": "2026-12-26T18:50:55.145438+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-26T08:36:50.886447+00:00"
+    "updated_at": "2026-12-26T18:50:55.145420+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-26T08:36:50.886442+00:00"
+    "updated_at": "2026-12-26T18:50:55.145415+00:00"
    }
   },
   "publication": {
@@ -12350,6 +12379,11 @@
     "message_id": 728,
     "posted_at": "2026-12-26T08:36:47.860274+00:00",
     "status": "posted"
+   },
+   "2026-12-27-AM:evergreen:37c38e3a6be17ddb": {
+    "message_id": 729,
+    "posted_at": "2026-12-26T18:50:52.122102+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13526,6 +13560,15 @@
     "run_id": "2026-12-26-PM",
     "used_sectors": [
      "On This Date"
+    ]
+   },
+   {
+    "at": "2026-12-26T18:50:55.145441+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-27-AM",
+    "used_sectors": [
+     "Sports & Games People"
     ]
    }
   ],

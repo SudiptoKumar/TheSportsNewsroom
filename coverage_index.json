@@ -22353,8 +22353,55 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 728
+  },
+  {
+   "central_claim": "Why is December 26 called Boxing Day? History, origin and two big Test matches scheduled for 2026 The Times of India",
+   "central_knowledge_unit": "why is december 26 called boxing day history origin and two big test matches scheduled for 2026 the times of india",
+   "content_id": "627f4afa630fb104",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "36407938fc4ae6c8",
+    "dee1daff89007cb7"
+   ],
+   "legacy": true,
+   "normalized_subject": "why is december 26 called boxing day history origin and two big test matches scheduled for 2026 the times of india",
+   "people": [],
+   "published_at": "2026-12-26T08:36:47.860485+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "timesofindia.indiatimes.com/sports/cricket/news/why-is-december-26-called-boxing-day-history-origin-and-two-big-test-matches-scheduled-for-2026/articleshow/137043918.cms"
+   ],
+   "sport_or_game": "Why is December 26 called Boxing Day? History, origin and two big Test matches scheduled for 2026 - The Times of India",
+   "telegram_message_id": 728
+  },
+  {
+   "central_claim": "USMNT, American history in the Premier League: Stats, pioneers, trivia NBC Sports",
+   "central_knowledge_unit": "usmnt american history in the premier league stats pioneers trivia",
+   "content_id": "f1404ff7b9f947bd",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "f1404ff7b9f947bd",
+    "3d35b366c41e314e"
+   ],
+   "normalized_subject": "usmnt american history in the premier league stats pioneers trivia",
+   "people": [],
+   "published_at": "2026-12-26T18:50:52.122187+00:00",
+   "region": "",
+   "run_id": "2026-12-27-AM",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 729
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-26T08:36:47.860456+00:00"
+ "updated_at": "2026-12-26T18:50:52.122256+00:00"
 }
