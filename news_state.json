@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-25T19:48:34.493426+00:00",
-  "last_request_id": "a6fa5d31a991a1df-CMH",
+  "last_ok": "2026-12-26T08:36:45.221135+00:00",
+  "last_request_id": "a6fec2750ee09b2e-IAD",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-25T19:48:34.493664+00:00",
+ "last_run_at": "2026-12-26T08:36:50.886498+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10224,6 +10224,29 @@
    "urls": [
     "rd.com/list/classic-board-games"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Why is December 26 called Boxing Day? History, origin and two big Test matches scheduled for 2026 - The Times of India",
+   "claim": "Why is December 26 called Boxing Day? History, origin and two big Test matches scheduled for 2026 The Times of India",
+   "desk": "evergreen_v1",
+   "format": "On This Date",
+   "headline": "Boxing Day’s historic roots and its upcoming 2026 Test matches",
+   "image_status": "card_fallback",
+   "message_id": 728,
+   "normalized_subject": "Why is December 26 called Boxing Day? History, origin and two big Test matches scheduled for 2026 - The Times of India",
+   "posted_at": "2026-12-26T08:36:47.860485+00:00",
+   "research_urls": [
+    "",
+    "",
+    ""
+   ],
+   "run_id": "2026-12-26-PM",
+   "sector": "On This Date",
+   "topic": "Why is December 26 called Boxing Day? History, origin and two big Test matches scheduled for 2026 - The Times of India",
+   "urls": [
+    "timesofindia.indiatimes.com/sports/cricket/news/why-is-december-26-called-boxing-day-history-origin-and-two-big-test-matches-scheduled-for-2026/articleshow/137043918.cms"
+   ]
   }
  ],
  "runs": [],
@@ -10977,27 +11000,29 @@
    },
    "2026-12-26": {
     "published_sectors": [
-     "New Tabletop Game Discovery"
+     "New Tabletop Game Discovery",
+     "On This Date"
     ],
     "run_ids": [
-     "2026-12-26-AM"
+     "2026-12-26-AM",
+     "2026-12-26-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-25T19:48:34.493642+00:00",
+  "last_run_at": "2026-12-26T08:36:50.886471+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-25T19:48:34.493619+00:00"
+    "updated_at": "2026-12-26T08:36:50.886447+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-25T19:48:34.493614+00:00"
+    "updated_at": "2026-12-26T08:36:50.886442+00:00"
    }
   },
   "publication": {
@@ -12320,6 +12345,11 @@
     "message_id": 727,
     "posted_at": "2026-12-25T19:48:12.366851+00:00",
     "status": "posted"
+   },
+   "2026-12-26-PM:evergreen:dee1daff89007cb7": {
+    "message_id": 728,
+    "posted_at": "2026-12-26T08:36:47.860274+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13487,6 +13517,15 @@
     "run_id": "2026-12-26-AM",
     "used_sectors": [
      "New Tabletop Game Discovery"
+    ]
+   },
+   {
+    "at": "2026-12-26T08:36:50.886476+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-26-PM",
+    "used_sectors": [
+     "On This Date"
     ]
    }
   ],

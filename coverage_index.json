@@ -22304,8 +22304,57 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 727
+  },
+  {
+   "central_claim": "Best Classic Board Game List for Timeless Entertainment for All Ages Reader's Digest",
+   "central_knowledge_unit": "best classic board game list for timeless entertainment for all ages reader s digest",
+   "content_id": "98f6a00061496f13",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "5ddf398ac0cd0624",
+    "124da43369b9bd76"
+   ],
+   "legacy": true,
+   "normalized_subject": "best classic board game list for timeless entertainment for all ages reader s digest",
+   "people": [],
+   "published_at": "2026-12-25T19:48:12.367039+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "New Tabletop Game Discovery",
+   "source_urls": [
+    "rd.com/list/classic-board-games"
+   ],
+   "sport_or_game": "Best Classic Board Game List for Timeless Entertainment for All Ages - Reader's Digest",
+   "telegram_message_id": 727
+  },
+  {
+   "central_claim": "Why is December 26 called Boxing Day? History, origin and two big Test matches scheduled for 2026 The Times of India",
+   "central_knowledge_unit": "why is december 26 called boxing day history origin and two big test matches scheduled for 2026 the times of india",
+   "content_id": "7dc5bdac3179c6c5",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "7dc5bdac3179c6c5",
+    "36407938fc4ae6c8"
+   ],
+   "normalized_subject": "why is december 26 called boxing day history origin and two big test matches scheduled for 2026 the times of india",
+   "people": [],
+   "published_at": "2026-12-26T08:36:47.860363+00:00",
+   "region": "",
+   "run_id": "2026-12-26-PM",
+   "sector": "On This Date",
+   "source_urls": [
+    "",
+    "",
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 728
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-25T19:48:12.367014+00:00"
+ "updated_at": "2026-12-26T08:36:47.860456+00:00"
 }
