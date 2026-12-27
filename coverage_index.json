@@ -22447,8 +22447,55 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 730
+  },
+  {
+   "central_claim": "Through pioneers and slow progress, America’s relationship to women’s sports continues to evolve Boston Herald",
+   "central_knowledge_unit": "through pioneers and slow progress america s relationship to women s sports continues to evolve boston herald",
+   "content_id": "591fb91aa339389d",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "7d3f873f2f6f058b",
+    "c0374828a6afc355"
+   ],
+   "legacy": true,
+   "normalized_subject": "through pioneers and slow progress america s relationship to women s sports continues to evolve",
+   "people": [],
+   "published_at": "2026-12-27T08:45:30.984968+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    "bostonherald.com/2026/10/28/us-womens-sports"
+   ],
+   "sport_or_game": "Through pioneers and slow progress, America’s relationship to women’s sports continues to evolve",
+   "telegram_message_id": 730
+  },
+  {
+   "central_claim": "From Grand Prix pioneers to modern trailblazers – 12 women who’ve raced and tested F1 cars Formula 1",
+   "central_knowledge_unit": "from grand prix pioneers to modern trailblazers 12 women who ve raced and tested f1 cars",
+   "content_id": "f8ce68e6fc1f93d0",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "f8ce68e6fc1f93d0",
+    "62238324cf8cb3e1"
+   ],
+   "normalized_subject": "from grand prix pioneers to modern trailblazers 12 women who ve raced and tested f1 cars",
+   "people": [],
+   "published_at": "2026-12-27T18:52:38.706439+00:00",
+   "region": "",
+   "run_id": "2026-12-28-AM",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 731
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-27T08:45:30.984943+00:00"
+ "updated_at": "2026-12-27T18:52:38.706556+00:00"
 }

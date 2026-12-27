@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-27T08:45:27.600686+00:00",
-  "last_request_id": "a7070c962d6c4cbe-CMH",
+  "last_ok": "2026-12-27T18:52:36.102896+00:00",
+  "last_request_id": "a70a85f4a8a5c989-IAD",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-27T08:45:34.012266+00:00",
+ "last_run_at": "2026-12-27T18:52:41.739490+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10289,6 +10289,27 @@
    "urls": [
     "bostonherald.com/2026/10/28/us-womens-sports"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "From Grand Prix pioneers to modern trailblazers – 12 women who’ve raced and tested F1 cars",
+   "claim": "From Grand Prix pioneers to modern trailblazers – 12 women who’ve raced and tested F1 cars Formula 1",
+   "desk": "evergreen_v1",
+   "format": "Sports & Games People",
+   "headline": "Doriane Pin Becomes First Woman to Drive a Mercedes F1 Car",
+   "image_status": "card_fallback",
+   "message_id": 731,
+   "normalized_subject": "From Grand Prix pioneers to modern trailblazers – 12 women who’ve raced and tested F1 cars",
+   "posted_at": "2026-12-27T18:52:38.706591+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-28-AM",
+   "sector": "Sports & Games People",
+   "topic": "From Grand Prix pioneers to modern trailblazers – 12 women who’ve raced and tested F1 cars",
+   "urls": [
+    "formula1.com/en/latest/article/from-grand-prix-pioneers-to-modern-trailblazers-12-women-whove-raced-and-tested-f1-cars.uhVLzfacSEts7PoOWfL5Q"
+   ]
   }
  ],
  "runs": [],
@@ -11058,22 +11079,30 @@
      "2026-12-27-AM",
      "2026-12-27-PM"
     ]
+   },
+   "2026-12-28": {
+    "published_sectors": [
+     "Sports & Games People"
+    ],
+    "run_ids": [
+     "2026-12-28-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-27T08:45:34.012237+00:00",
+  "last_run_at": "2026-12-27T18:52:41.739465+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-27T08:45:34.012214+00:00"
+    "updated_at": "2026-12-27T18:52:41.739442+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-27T08:45:34.012207+00:00"
+    "updated_at": "2026-12-27T18:52:41.739435+00:00"
    }
   },
   "publication": {
@@ -12411,6 +12440,11 @@
     "message_id": 730,
     "posted_at": "2026-12-27T08:45:30.984768+00:00",
     "status": "posted"
+   },
+   "2026-12-28-AM:evergreen:fba5784c1a713454": {
+    "message_id": 731,
+    "posted_at": "2026-12-27T18:52:38.706316+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13603,6 +13637,15 @@
     "evergreen": 1,
     "exit": 0,
     "run_id": "2026-12-27-PM",
+    "used_sectors": [
+     "Sports & Games People"
+    ]
+   },
+   {
+    "at": "2026-12-27T18:52:41.739469+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-28-AM",
     "used_sectors": [
      "Sports & Games People"
     ]
