@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-26T18:50:44.965577+00:00",
-  "last_request_id": "a70245dd9e50b74e-PDX",
+  "last_ok": "2026-12-27T08:45:27.600686+00:00",
+  "last_request_id": "a7070c962d6c4cbe-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-26T18:50:55.145460+00:00",
+ "last_run_at": "2026-12-27T08:45:34.012266+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10268,6 +10268,27 @@
    "urls": [
     "nbcsports.com/soccer/news/usmnt-most-premier-league-appearances-goals-assists-americans"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Through pioneers and slow progress, America’s relationship to women’s sports continues to evolve",
+   "claim": "Through pioneers and slow progress, America’s relationship to women’s sports continues to evolve Boston Herald",
+   "desk": "evergreen_v1",
+   "format": "Sports & Games People",
+   "headline": "Record Participation and Investment Signal Rise of Women’s Sports in America",
+   "image_status": "verified_external",
+   "message_id": 730,
+   "normalized_subject": "Through pioneers and slow progress, America’s relationship to women’s sports continues to evolve",
+   "posted_at": "2026-12-27T08:45:30.984968+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-27-PM",
+   "sector": "Sports & Games People",
+   "topic": "Through pioneers and slow progress, America’s relationship to women’s sports continues to evolve",
+   "urls": [
+    "bostonherald.com/2026/10/28/us-womens-sports"
+   ]
   }
  ],
  "runs": [],
@@ -11034,24 +11055,25 @@
      "Sports & Games People"
     ],
     "run_ids": [
-     "2026-12-27-AM"
+     "2026-12-27-AM",
+     "2026-12-27-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-26T18:50:55.145438+00:00",
+  "last_run_at": "2026-12-27T08:45:34.012237+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-26T18:50:55.145420+00:00"
+    "updated_at": "2026-12-27T08:45:34.012214+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-26T18:50:55.145415+00:00"
+    "updated_at": "2026-12-27T08:45:34.012207+00:00"
    }
   },
   "publication": {
@@ -12384,6 +12406,11 @@
     "message_id": 729,
     "posted_at": "2026-12-26T18:50:52.122102+00:00",
     "status": "posted"
+   },
+   "2026-12-27-PM:evergreen:aff87a2305e4fd66": {
+    "message_id": 730,
+    "posted_at": "2026-12-27T08:45:30.984768+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13567,6 +13594,15 @@
     "evergreen": 1,
     "exit": 0,
     "run_id": "2026-12-27-AM",
+    "used_sectors": [
+     "Sports & Games People"
+    ]
+   },
+   {
+    "at": "2026-12-27T08:45:34.012242+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-27-PM",
     "used_sectors": [
      "Sports & Games People"
     ]

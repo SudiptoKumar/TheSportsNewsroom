@@ -22400,8 +22400,55 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 729
+  },
+  {
+   "central_claim": "USMNT, American history in the Premier League: Stats, pioneers, trivia NBC Sports",
+   "central_knowledge_unit": "usmnt american history in the premier league stats pioneers trivia nbc sports",
+   "content_id": "dd2c4ac6f6ade3e6",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "3d35b366c41e314e",
+    "49a46608183eebd9"
+   ],
+   "legacy": true,
+   "normalized_subject": "usmnt american history in the premier league stats pioneers trivia",
+   "people": [],
+   "published_at": "2026-12-26T18:50:52.122311+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    "nbcsports.com/soccer/news/usmnt-most-premier-league-appearances-goals-assists-americans"
+   ],
+   "sport_or_game": "USMNT, American history in the Premier League: Stats, pioneers, trivia",
+   "telegram_message_id": 729
+  },
+  {
+   "central_claim": "Through pioneers and slow progress, America’s relationship to women’s sports continues to evolve Boston Herald",
+   "central_knowledge_unit": "through pioneers and slow progress america s relationship to women s sports continues to evolve",
+   "content_id": "d091075862cb322d",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "d091075862cb322d",
+    "7d3f873f2f6f058b"
+   ],
+   "normalized_subject": "through pioneers and slow progress america s relationship to women s sports continues to evolve",
+   "people": [],
+   "published_at": "2026-12-27T08:45:30.984863+00:00",
+   "region": "",
+   "run_id": "2026-12-27-PM",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 730
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-26T18:50:52.122256+00:00"
+ "updated_at": "2026-12-27T08:45:30.984943+00:00"
 }
