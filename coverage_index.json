@@ -22587,8 +22587,103 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 734
+  },
+  {
+   "central_claim": "MLB CBA negotiations timeline: League claims it's lost money for last seven seasons in response to Congress CBS Sports",
+   "central_knowledge_unit": "mlb cba negotiations timeline league claims it s lost money for last seven seasons in response to congress cbs sports",
+   "content_id": "9f9da691e1fb85a5",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "3f8e5ba6d06b5ba0",
+    "e7a9d7e7a8f3da1e"
+   ],
+   "legacy": true,
+   "normalized_subject": "mlb cba negotiations timeline league claims it s lost money for last seven seasons in response to congress",
+   "people": [],
+   "published_at": "2026-12-28T09:44:23.073585+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Forgotten Sport",
+   "source_urls": [
+    "cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026"
+   ],
+   "sport_or_game": "MLB CBA negotiations timeline: League claims it's lost money for last seven seasons in response to Congress",
+   "telegram_message_id": 732
+  },
+  {
+   "central_claim": "This Day in Sports History: December 22 Boston's ROCK 92.9",
+   "central_knowledge_unit": "this day in sports history december 22 boston s rock 92 9",
+   "content_id": "548f97f428b52dfc",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "eb9dca60d901df98",
+    "619e3ed4d5f9b978"
+   ],
+   "legacy": true,
+   "normalized_subject": "this day in sports history december 22 boston s rock 92 9",
+   "people": [],
+   "published_at": "2026-12-28T09:44:34.839072+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "rock929rocks.com/2026/12/22/this-day-in-sports-history-december-22-2"
+   ],
+   "sport_or_game": "This Day in Sports History: December 22 - Boston's ROCK 92.9",
+   "telegram_message_id": 733
+  },
+  {
+   "central_claim": "What to know about Melbourne Cricket Ground, the stage for Rams-49ers clash NBC Los Angeles",
+   "central_knowledge_unit": "what to know about melbourne cricket ground the stage for rams 49ers clash nbc los angeles",
+   "content_id": "a9af40efe1b14767",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "cfc15ba2446feb01",
+    "70637e8e5d69d085"
+   ],
+   "legacy": true,
+   "normalized_subject": "what to know about melbourne cricket ground the stage for rams 49ers clash",
+   "people": [],
+   "published_at": "2026-12-28T09:44:47.922123+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Equipment / Measurement",
+   "source_urls": [
+    "nbclosangeles.com/news/sports/rams-49ers-melbourne-cricket-ground/3940039"
+   ],
+   "sport_or_game": "What to know about Melbourne Cricket Ground, the stage for Rams-49ers clash",
+   "telegram_message_id": 734
+  },
+  {
+   "central_claim": "Robert Plant Loses to Teenager at Surprise Chess Match Appearance Ultimate Classic Rock",
+   "central_knowledge_unit": "robert plant loses to teenager at surprise chess match appearance",
+   "content_id": "3356c2b5cfbb7a09",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "3356c2b5cfbb7a09",
+    "d2f4f963e7c16f04"
+   ],
+   "normalized_subject": "robert plant loses to teenager at surprise chess match appearance",
+   "people": [],
+   "published_at": "2026-12-28T23:48:57.325643+00:00",
+   "region": "",
+   "run_id": "2026-12-29-AM",
+   "sector": "Interesting Game Fact",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 735
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-28T09:44:47.922105+00:00"
+ "updated_at": "2026-12-28T23:48:57.325709+00:00"
 }

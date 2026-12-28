@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-28T09:44:45.007165+00:00",
-  "last_request_id": "a70fa0d0099ca1fb-CMH",
+  "last_ok": "2026-12-28T23:48:54.792124+00:00",
+  "last_request_id": "a71475611ca0b506-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-28T09:44:50.941507+00:00",
+ "last_run_at": "2026-12-28T23:49:00.352743+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10373,6 +10373,27 @@
    "urls": [
     "nbclosangeles.com/news/sports/rams-49ers-melbourne-cricket-ground/3940039"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Robert Plant Loses to Teenager at Surprise Chess Match Appearance",
+   "claim": "Robert Plant Loses to Teenager at Surprise Chess Match Appearance Ultimate Classic Rock",
+   "desk": "evergreen_v1",
+   "format": "Interesting Game Fact",
+   "headline": "Robert Plant Loses to 17‑Year‑Old in Surprise Chess Tournament",
+   "image_status": "verified_external",
+   "message_id": 735,
+   "normalized_subject": "Robert Plant Loses to Teenager at Surprise Chess Match Appearance",
+   "posted_at": "2026-12-28T23:48:57.325731+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-29-AM",
+   "sector": "Interesting Game Fact",
+   "topic": "Robert Plant Loses to Teenager at Surprise Chess Match Appearance",
+   "urls": [
+    "ultimateclassicrock.com/robert-plant-chess"
+   ]
   }
  ],
  "runs": [],
@@ -11154,22 +11175,30 @@
      "2026-12-28-AM",
      "2026-12-28-PM"
     ]
+   },
+   "2026-12-29": {
+    "published_sectors": [
+     "Interesting Game Fact"
+    ],
+    "run_ids": [
+     "2026-12-29-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-28T09:44:50.941478+00:00",
+  "last_run_at": "2026-12-28T23:49:00.352724+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-28T09:44:50.941455+00:00"
+    "updated_at": "2026-12-28T23:49:00.352707+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-28T09:44:50.941450+00:00"
+    "updated_at": "2026-12-28T23:49:00.352702+00:00"
    }
   },
   "publication": {
@@ -12527,6 +12556,11 @@
     "message_id": 734,
     "posted_at": "2026-12-28T09:44:47.921961+00:00",
     "status": "posted"
+   },
+   "2026-12-29-AM:evergreen:54c136e13104f740": {
+    "message_id": 735,
+    "posted_at": "2026-12-28T23:48:57.325570+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13741,6 +13775,15 @@
      "Equipment / Measurement",
      "Forgotten Sport",
      "On This Date"
+    ]
+   },
+   {
+    "at": "2026-12-28T23:49:00.352727+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-29-AM",
+    "used_sectors": [
+     "Interesting Game Fact"
     ]
    }
   ],
