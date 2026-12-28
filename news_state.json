@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-27T18:52:36.102896+00:00",
-  "last_request_id": "a70a85f4a8a5c989-IAD",
+  "last_ok": "2026-12-28T09:44:45.007165+00:00",
+  "last_request_id": "a70fa0d0099ca1fb-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-27T18:52:41.739490+00:00",
+ "last_run_at": "2026-12-28T09:44:50.941507+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10310,6 +10310,69 @@
    "urls": [
     "formula1.com/en/latest/article/from-grand-prix-pioneers-to-modern-trailblazers-12-women-whove-raced-and-tested-f1-cars.uhVLzfacSEts7PoOWfL5Q"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "MLB CBA negotiations timeline: League claims it's lost money for last seven seasons in response to Congress",
+   "claim": "MLB CBA negotiations timeline: League claims it's lost money for last seven seasons in response to Congress CBS Sports",
+   "desk": "evergreen_v1",
+   "format": "Forgotten Sport",
+   "headline": "MLB owners say league lost money for seven seasons amid CBA talks",
+   "image_status": "verified_external",
+   "message_id": 732,
+   "normalized_subject": "MLB CBA negotiations timeline: League claims it's lost money for last seven seasons in response to Congress",
+   "posted_at": "2026-12-28T09:44:23.073585+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-28-PM",
+   "sector": "Forgotten Sport",
+   "topic": "MLB CBA negotiations timeline: League claims it's lost money for last seven seasons in response to Congress",
+   "urls": [
+    "cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "This Day in Sports History: December 22 - Boston's ROCK 92.9",
+   "claim": "This Day in Sports History: December 22 Boston's ROCK 92.9",
+   "desk": "evergreen_v1",
+   "format": "On This Date",
+   "headline": "Three Toronto Players Record Hat Trick on Dec. 22, 1917",
+   "image_status": "verified_external",
+   "message_id": 733,
+   "normalized_subject": "This Day in Sports History: December 22 - Boston's ROCK 92.9",
+   "posted_at": "2026-12-28T09:44:34.839072+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-28-PM",
+   "sector": "On This Date",
+   "topic": "This Day in Sports History: December 22 - Boston's ROCK 92.9",
+   "urls": [
+    "rock929rocks.com/2026/12/22/this-day-in-sports-history-december-22-2"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "What to know about Melbourne Cricket Ground, the stage for Rams-49ers clash",
+   "claim": "What to know about Melbourne Cricket Ground, the stage for Rams-49ers clash NBC Los Angeles",
+   "desk": "evergreen_v1",
+   "format": "Equipment / Measurement",
+   "headline": "Rams and 49ers to Open NFL Season at Melbourne Cricket Ground",
+   "image_status": "verified_external",
+   "message_id": 734,
+   "normalized_subject": "What to know about Melbourne Cricket Ground, the stage for Rams-49ers clash",
+   "posted_at": "2026-12-28T09:44:47.922123+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-28-PM",
+   "sector": "Equipment / Measurement",
+   "topic": "What to know about Melbourne Cricket Ground, the stage for Rams-49ers clash",
+   "urls": [
+    "nbclosangeles.com/news/sports/rams-49ers-melbourne-cricket-ground/3940039"
+   ]
   }
  ],
  "runs": [],
@@ -11082,27 +11145,31 @@
    },
    "2026-12-28": {
     "published_sectors": [
-     "Sports & Games People"
+     "Sports & Games People",
+     "Forgotten Sport",
+     "On This Date",
+     "Equipment / Measurement"
     ],
     "run_ids": [
-     "2026-12-28-AM"
+     "2026-12-28-AM",
+     "2026-12-28-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-27T18:52:41.739465+00:00",
+  "last_run_at": "2026-12-28T09:44:50.941478+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-27T18:52:41.739442+00:00"
+    "updated_at": "2026-12-28T09:44:50.941455+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-27T18:52:41.739435+00:00"
+    "updated_at": "2026-12-28T09:44:50.941450+00:00"
    }
   },
   "publication": {
@@ -12445,6 +12512,21 @@
     "message_id": 731,
     "posted_at": "2026-12-27T18:52:38.706316+00:00",
     "status": "posted"
+   },
+   "2026-12-28-PM:evergreen:619e3ed4d5f9b978": {
+    "message_id": 733,
+    "posted_at": "2026-12-28T09:44:34.838892+00:00",
+    "status": "posted"
+   },
+   "2026-12-28-PM:evergreen:8bd43bb56886b302": {
+    "message_id": 732,
+    "posted_at": "2026-12-28T09:44:23.073411+00:00",
+    "status": "posted"
+   },
+   "2026-12-28-PM:evergreen:ced9b13947628466": {
+    "message_id": 734,
+    "posted_at": "2026-12-28T09:44:47.921961+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13648,6 +13730,17 @@
     "run_id": "2026-12-28-AM",
     "used_sectors": [
      "Sports & Games People"
+    ]
+   },
+   {
+    "at": "2026-12-28T09:44:50.941483+00:00",
+    "evergreen": 3,
+    "exit": 0,
+    "run_id": "2026-12-28-PM",
+    "used_sectors": [
+     "Equipment / Measurement",
+     "Forgotten Sport",
+     "On This Date"
     ]
    }
   ],

@@ -22494,8 +22494,101 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 731
+  },
+  {
+   "central_claim": "From Grand Prix pioneers to modern trailblazers – 12 women who’ve raced and tested F1 cars Formula 1",
+   "central_knowledge_unit": "from grand prix pioneers to modern trailblazers 12 women who ve raced and tested f1 cars formula 1",
+   "content_id": "0fb39ca09b70c76f",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "62238324cf8cb3e1",
+    "57425f1e2590aa4a"
+   ],
+   "legacy": true,
+   "normalized_subject": "from grand prix pioneers to modern trailblazers 12 women who ve raced and tested f1 cars",
+   "people": [],
+   "published_at": "2026-12-27T18:52:38.706591+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    "formula1.com/en/latest/article/from-grand-prix-pioneers-to-modern-trailblazers-12-women-whove-raced-and-tested-f1-cars.uhVLzfacSEts7PoOWfL5Q"
+   ],
+   "sport_or_game": "From Grand Prix pioneers to modern trailblazers – 12 women who’ve raced and tested F1 cars",
+   "telegram_message_id": 731
+  },
+  {
+   "central_claim": "MLB CBA negotiations timeline: League claims it's lost money for last seven seasons in response to Congress CBS Sports",
+   "central_knowledge_unit": "mlb cba negotiations timeline league claims it s lost money for last seven seasons in response to congress",
+   "content_id": "cb424926bc195cfd",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "cb424926bc195cfd",
+    "3f8e5ba6d06b5ba0"
+   ],
+   "normalized_subject": "mlb cba negotiations timeline league claims it s lost money for last seven seasons in response to congress",
+   "people": [],
+   "published_at": "2026-12-28T09:44:23.073495+00:00",
+   "region": "",
+   "run_id": "2026-12-28-PM",
+   "sector": "Forgotten Sport",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 732
+  },
+  {
+   "central_claim": "This Day in Sports History: December 22 Boston's ROCK 92.9",
+   "central_knowledge_unit": "this day in sports history december 22 boston s rock 92 9",
+   "content_id": "e2de3288adc50681",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "e2de3288adc50681",
+    "eb9dca60d901df98"
+   ],
+   "normalized_subject": "this day in sports history december 22 boston s rock 92 9",
+   "people": [],
+   "published_at": "2026-12-28T09:44:34.838988+00:00",
+   "region": "",
+   "run_id": "2026-12-28-PM",
+   "sector": "On This Date",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 733
+  },
+  {
+   "central_claim": "What to know about Melbourne Cricket Ground, the stage for Rams-49ers clash NBC Los Angeles",
+   "central_knowledge_unit": "what to know about melbourne cricket ground the stage for rams 49ers clash",
+   "content_id": "adb12e38d1c5a675",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "adb12e38d1c5a675",
+    "cfc15ba2446feb01"
+   ],
+   "normalized_subject": "what to know about melbourne cricket ground the stage for rams 49ers clash",
+   "people": [],
+   "published_at": "2026-12-28T09:44:47.922050+00:00",
+   "region": "",
+   "run_id": "2026-12-28-PM",
+   "sector": "Equipment / Measurement",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 734
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-27T18:52:38.706556+00:00"
+ "updated_at": "2026-12-28T09:44:47.922105+00:00"
 }
