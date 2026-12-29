@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-28T23:48:54.792124+00:00",
-  "last_request_id": "a71475611ca0b506-CMH",
+  "last_ok": "2026-12-29T09:28:16.448858+00:00",
+  "last_request_id": "a717c60d0dd24b87-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-28T23:49:00.352743+00:00",
+ "last_run_at": "2026-12-29T09:28:21.987745+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10394,6 +10394,48 @@
    "urls": [
     "ultimateclassicrock.com/robert-plant-chess"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "From Sports Physics to Smart Irrigation: How a Student Is Taking STEM Beyond the Classroom - CIO&Leader",
+   "claim": "From Sports Physics to Smart Irrigation: How a Student Is Taking STEM Beyond the Classroom CIO&Leader",
+   "desk": "evergreen_v1",
+   "format": "Why Does This Happen?",
+   "headline": "Student Applies Sports Physics to Develop Smart Irrigation Solutions",
+   "image_status": "verified_external",
+   "message_id": 736,
+   "normalized_subject": "From Sports Physics to Smart Irrigation: How a Student Is Taking STEM Beyond the Classroom - CIO&Leader",
+   "posted_at": "2026-12-29T09:28:08.003741+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-29-PM",
+   "sector": "Why Does This Happen?",
+   "topic": "From Sports Physics to Smart Irrigation: How a Student Is Taking STEM Beyond the Classroom - CIO&Leader",
+   "urls": [
+    "cioandleader.com/from-sports-physics-to-smart-irrigation-how-a-student-is-taking-stem-beyond-the-classroom"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Council agrees on new name for park: Tracy Pioneer Sports Complex",
+   "claim": "Council agrees on new name for park: Tracy Pioneer Sports Complex ttownmedia.com",
+   "desk": "evergreen_v1",
+   "format": "Sports & Games People",
+   "headline": "Tracy City Council Renames Sports Complex to Tracy Pioneer Sports Complex",
+   "image_status": "verified_external",
+   "message_id": 737,
+   "normalized_subject": "Council agrees on new name for park: Tracy Pioneer Sports Complex",
+   "posted_at": "2026-12-29T09:28:18.963583+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-29-PM",
+   "sector": "Sports & Games People",
+   "topic": "Council agrees on new name for park: Tracy Pioneer Sports Complex",
+   "urls": [
+    "ttownmedia.com/tracy_press/council-agrees-on-new-name-for-park-tracy-pioneer-sports-complex/article_f4351d05-3eaf-4039-9785-a80e8ac762c7.html"
+   ]
   }
  ],
  "runs": [],
@@ -11178,27 +11220,30 @@
    },
    "2026-12-29": {
     "published_sectors": [
-     "Interesting Game Fact"
+     "Interesting Game Fact",
+     "Why Does This Happen?",
+     "Sports & Games People"
     ],
     "run_ids": [
-     "2026-12-29-AM"
+     "2026-12-29-AM",
+     "2026-12-29-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-28T23:49:00.352724+00:00",
+  "last_run_at": "2026-12-29T09:28:21.987720+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-28T23:49:00.352707+00:00"
+    "updated_at": "2026-12-29T09:28:21.987702+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-28T23:49:00.352702+00:00"
+    "updated_at": "2026-12-29T09:28:21.987698+00:00"
    }
   },
   "publication": {
@@ -12561,6 +12606,16 @@
     "message_id": 735,
     "posted_at": "2026-12-28T23:48:57.325570+00:00",
     "status": "posted"
+   },
+   "2026-12-29-PM:evergreen:7cefa16f484c5dfb": {
+    "message_id": 736,
+    "posted_at": "2026-12-29T09:28:08.003557+00:00",
+    "status": "posted"
+   },
+   "2026-12-29-PM:evergreen:a4620130b6ed151e": {
+    "message_id": 737,
+    "posted_at": "2026-12-29T09:28:18.963410+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13784,6 +13839,16 @@
     "run_id": "2026-12-29-AM",
     "used_sectors": [
      "Interesting Game Fact"
+    ]
+   },
+   {
+    "at": "2026-12-29T09:28:21.987723+00:00",
+    "evergreen": 2,
+    "exit": 0,
+    "run_id": "2026-12-29-PM",
+    "used_sectors": [
+     "Sports & Games People",
+     "Why Does This Happen?"
     ]
    }
   ],

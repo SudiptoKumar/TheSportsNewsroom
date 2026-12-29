@@ -22682,8 +22682,78 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 735
+  },
+  {
+   "central_claim": "Robert Plant Loses to Teenager at Surprise Chess Match Appearance Ultimate Classic Rock",
+   "central_knowledge_unit": "robert plant loses to teenager at surprise chess match appearance ultimate classic rock",
+   "content_id": "9be6d6f4f52c7e14",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "d2f4f963e7c16f04",
+    "3e76716aa88065f5"
+   ],
+   "legacy": true,
+   "normalized_subject": "robert plant loses to teenager at surprise chess match appearance",
+   "people": [],
+   "published_at": "2026-12-28T23:48:57.325731+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Interesting Game Fact",
+   "source_urls": [
+    "ultimateclassicrock.com/robert-plant-chess"
+   ],
+   "sport_or_game": "Robert Plant Loses to Teenager at Surprise Chess Match Appearance",
+   "telegram_message_id": 735
+  },
+  {
+   "central_claim": "From Sports Physics to Smart Irrigation: How a Student Is Taking STEM Beyond the Classroom CIO&Leader",
+   "central_knowledge_unit": "from sports physics to smart irrigation how a student is taking stem beyond the classroom cio leader",
+   "content_id": "f58af90ced4ea1d0",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "f58af90ced4ea1d0",
+    "6e583a103635d884"
+   ],
+   "normalized_subject": "from sports physics to smart irrigation how a student is taking stem beyond the classroom cio leader",
+   "people": [],
+   "published_at": "2026-12-29T09:28:08.003643+00:00",
+   "region": "",
+   "run_id": "2026-12-29-PM",
+   "sector": "Why Does This Happen?",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 736
+  },
+  {
+   "central_claim": "Council agrees on new name for park: Tracy Pioneer Sports Complex ttownmedia.com",
+   "central_knowledge_unit": "council agrees on new name for park tracy pioneer sports complex",
+   "content_id": "e63b57f558fb2772",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "e63b57f558fb2772",
+    "6262916d8b5674c1"
+   ],
+   "normalized_subject": "council agrees on new name for park tracy pioneer sports complex",
+   "people": [],
+   "published_at": "2026-12-29T09:28:18.963495+00:00",
+   "region": "",
+   "run_id": "2026-12-29-PM",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 737
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-28T23:48:57.325709+00:00"
+ "updated_at": "2026-12-29T09:28:18.963559+00:00"
 }
