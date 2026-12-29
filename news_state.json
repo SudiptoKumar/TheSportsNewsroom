@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-29T09:28:16.448858+00:00",
-  "last_request_id": "a717c60d0dd24b87-CMH",
+  "last_ok": "2026-12-29T21:12:23.475287+00:00",
+  "last_request_id": "a71bcd78fb59f7db-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-29T09:28:21.987745+00:00",
+ "last_run_at": "2026-12-29T21:12:29.535329+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10436,6 +10436,27 @@
    "urls": [
     "ttownmedia.com/tracy_press/council-agrees-on-new-name-for-park-tracy-pioneer-sports-complex/article_f4351d05-3eaf-4039-9785-a80e8ac762c7.html"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Jury Weighing MLB Pitch-Rigging Charges After Bizarre Trial",
+   "claim": "Jury Weighing MLB Pitch-Rigging Charges After Bizarre Trial Front Office Sports",
+   "desk": "evergreen_v1",
+   "format": "Rule Check",
+   "headline": "Jury Deliberates Fraud and Bribery Charges Against Guardians Pitchers",
+   "image_status": "verified_external",
+   "message_id": 738,
+   "normalized_subject": "Jury Weighing MLB Pitch-Rigging Charges After Bizarre Trial",
+   "posted_at": "2026-12-29T21:12:26.504531+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-30-AM",
+   "sector": "Rule Check",
+   "topic": "Jury Weighing MLB Pitch-Rigging Charges After Bizarre Trial",
+   "urls": [
+    "frontofficesports.com/article/clase-ortiz-pitch-rigging-trial"
+   ]
   }
  ],
  "runs": [],
@@ -11228,22 +11249,30 @@
      "2026-12-29-AM",
      "2026-12-29-PM"
     ]
+   },
+   "2026-12-30": {
+    "published_sectors": [
+     "Rule Check"
+    ],
+    "run_ids": [
+     "2026-12-30-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-29T09:28:21.987720+00:00",
+  "last_run_at": "2026-12-29T21:12:29.535296+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-29T09:28:21.987702+00:00"
+    "updated_at": "2026-12-29T21:12:29.535265+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-29T09:28:21.987698+00:00"
+    "updated_at": "2026-12-29T21:12:29.535252+00:00"
    }
   },
   "publication": {
@@ -12616,6 +12645,11 @@
     "message_id": 737,
     "posted_at": "2026-12-29T09:28:18.963410+00:00",
     "status": "posted"
+   },
+   "2026-12-30-AM:evergreen:bf90aad27debbe81": {
+    "message_id": 738,
+    "posted_at": "2026-12-29T21:12:26.504336+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13849,6 +13883,15 @@
     "used_sectors": [
      "Sports & Games People",
      "Why Does This Happen?"
+    ]
+   },
+   {
+    "at": "2026-12-29T21:12:29.535303+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-30-AM",
+    "used_sectors": [
+     "Rule Check"
     ]
    }
   ],

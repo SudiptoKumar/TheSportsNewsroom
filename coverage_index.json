@@ -22752,8 +22752,79 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 737
+  },
+  {
+   "central_claim": "From Sports Physics to Smart Irrigation: How a Student Is Taking STEM Beyond the Classroom CIO&Leader",
+   "central_knowledge_unit": "from sports physics to smart irrigation how a student is taking stem beyond the classroom cio leader",
+   "content_id": "921bd9c821537302",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "6e583a103635d884",
+    "7cefa16f484c5dfb"
+   ],
+   "legacy": true,
+   "normalized_subject": "from sports physics to smart irrigation how a student is taking stem beyond the classroom cio leader",
+   "people": [],
+   "published_at": "2026-12-29T09:28:08.003741+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Why Does This Happen?",
+   "source_urls": [
+    "cioandleader.com/from-sports-physics-to-smart-irrigation-how-a-student-is-taking-stem-beyond-the-classroom"
+   ],
+   "sport_or_game": "From Sports Physics to Smart Irrigation: How a Student Is Taking STEM Beyond the Classroom - CIO&Leader",
+   "telegram_message_id": 736
+  },
+  {
+   "central_claim": "Council agrees on new name for park: Tracy Pioneer Sports Complex ttownmedia.com",
+   "central_knowledge_unit": "council agrees on new name for park tracy pioneer sports complex ttownmedia com",
+   "content_id": "44ebef835deac1fb",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "6262916d8b5674c1",
+    "f16e636f21d821b6"
+   ],
+   "legacy": true,
+   "normalized_subject": "council agrees on new name for park tracy pioneer sports complex",
+   "people": [],
+   "published_at": "2026-12-29T09:28:18.963583+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    "ttownmedia.com/tracy_press/council-agrees-on-new-name-for-park-tracy-pioneer-sports-complex/article_f4351d05-3eaf-4039-9785-a80e8ac762c7.html"
+   ],
+   "sport_or_game": "Council agrees on new name for park: Tracy Pioneer Sports Complex",
+   "telegram_message_id": 737
+  },
+  {
+   "central_claim": "Jury Weighing MLB Pitch-Rigging Charges After Bizarre Trial Front Office Sports",
+   "central_knowledge_unit": "jury weighing mlb pitch rigging charges after bizarre trial",
+   "content_id": "838d49ee1db2765a",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "838d49ee1db2765a",
+    "08fc328acd1017aa"
+   ],
+   "normalized_subject": "jury weighing mlb pitch rigging charges after bizarre trial",
+   "people": [],
+   "published_at": "2026-12-29T21:12:26.504420+00:00",
+   "region": "",
+   "run_id": "2026-12-30-AM",
+   "sector": "Rule Check",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 738
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-29T09:28:18.963559+00:00"
+ "updated_at": "2026-12-29T21:12:26.504503+00:00"
 }
