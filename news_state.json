@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-29T21:12:23.475287+00:00",
-  "last_request_id": "a71bcd78fb59f7db-CMH",
+  "last_ok": "2026-12-30T09:16:26.141907+00:00",
+  "last_request_id": "a71ff21639130336-IAD",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-29T21:12:29.535329+00:00",
+ "last_run_at": "2026-12-30T09:16:31.677656+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10457,6 +10457,28 @@
    "urls": [
     "frontofficesports.com/article/clase-ortiz-pitch-rigging-trial"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Bob Hall, Wheelchair Racing Pioneer, Dies at 74",
+   "claim": "Bob Hall, Wheelchair Racing Pioneer, Dies at 74 TODAY.com",
+   "desk": "evergreen_v1",
+   "format": "Sports & Games People",
+   "headline": "Bob Hall, Wheelchair Racing Pioneer, Dies at Age 74",
+   "image_status": "verified_external",
+   "message_id": 739,
+   "normalized_subject": "Bob Hall, Wheelchair Racing Pioneer, Dies at 74",
+   "posted_at": "2026-12-30T09:16:28.653543+00:00",
+   "research_urls": [
+    "",
+    ""
+   ],
+   "run_id": "2026-12-30-PM",
+   "sector": "Sports & Games People",
+   "topic": "Bob Hall, Wheelchair Racing Pioneer, Dies at 74",
+   "urls": [
+    "today.com/video/bob-hall-wheelchair-racer-and-sports-pioneer-dies-at-74-263070789530"
+   ]
   }
  ],
  "runs": [],
@@ -11252,27 +11274,29 @@
    },
    "2026-12-30": {
     "published_sectors": [
-     "Rule Check"
+     "Rule Check",
+     "Sports & Games People"
     ],
     "run_ids": [
-     "2026-12-30-AM"
+     "2026-12-30-AM",
+     "2026-12-30-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-29T21:12:29.535296+00:00",
+  "last_run_at": "2026-12-30T09:16:31.677633+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-29T21:12:29.535265+00:00"
+    "updated_at": "2026-12-30T09:16:31.677616+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-29T21:12:29.535252+00:00"
+    "updated_at": "2026-12-30T09:16:31.677611+00:00"
    }
   },
   "publication": {
@@ -12650,6 +12674,11 @@
     "message_id": 738,
     "posted_at": "2026-12-29T21:12:26.504336+00:00",
     "status": "posted"
+   },
+   "2026-12-30-PM:evergreen:c5ce959d2f4917c3": {
+    "message_id": 739,
+    "posted_at": "2026-12-30T09:16:28.653365+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13892,6 +13921,15 @@
     "run_id": "2026-12-30-AM",
     "used_sectors": [
      "Rule Check"
+    ]
+   },
+   {
+    "at": "2026-12-30T09:16:31.677636+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-30-PM",
+    "used_sectors": [
+     "Sports & Games People"
     ]
    }
   ],

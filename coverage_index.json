@@ -22823,8 +22823,56 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 738
+  },
+  {
+   "central_claim": "Jury Weighing MLB Pitch-Rigging Charges After Bizarre Trial Front Office Sports",
+   "central_knowledge_unit": "jury weighing mlb pitch rigging charges after bizarre trial front office sports",
+   "content_id": "7a63b7cc190a511c",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "08fc328acd1017aa",
+    "d1c044deab0e30e4"
+   ],
+   "legacy": true,
+   "normalized_subject": "jury weighing mlb pitch rigging charges after bizarre trial",
+   "people": [],
+   "published_at": "2026-12-29T21:12:26.504531+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Rule Check",
+   "source_urls": [
+    "frontofficesports.com/article/clase-ortiz-pitch-rigging-trial"
+   ],
+   "sport_or_game": "Jury Weighing MLB Pitch-Rigging Charges After Bizarre Trial",
+   "telegram_message_id": 738
+  },
+  {
+   "central_claim": "Bob Hall, Wheelchair Racing Pioneer, Dies at 74 TODAY.com",
+   "central_knowledge_unit": "bob hall wheelchair racing pioneer dies at 74",
+   "content_id": "d4ce8411a4ecddae",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "d4ce8411a4ecddae",
+    "966eba3c56384542"
+   ],
+   "normalized_subject": "bob hall wheelchair racing pioneer dies at 74",
+   "people": [],
+   "published_at": "2026-12-30T09:16:28.653448+00:00",
+   "region": "",
+   "run_id": "2026-12-30-PM",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    "",
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 739
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-29T21:12:26.504503+00:00"
+ "updated_at": "2026-12-30T09:16:28.653519+00:00"
 }
