@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-30T09:16:26.141907+00:00",
-  "last_request_id": "a71ff21639130336-IAD",
+  "last_ok": "2026-12-30T20:46:25.516640+00:00",
+  "last_request_id": "a723e4cfc88f9790-PDX",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-30T09:16:31.677656+00:00",
+ "last_run_at": "2026-12-30T20:46:32.308004+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10479,6 +10479,28 @@
    "urls": [
     "today.com/video/bob-hall-wheelchair-racer-and-sports-pioneer-dies-at-74-263070789530"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "FIDE World Championship 2026 Game 4: Sindarov Holds Draw As Gukesh Again Springs Early Surprise",
+   "claim": "FIDE World Championship 2026 Game 4: Sindarov Holds Draw As Gukesh Again Springs Early Surprise Chess.com",
+   "desk": "evergreen_v1",
+   "format": "Interesting Game Fact",
+   "headline": "Gukesh’s Early Surprise Secures Fourth Straight Draw in World Championship",
+   "image_status": "verified_external",
+   "message_id": 740,
+   "normalized_subject": "FIDE World Championship 2026 Game 4: Sindarov Holds Draw As Gukesh Again Springs Early Surprise",
+   "posted_at": "2026-12-30T20:46:29.283762+00:00",
+   "research_urls": [
+    "",
+    ""
+   ],
+   "run_id": "2026-12-31-AM",
+   "sector": "Interesting Game Fact",
+   "topic": "FIDE World Championship 2026 Game 4: Sindarov Holds Draw As Gukesh Again Springs Early Surprise",
+   "urls": [
+    "chess.com/news/view/2026-fide-world-chess-championship-game-4"
+   ]
   }
  ],
  "runs": [],
@@ -11281,22 +11303,30 @@
      "2026-12-30-AM",
      "2026-12-30-PM"
     ]
+   },
+   "2026-12-31": {
+    "published_sectors": [
+     "Interesting Game Fact"
+    ],
+    "run_ids": [
+     "2026-12-31-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-30T09:16:31.677633+00:00",
+  "last_run_at": "2026-12-30T20:46:32.307981+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-30T09:16:31.677616+00:00"
+    "updated_at": "2026-12-30T20:46:32.307960+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-30T09:16:31.677611+00:00"
+    "updated_at": "2026-12-30T20:46:32.307955+00:00"
    }
   },
   "publication": {
@@ -12679,6 +12709,11 @@
     "message_id": 739,
     "posted_at": "2026-12-30T09:16:28.653365+00:00",
     "status": "posted"
+   },
+   "2026-12-31-AM:evergreen:b2f73d988527d448": {
+    "message_id": 740,
+    "posted_at": "2026-12-30T20:46:29.283583+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13930,6 +13965,15 @@
     "run_id": "2026-12-30-PM",
     "used_sectors": [
      "Sports & Games People"
+    ]
+   },
+   {
+    "at": "2026-12-30T20:46:32.307984+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2026-12-31-AM",
+    "used_sectors": [
+     "Interesting Game Fact"
     ]
    }
   ],

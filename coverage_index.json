@@ -22871,8 +22871,56 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 739
+  },
+  {
+   "central_claim": "Bob Hall, Wheelchair Racing Pioneer, Dies at 74 TODAY.com",
+   "central_knowledge_unit": "bob hall wheelchair racing pioneer dies at 74 today com",
+   "content_id": "5322c8a914361438",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "966eba3c56384542",
+    "6f99e81ae25190a6"
+   ],
+   "legacy": true,
+   "normalized_subject": "bob hall wheelchair racing pioneer dies at 74",
+   "people": [],
+   "published_at": "2026-12-30T09:16:28.653543+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Sports & Games People",
+   "source_urls": [
+    "today.com/video/bob-hall-wheelchair-racer-and-sports-pioneer-dies-at-74-263070789530"
+   ],
+   "sport_or_game": "Bob Hall, Wheelchair Racing Pioneer, Dies at 74",
+   "telegram_message_id": 739
+  },
+  {
+   "central_claim": "FIDE World Championship 2026 Game 4: Sindarov Holds Draw As Gukesh Again Springs Early Surprise Chess.com",
+   "central_knowledge_unit": "fide world championship 2026 game 4 sindarov holds draw as gukesh again springs early surprise",
+   "content_id": "b2f11c307dcd1e44",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "b2f11c307dcd1e44",
+    "ec83d0d4a2c395b5"
+   ],
+   "normalized_subject": "fide world championship 2026 game 4 sindarov holds draw as gukesh again springs early surprise",
+   "people": [],
+   "published_at": "2026-12-30T20:46:29.283669+00:00",
+   "region": "",
+   "run_id": "2026-12-31-AM",
+   "sector": "Interesting Game Fact",
+   "source_urls": [
+    "",
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 740
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-30T09:16:28.653519+00:00"
+ "updated_at": "2026-12-30T20:46:29.283740+00:00"
 }
