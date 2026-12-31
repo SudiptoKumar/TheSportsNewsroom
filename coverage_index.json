@@ -22989,8 +22989,79 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 742
+  },
+  {
+   "central_claim": "Pétanque in France: rules, etiquette and phrases to know The Connexion",
+   "central_knowledge_unit": "p tanque in france rules etiquette and phrases to know the connexion",
+   "content_id": "4df0a47df78c29ac",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "43de4ffe921c628b",
+    "e543b242a230702a"
+   ],
+   "legacy": true,
+   "normalized_subject": "p tanque in france rules etiquette and phrases to know the connexion",
+   "people": [],
+   "published_at": "2026-12-31T09:21:11.960875+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "How to Play",
+   "source_urls": [
+    "connexionfrance.com/news/petanque-explained-rules-equipment-and-why-french-sport-is-booming-with-americans/810647"
+   ],
+   "sport_or_game": "Pétanque in France: rules, etiquette and phrases to know - The Connexion",
+   "telegram_message_id": 741
+  },
+  {
+   "central_claim": "Air Force’s Bluebonnet Bowl win over Texas named 41st most memorable sports moment in Colorado history Air Force Academy Athletics",
+   "central_knowledge_unit": "air force s bluebonnet bowl win over texas named 41st most memorable sports moment in colorado history air force academy athletics",
+   "content_id": "3a31c73d5dd646de",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "d92cbd11c6ddcbd8",
+    "f244a57cab8416a7"
+   ],
+   "legacy": true,
+   "normalized_subject": "air force s bluebonnet bowl win over texas named 41st most memorable sports moment in colorado history air force academy athletics",
+   "people": [],
+   "published_at": "2026-12-31T09:21:23.613599+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "goairforcefalcons.com/news/2026/6/2/football-air-forces-bluebonnet-bowl-win-over-texas-named-41st-most-memorable-sports-moment-in-colorado-history"
+   ],
+   "sport_or_game": "Air Force’s Bluebonnet Bowl win over Texas named 41st most memorable sports moment in Colorado history - Air Force Academy Athletics",
+   "telegram_message_id": 742
+  },
+  {
+   "central_claim": "This Day in Sports History: January 1 97.5 The Fanatic",
+   "central_knowledge_unit": "this day in sports history january 1",
+   "content_id": "db3b57151878ae52",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "db3b57151878ae52",
+    "c475aabe92a5a7fc"
+   ],
+   "normalized_subject": "this day in sports history january 1",
+   "people": [],
+   "published_at": "2026-12-31T20:55:57.810639+00:00",
+   "region": "",
+   "run_id": "2027-01-01-AM",
+   "sector": "On This Date",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 743
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-31T09:21:23.613567+00:00"
+ "updated_at": "2026-12-31T20:55:57.810693+00:00"
 }

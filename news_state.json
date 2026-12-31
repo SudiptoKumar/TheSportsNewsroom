@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-31T09:21:20.327934+00:00",
-  "last_request_id": "a72836a4df53695f-ORD",
+  "last_ok": "2026-12-31T20:55:54.889709+00:00",
+  "last_request_id": "a72c30167d4b5114-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-31T09:21:26.646423+00:00",
+ "last_run_at": "2026-12-31T20:56:00.832738+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10543,6 +10543,27 @@
    "urls": [
     "goairforcefalcons.com/news/2026/6/2/football-air-forces-bluebonnet-bowl-win-over-texas-named-41st-most-memorable-sports-moment-in-colorado-history"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "This Day in Sports History: January 1",
+   "claim": "This Day in Sports History: January 1 97.5 The Fanatic",
+   "desk": "evergreen_v1",
+   "format": "On This Date",
+   "headline": "Michigan Dominates Stanford in First Rose Bowl, 49-0",
+   "image_status": "verified_external",
+   "message_id": 743,
+   "normalized_subject": "This Day in Sports History: January 1",
+   "posted_at": "2026-12-31T20:55:57.810709+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2027-01-01-AM",
+   "sector": "On This Date",
+   "topic": "This Day in Sports History: January 1",
+   "urls": [
+    "975thefanatic.com/2026/01/01/this-day-in-sports-history-january-1"
+   ]
   }
  ],
  "runs": [],
@@ -11356,22 +11377,30 @@
      "2026-12-31-AM",
      "2026-12-31-PM"
     ]
+   },
+   "2027-01-01": {
+    "published_sectors": [
+     "On This Date"
+    ],
+    "run_ids": [
+     "2027-01-01-AM"
+    ]
    }
   },
-  "last_run_at": "2026-12-31T09:21:26.646388+00:00",
+  "last_run_at": "2026-12-31T20:56:00.832720+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-31T09:21:26.646359+00:00"
+    "updated_at": "2026-12-31T20:56:00.832701+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-31T09:21:26.646351+00:00"
+    "updated_at": "2026-12-31T20:56:00.832698+00:00"
    }
   },
   "publication": {
@@ -12769,6 +12798,11 @@
     "message_id": 742,
     "posted_at": "2026-12-31T09:21:23.613343+00:00",
     "status": "posted"
+   },
+   "2027-01-01-AM:evergreen:7ff5e6a6d2ec172f": {
+    "message_id": 743,
+    "posted_at": "2026-12-31T20:55:57.810587+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -14038,6 +14072,15 @@
     "run_id": "2026-12-31-PM",
     "used_sectors": [
      "How to Play",
+     "On This Date"
+    ]
+   },
+   {
+    "at": "2026-12-31T20:56:00.832723+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2027-01-01-AM",
+    "used_sectors": [
      "On This Date"
     ]
    }
