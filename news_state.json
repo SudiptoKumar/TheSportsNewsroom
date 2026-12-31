@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-30T20:46:25.516640+00:00",
-  "last_request_id": "a723e4cfc88f9790-PDX",
+  "last_ok": "2026-12-31T09:21:20.327934+00:00",
+  "last_request_id": "a72836a4df53695f-ORD",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-30T20:46:32.308004+00:00",
+ "last_run_at": "2026-12-31T09:21:26.646423+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10501,6 +10501,48 @@
    "urls": [
     "chess.com/news/view/2026-fide-world-chess-championship-game-4"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Pétanque in France: rules, etiquette and phrases to know - The Connexion",
+   "claim": "Pétanque in France: rules, etiquette and phrases to know The Connexion",
+   "desk": "evergreen_v1",
+   "format": "How to Play",
+   "headline": "Pétanque Gains Momentum Among Young Players and American Visitors",
+   "image_status": "verified_external",
+   "message_id": 741,
+   "normalized_subject": "Pétanque in France: rules, etiquette and phrases to know - The Connexion",
+   "posted_at": "2026-12-31T09:21:11.960875+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-31-PM",
+   "sector": "How to Play",
+   "topic": "Pétanque in France: rules, etiquette and phrases to know - The Connexion",
+   "urls": [
+    "connexionfrance.com/news/petanque-explained-rules-equipment-and-why-french-sport-is-booming-with-americans/810647"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Air Force’s Bluebonnet Bowl win over Texas named 41st most memorable sports moment in Colorado history - Air Force Academy Athletics",
+   "claim": "Air Force’s Bluebonnet Bowl win over Texas named 41st most memorable sports moment in Colorado history Air Force Academy Athletics",
+   "desk": "evergreen_v1",
+   "format": "On This Date",
+   "headline": "Air Force’s 1985 Bluebonnet Bowl Win Ranks 41st in Colorado Sports History",
+   "image_status": "verified_external",
+   "message_id": 742,
+   "normalized_subject": "Air Force’s Bluebonnet Bowl win over Texas named 41st most memorable sports moment in Colorado history - Air Force Academy Athletics",
+   "posted_at": "2026-12-31T09:21:23.613599+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2026-12-31-PM",
+   "sector": "On This Date",
+   "topic": "Air Force’s Bluebonnet Bowl win over Texas named 41st most memorable sports moment in Colorado history - Air Force Academy Athletics",
+   "urls": [
+    "goairforcefalcons.com/news/2026/6/2/football-air-forces-bluebonnet-bowl-win-over-texas-named-41st-most-memorable-sports-moment-in-colorado-history"
+   ]
   }
  ],
  "runs": [],
@@ -11306,27 +11348,30 @@
    },
    "2026-12-31": {
     "published_sectors": [
-     "Interesting Game Fact"
+     "Interesting Game Fact",
+     "How to Play",
+     "On This Date"
     ],
     "run_ids": [
-     "2026-12-31-AM"
+     "2026-12-31-AM",
+     "2026-12-31-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-30T20:46:32.307981+00:00",
+  "last_run_at": "2026-12-31T09:21:26.646388+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-30T20:46:32.307960+00:00"
+    "updated_at": "2026-12-31T09:21:26.646359+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-30T20:46:32.307955+00:00"
+    "updated_at": "2026-12-31T09:21:26.646351+00:00"
    }
   },
   "publication": {
@@ -12714,6 +12759,16 @@
     "message_id": 740,
     "posted_at": "2026-12-30T20:46:29.283583+00:00",
     "status": "posted"
+   },
+   "2026-12-31-PM:evergreen:e543b242a230702a": {
+    "message_id": 741,
+    "posted_at": "2026-12-31T09:21:11.960664+00:00",
+    "status": "posted"
+   },
+   "2026-12-31-PM:evergreen:f244a57cab8416a7": {
+    "message_id": 742,
+    "posted_at": "2026-12-31T09:21:23.613343+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -13974,6 +14029,16 @@
     "run_id": "2026-12-31-AM",
     "used_sectors": [
      "Interesting Game Fact"
+    ]
+   },
+   {
+    "at": "2026-12-31T09:21:26.646394+00:00",
+    "evergreen": 2,
+    "exit": 0,
+    "run_id": "2026-12-31-PM",
+    "used_sectors": [
+     "How to Play",
+     "On This Date"
     ]
    }
   ],

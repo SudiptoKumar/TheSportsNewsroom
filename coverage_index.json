@@ -22919,8 +22919,78 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 740
+  },
+  {
+   "central_claim": "FIDE World Championship 2026 Game 4: Sindarov Holds Draw As Gukesh Again Springs Early Surprise Chess.com",
+   "central_knowledge_unit": "fide world championship 2026 game 4 sindarov holds draw as gukesh again springs early surprise chess com",
+   "content_id": "84008e4c89f3e65b",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "ec83d0d4a2c395b5",
+    "04b2909d7ca5d4f3"
+   ],
+   "legacy": true,
+   "normalized_subject": "fide world championship 2026 game 4 sindarov holds draw as gukesh again springs early surprise",
+   "people": [],
+   "published_at": "2026-12-30T20:46:29.283762+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Interesting Game Fact",
+   "source_urls": [
+    "chess.com/news/view/2026-fide-world-chess-championship-game-4"
+   ],
+   "sport_or_game": "FIDE World Championship 2026 Game 4: Sindarov Holds Draw As Gukesh Again Springs Early Surprise",
+   "telegram_message_id": 740
+  },
+  {
+   "central_claim": "Pétanque in France: rules, etiquette and phrases to know The Connexion",
+   "central_knowledge_unit": "p tanque in france rules etiquette and phrases to know the connexion",
+   "content_id": "79ef6fef8a84fe87",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "79ef6fef8a84fe87",
+    "43de4ffe921c628b"
+   ],
+   "normalized_subject": "p tanque in france rules etiquette and phrases to know the connexion",
+   "people": [],
+   "published_at": "2026-12-31T09:21:11.960762+00:00",
+   "region": "",
+   "run_id": "2026-12-31-PM",
+   "sector": "How to Play",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 741
+  },
+  {
+   "central_claim": "Air Force’s Bluebonnet Bowl win over Texas named 41st most memorable sports moment in Colorado history Air Force Academy Athletics",
+   "central_knowledge_unit": "air force s bluebonnet bowl win over texas named 41st most memorable sports moment in colorado history air force academy athletics",
+   "content_id": "07f804ef7a3112d9",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "07f804ef7a3112d9",
+    "d92cbd11c6ddcbd8"
+   ],
+   "normalized_subject": "air force s bluebonnet bowl win over texas named 41st most memorable sports moment in colorado history air force academy athletics",
+   "people": [],
+   "published_at": "2026-12-31T09:21:23.613469+00:00",
+   "region": "",
+   "run_id": "2026-12-31-PM",
+   "sector": "On This Date",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 742
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-30T20:46:29.283740+00:00"
+ "updated_at": "2026-12-31T09:21:23.613567+00:00"
 }
