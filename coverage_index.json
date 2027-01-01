@@ -23107,8 +23107,32 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 744
+  },
+  {
+   "central_claim": "AI Figures Out the Rules of a Mysterious 2,000-Year-Old Board Game from Ancient Rome Open Culture",
+   "central_knowledge_unit": "ai figures out the rules of a mysterious 2 000 year old board game from ancient rome open culture",
+   "content_id": "4f889ac27c0483d3",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "ddfc51cc99385e84",
+    "8df2160b53f48929"
+   ],
+   "legacy": true,
+   "normalized_subject": "ai figures out the rules of a mysterious 2 000 year old board game from ancient rome",
+   "people": [],
+   "published_at": "2027-01-01T09:42:27.528049+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "Forgotten Game",
+   "source_urls": [
+    "openculture.com/2026/03/ai-figures-out-the-rules-of-a-mysterious-2000-year-old-board-game-from-ancient-rome.html"
+   ],
+   "sport_or_game": "AI Figures Out the Rules of a Mysterious 2,000-Year-Old Board Game from Ancient Rome",
+   "telegram_message_id": 744
   }
  ],
  "schema": 1,
- "updated_at": "2027-01-01T09:42:27.528028+00:00"
+ "updated_at": "2027-01-01T21:18:01.389049+00:00"
 }
