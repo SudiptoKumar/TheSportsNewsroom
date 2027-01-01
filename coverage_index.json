@@ -23060,8 +23060,55 @@
    ],
    "sport_or_game": "",
    "telegram_message_id": 743
+  },
+  {
+   "central_claim": "This Day in Sports History: January 1 97.5 The Fanatic",
+   "central_knowledge_unit": "this day in sports history january 1 97 5 the fanatic",
+   "content_id": "c3f8f89647a99254",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "c475aabe92a5a7fc",
+    "581c9732b15c3d92"
+   ],
+   "legacy": true,
+   "normalized_subject": "this day in sports history january 1",
+   "people": [],
+   "published_at": "2026-12-31T20:55:57.810709+00:00",
+   "region": "",
+   "run_id": "legacy-archive",
+   "sector": "On This Date",
+   "source_urls": [
+    "975thefanatic.com/2026/01/01/this-day-in-sports-history-january-1"
+   ],
+   "sport_or_game": "This Day in Sports History: January 1",
+   "telegram_message_id": 743
+  },
+  {
+   "central_claim": "AI Figures Out the Rules of a Mysterious 2,000-Year-Old Board Game from Ancient Rome Open Culture",
+   "central_knowledge_unit": "ai figures out the rules of a mysterious 2 000 year old board game from ancient rome",
+   "content_id": "556540f240d9d86b",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "556540f240d9d86b",
+    "ddfc51cc99385e84"
+   ],
+   "normalized_subject": "ai figures out the rules of a mysterious 2 000 year old board game from ancient rome",
+   "people": [],
+   "published_at": "2027-01-01T09:42:27.527966+00:00",
+   "region": "",
+   "run_id": "2027-01-01-PM",
+   "sector": "Forgotten Game",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 744
   }
  ],
  "schema": 1,
- "updated_at": "2026-12-31T20:55:57.810693+00:00"
+ "updated_at": "2027-01-01T09:42:27.528028+00:00"
 }

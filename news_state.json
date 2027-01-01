@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2026-12-31T20:55:54.889709+00:00",
-  "last_request_id": "a72c30167d4b5114-CMH",
+  "last_ok": "2027-01-01T09:42:24.382281+00:00",
+  "last_request_id": "a73092e0ef1dacf0-CMH",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2026-12-31T20:56:00.832738+00:00",
+ "last_run_at": "2027-01-01T09:42:30.547977+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10564,6 +10564,27 @@
    "urls": [
     "975thefanatic.com/2026/01/01/this-day-in-sports-history-january-1"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "AI Figures Out the Rules of a Mysterious 2,000-Year-Old Board Game from Ancient Rome",
+   "claim": "AI Figures Out the Rules of a Mysterious 2,000-Year-Old Board Game from Ancient Rome Open Culture",
+   "desk": "evergreen_v1",
+   "format": "Forgotten Game",
+   "headline": "AI Deciphers Rules of 2,000-Year-Old Roman Board Game",
+   "image_status": "verified_external",
+   "message_id": 744,
+   "normalized_subject": "AI Figures Out the Rules of a Mysterious 2,000-Year-Old Board Game from Ancient Rome",
+   "posted_at": "2027-01-01T09:42:27.528049+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2027-01-01-PM",
+   "sector": "Forgotten Game",
+   "topic": "AI Figures Out the Rules of a Mysterious 2,000-Year-Old Board Game from Ancient Rome",
+   "urls": [
+    "openculture.com/2026/03/ai-figures-out-the-rules-of-a-mysterious-2000-year-old-board-game-from-ancient-rome.html"
+   ]
   }
  ],
  "runs": [],
@@ -11380,27 +11401,29 @@
    },
    "2027-01-01": {
     "published_sectors": [
-     "On This Date"
+     "On This Date",
+     "Forgotten Game"
     ],
     "run_ids": [
-     "2027-01-01-AM"
+     "2027-01-01-AM",
+     "2027-01-01-PM"
     ]
    }
   },
-  "last_run_at": "2026-12-31T20:56:00.832720+00:00",
+  "last_run_at": "2027-01-01T09:42:30.547959+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-31T20:56:00.832701+00:00"
+    "updated_at": "2027-01-01T09:42:30.547939+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2026-12-31T20:56:00.832698+00:00"
+    "updated_at": "2027-01-01T09:42:30.547934+00:00"
    }
   },
   "publication": {
@@ -12803,6 +12826,11 @@
     "message_id": 743,
     "posted_at": "2026-12-31T20:55:57.810587+00:00",
     "status": "posted"
+   },
+   "2027-01-01-PM:evergreen:28d80008623d7bb8": {
+    "message_id": 744,
+    "posted_at": "2027-01-01T09:42:27.527868+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -14082,6 +14110,15 @@
     "run_id": "2027-01-01-AM",
     "used_sectors": [
      "On This Date"
+    ]
+   },
+   {
+    "at": "2027-01-01T09:42:30.547962+00:00",
+    "evergreen": 1,
+    "exit": 0,
+    "run_id": "2027-01-01-PM",
+    "used_sectors": [
+     "Forgotten Game"
     ]
    }
   ],
