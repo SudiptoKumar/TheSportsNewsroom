@@ -1,15 +1,15 @@
 {
  "ai": {
   "last_error": "",
-  "last_ok": "2027-01-01T21:20:18.140385+00:00",
-  "last_request_id": "a734912fab9cacc9-CMH",
+  "last_ok": "2027-01-02T09:03:52.568744+00:00",
+  "last_request_id": "a73897d0489af289-IAD",
   "last_status": 200,
   "mode": "json_schema",
   "model": "gpt-oss-120b"
  },
  "alerts": {},
  "created_at": "2026-09-25T08:19:10.901191+00:00",
- "last_run_at": "2027-01-01T21:20:18.141126+00:00",
+ "last_run_at": "2027-01-02T09:03:58.509012+00:00",
  "ledger": {},
  "posts": [
   {
@@ -10585,6 +10585,71 @@
    "urls": [
     "openculture.com/2026/03/ai-figures-out-the-rules-of-a-mysterious-2000-year-old-board-game-from-ancient-rome.html"
    ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "World Cup third place explained – strange qualifying rule and table details - The Mirror",
+   "claim": "World Cup third place explained – strange qualifying rule and table details The Mirror",
+   "desk": "evergreen_v1",
+   "format": "Rule Check",
+   "headline": "World Cup includes a third‑place playoff with an unusual qualification rule",
+   "image_status": "card_fallback",
+   "message_id": 745,
+   "normalized_subject": "World Cup third place explained – strange qualifying rule and table details - The Mirror",
+   "posted_at": "2027-01-02T09:03:18.189751+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2027-01-02-PM",
+   "sector": "Rule Check",
+   "topic": "World Cup third place explained – strange qualifying rule and table details - The Mirror",
+   "urls": [
+    "mirror.co.uk/sport/football/news/world-cup-third-place-rules-37334015"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "9 Biggest Sports Records Broken in 2026: Sawe, Mbappe, Kohli Make History - The Sentinel - of this Land, for its People",
+   "claim": "9 Biggest Sports Records Broken in 2026: Sawe, Mbappe, Kohli Make History The Sentinel - of this Land, for its People",
+   "desk": "evergreen_v1",
+   "format": "Records & Milestones",
+   "headline": "Sabastian Sawe Breaks Two‑Hour Barrier with 1:59:30 London Marathon",
+   "image_status": "card_fallback",
+   "message_id": 746,
+   "normalized_subject": "9 Biggest Sports Records Broken in 2026: Sawe, Mbappe, Kohli Make History - The Sentinel - of this Land, for its People",
+   "posted_at": "2027-01-02T09:03:29.440273+00:00",
+   "research_urls": [
+    ""
+   ],
+   "run_id": "2027-01-02-PM",
+   "sector": "Records & Milestones",
+   "topic": "9 Biggest Sports Records Broken in 2026: Sawe, Mbappe, Kohli Make History - The Sentinel - of this Land, for its People",
+   "urls": [
+    "sentinelassam.com/breakingnews/9-biggest-sports-records-broken-in-2026-sawe-mbappe-kohli-make-history"
+   ]
+  },
+  {
+   "angle": "",
+   "central_knowledge_unit": "Rose Parade postponed by weather for first time in 138-year history - Yahoo Sports",
+   "claim": "Rose Parade postponed by weather for first time in 138-year history Yahoo Sports",
+   "desk": "evergreen_v1",
+   "format": "On This Date",
+   "headline": "Rose Parade Postponed for First Time in 138‑Year History",
+   "image_status": "verified_external",
+   "message_id": 747,
+   "normalized_subject": "Rose Parade postponed by weather for first time in 138-year history - Yahoo Sports",
+   "posted_at": "2027-01-02T09:03:55.482489+00:00",
+   "research_urls": [
+    "",
+    "",
+    ""
+   ],
+   "run_id": "2027-01-02-PM",
+   "sector": "On This Date",
+   "topic": "Rose Parade postponed by weather for first time in 138-year history - Yahoo Sports",
+   "urls": [
+    "sports.yahoo.com/college-football/breaking-news/article/rose-parade-postponed-by-weather-for-first-time-in-138-year-history-193751417.html"
+   ]
   }
  ],
  "runs": [],
@@ -11410,26 +11475,31 @@
     ]
    },
    "2027-01-02": {
-    "published_sectors": [],
+    "published_sectors": [
+     "Rule Check",
+     "Records & Milestones",
+     "On This Date"
+    ],
     "run_ids": [
-     "2027-01-02-AM"
+     "2027-01-02-AM",
+     "2027-01-02-PM"
     ]
    }
   },
-  "last_run_at": "2027-01-01T21:20:18.141104+00:00",
+  "last_run_at": "2027-01-02T09:03:58.508981+00:00",
   "live": {
    "results": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2027-01-01T21:20:18.141085+00:00"
+    "updated_at": "2027-01-02T09:03:58.508957+00:00"
    },
    "retiring_message_ids": [],
    "schedule": {
     "event_ids": [],
     "message_id": null,
     "target_date": "",
-    "updated_at": "2027-01-01T21:20:18.141079+00:00"
+    "updated_at": "2027-01-02T09:03:58.508947+00:00"
    }
   },
   "publication": {
@@ -12837,6 +12907,21 @@
     "message_id": 744,
     "posted_at": "2027-01-01T09:42:27.527868+00:00",
     "status": "posted"
+   },
+   "2027-01-02-PM:evergreen:23d4dd21609e09e2": {
+    "message_id": 747,
+    "posted_at": "2027-01-02T09:03:55.482287+00:00",
+    "status": "posted"
+   },
+   "2027-01-02-PM:evergreen:47c26c10cea101aa": {
+    "message_id": 745,
+    "posted_at": "2027-01-02T09:03:18.189568+00:00",
+    "status": "posted"
+   },
+   "2027-01-02-PM:evergreen:c23a6c20cf49209a": {
+    "message_id": 746,
+    "posted_at": "2027-01-02T09:03:29.440075+00:00",
+    "status": "posted"
    }
   },
   "runs": [
@@ -14133,6 +14218,17 @@
     "exit": 0,
     "run_id": "2027-01-02-AM",
     "used_sectors": []
+   },
+   {
+    "at": "2027-01-02T09:03:58.508987+00:00",
+    "evergreen": 3,
+    "exit": 0,
+    "run_id": "2027-01-02-PM",
+    "used_sectors": [
+     "On This Date",
+     "Records & Milestones",
+     "Rule Check"
+    ]
    }
   ],
   "schema": 1

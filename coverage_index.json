@@ -23131,8 +23131,79 @@
    ],
    "sport_or_game": "AI Figures Out the Rules of a Mysterious 2,000-Year-Old Board Game from Ancient Rome",
    "telegram_message_id": 744
+  },
+  {
+   "central_claim": "World Cup third place explained – strange qualifying rule and table details The Mirror",
+   "central_knowledge_unit": "world cup third place explained strange qualifying rule and table details the mirror",
+   "content_id": "9de6dbf835df7bf1",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "9de6dbf835df7bf1",
+    "d22485d9ecd85bf6"
+   ],
+   "normalized_subject": "world cup third place explained strange qualifying rule and table details the mirror",
+   "people": [],
+   "published_at": "2027-01-02T09:03:18.189655+00:00",
+   "region": "",
+   "run_id": "2027-01-02-PM",
+   "sector": "Rule Check",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 745
+  },
+  {
+   "central_claim": "9 Biggest Sports Records Broken in 2026: Sawe, Mbappe, Kohli Make History The Sentinel - of this Land, for its People",
+   "central_knowledge_unit": "9 biggest sports records broken in 2026 sawe mbappe kohli make history the sentinel of this land for its people",
+   "content_id": "141318afec7607c4",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "141318afec7607c4",
+    "b681148470f54e65"
+   ],
+   "normalized_subject": "9 biggest sports records broken in 2026 sawe mbappe kohli make history the sentinel of this land for its people",
+   "people": [],
+   "published_at": "2027-01-02T09:03:29.440177+00:00",
+   "region": "",
+   "run_id": "2027-01-02-PM",
+   "sector": "Records & Milestones",
+   "source_urls": [
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 746
+  },
+  {
+   "central_claim": "Rose Parade postponed by weather for first time in 138-year history Yahoo Sports",
+   "central_knowledge_unit": "rose parade postponed by weather for first time in 138 year history yahoo sports",
+   "content_id": "41beb868f384c318",
+   "content_type": "evergreen",
+   "country": "",
+   "editorial_angle": "",
+   "fingerprints": [
+    "41beb868f384c318",
+    "70698185cc106e24"
+   ],
+   "normalized_subject": "rose parade postponed by weather for first time in 138 year history yahoo sports",
+   "people": [],
+   "published_at": "2027-01-02T09:03:55.482386+00:00",
+   "region": "",
+   "run_id": "2027-01-02-PM",
+   "sector": "On This Date",
+   "source_urls": [
+    "",
+    "",
+    ""
+   ],
+   "sport_or_game": "",
+   "telegram_message_id": 747
   }
  ],
  "schema": 1,
- "updated_at": "2027-01-01T21:18:01.389049+00:00"
+ "updated_at": "2027-01-02T09:03:55.482463+00:00"
 }
